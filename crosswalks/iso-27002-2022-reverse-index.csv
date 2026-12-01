@@ -1,0 +1,94 @@
+theme,iso_control_id,iso_control_title,cssf_primary,cssf_supporting,coverage
+Organizational controls,5.1,Policies for information security,,"GV1, GV2",Supporting
+Organizational controls,5.2,Information security roles and responsibilities,GV1,,Primary
+Organizational controls,5.3,Segregation of duties,DA4,,Primary
+Organizational controls,5.4,Management responsibilities,GV1,,Primary
+Organizational controls,5.5,Contact with authorities,DA5,UP5,Primary
+Organizational controls,5.6,Contact with special interest groups,,UP5,Supporting
+Organizational controls,5.7,Threat intelligence,,DV2,Supporting
+Organizational controls,5.8,Information security in project management,,,Not mapped
+Organizational controls,5.9,Inventory of information and other associated assets,"GV3, UP4","DA3, DV4, ID5",Primary
+Organizational controls,5.10,Acceptable use of information and other associated assets,,ID5,Supporting
+Organizational controls,5.11,Return of assets,PE3,,Primary
+Organizational controls,5.12,Classification of information,DA3,,Primary
+Organizational controls,5.13,Labelling of information,,DA3,Supporting
+Organizational controls,5.14,Information transfer,NW2,"DA2, DA4",Primary
+Organizational controls,5.15,Access control,"DA3, PA2","ID2, ID3, ID5",Primary
+Organizational controls,5.16,Identity management,ID3,ID1,Primary
+Organizational controls,5.17,Authentication information,,"ID1, ID3",Supporting
+Organizational controls,5.18,Access rights,"ID3, PA2","ID2, PE3",Primary
+Organizational controls,5.19,Information security in supplier relationships,PA1,"PA2, PA3, PA5, UP4",Primary
+Organizational controls,5.20,Addressing information security within supplier agreements,PA5,"PA1, PA2",Primary
+Organizational controls,5.21,Managing information security in the ICT supply chain,PA1,"PA4, PA5, UP4",Primary
+Organizational controls,5.22,"Monitoring, review and change management of supplier services",PA1,"DV5, PA4, PA5",Primary
+Organizational controls,5.23,Information security for use of cloud services,,"DA2, ID5, PA1",Supporting
+Organizational controls,5.24,Information security incident management planning and preparation,"PE2, UP5","DA5, GV4, UP1",Primary
+Organizational controls,5.25,Assessment and decision on information security events,UP1,,Primary
+Organizational controls,5.26,Response to information security incidents,"UP1, UP5","DA5, PE2",Primary
+Organizational controls,5.27,Learning from information security incidents,,PE2,Supporting
+Organizational controls,5.28,Collection of evidence,,"NW4, UP5",Supporting
+Organizational controls,5.29,Information security during disruption,UP3,"DA1, GV2, PA4, PE2, UP2",Primary
+Organizational controls,5.30,ICT readiness for business continuity,"GV2, PA4, UP2, UP3, UP4","DA1, GV4, PE2",Primary
+Organizational controls,5.31,"Legal, statutory, regulatory and contractual requirements",DA5,GV4,Primary
+Organizational controls,5.32,Intellectual property rights,,,Not mapped
+Organizational controls,5.33,Protection of records,,DA5,Supporting
+Organizational controls,5.34,Privacy and protection of PII,DA5,,Primary
+Organizational controls,5.35,Independent review of information security,,,Not mapped
+Organizational controls,5.36,"Compliance with policies, rules and standards for information security",,,Not mapped
+Organizational controls,5.37,Documented operating procedures,,,Not mapped
+People controls,6.1,Screening,PE3,,Primary
+People controls,6.2,Terms and conditions of employment,,PE3,Supporting
+People controls,6.3,"Information security awareness, education and training",PE1,"DA4, NW2",Primary
+People controls,6.4,Disciplinary process,,PE3,Supporting
+People controls,6.5,Responsibilities after termination or change of employment,PE3,,Primary
+People controls,6.6,Confidentiality or non-disclosure agreements,,PE3,Supporting
+People controls,6.7,Remote working,PE4,,Primary
+People controls,6.8,Information security event reporting,PE1,"DA4, UP1",Primary
+Physical controls,7.1,Physical security perimeters,PA3,,Primary
+Physical controls,7.2,Physical entry,PA3,,Primary
+Physical controls,7.3,"Securing offices, rooms and facilities",PA3,,Primary
+Physical controls,7.4,Physical security monitoring,,PA3,Supporting
+Physical controls,7.5,Protecting against physical and environmental threats,,,Not mapped
+Physical controls,7.6,Working in secure areas,,PA3,Supporting
+Physical controls,7.7,Clear desk and clear screen,,PE4,Supporting
+Physical controls,7.8,Equipment siting and protection,,,Not mapped
+Physical controls,7.9,Security of assets off-premises,PE4,,Primary
+Physical controls,7.10,Storage media,,,Not mapped
+Physical controls,7.11,Supporting utilities,,,Not mapped
+Physical controls,7.12,Cabling security,,,Not mapped
+Physical controls,7.13,Equipment maintenance,,,Not mapped
+Physical controls,7.14,Secure disposal or re-use of equipment,,,Not mapped
+Technological controls,8.1,User endpoint devices,"DV1, PE4",DV3,Primary
+Technological controls,8.2,Privileged access rights,ID2,PA2,Primary
+Technological controls,8.3,Information access restriction,DA3,"ID3, ID5",Primary
+Technological controls,8.4,Access to source code,,,Not mapped
+Technological controls,8.5,Secure authentication,ID1,PA2,Primary
+Technological controls,8.6,Capacity management,,,Not mapped
+Technological controls,8.7,Protection against malware,DV1,NW2,Primary
+Technological controls,8.8,Management of technical vulnerabilities,"DV2, NW5","DV4, NW1",Primary
+Technological controls,8.9,Configuration management,DV3,"DV4, GV3",Primary
+Technological controls,8.10,Information deletion,,,Not mapped
+Technological controls,8.11,Data masking,,DA3,Supporting
+Technological controls,8.12,Data leakage prevention,,DA3,Supporting
+Technological controls,8.13,Information backup,"DA1, UP2",,Primary
+Technological controls,8.14,Redundancy of information processing facilities,PA4,"DA1, UP2",Primary
+Technological controls,8.15,Logging,"ID4, NW4",UP1,Primary
+Technological controls,8.16,Monitoring activities,"ID4, UP1","DV1, NW4",Primary
+Technological controls,8.17,Clock synchronization,,"ID4, NW4",Supporting
+Technological controls,8.18,Use of privileged utility programs,,ID2,Supporting
+Technological controls,8.19,Installation of software on operational systems,,"DV2, DV3, DV5",Supporting
+Technological controls,8.20,Networks security,NW1,NW3,Primary
+Technological controls,8.21,Security of network services,,"NW1, NW3",Supporting
+Technological controls,8.22,Segregation of networks,NW3,NW1,Primary
+Technological controls,8.23,Web filtering,,NW2,Supporting
+Technological controls,8.24,Use of cryptography,DA2,,Primary
+Technological controls,8.25,Secure development life cycle,,NW5,Supporting
+Technological controls,8.26,Application security requirements,,NW5,Supporting
+Technological controls,8.27,Secure system architecture and engineering principles,,,Not mapped
+Technological controls,8.28,Secure coding,,NW5,Supporting
+Technological controls,8.29,Security testing in development and acceptance,,NW5,Supporting
+Technological controls,8.30,Outsourced development,,,Not mapped
+Technological controls,8.31,"Separation of development, test and production environments",,DV5,Supporting
+Technological controls,8.32,Change management,DV5,DV2,Primary
+Technological controls,8.33,Test information,,,Not mapped
+Technological controls,8.34,Protection of information systems during audit testing,,,Not mapped

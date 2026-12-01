@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>areas</title><style>
+@font-face{font-family:'Inter Variable';font-weight:100 900;src:url(../../scripts/fonts/inter-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono Variable';font-weight:100 900;src:url(../../scripts/fonts/jetbrains-mono-latin-wght-normal.woff2) format('woff2')}
+:root{--navy:#101830;--steel:#375984;--white:#F8F9FC;--amber:#E6AC2F;--red:#B02A37;--gun:#2C363F;--slate:#6C757D;--ice:#DCE8F5;--line:#d4dbe6}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:'Inter Variable',Inter,Arial,sans-serif;color:var(--gun);-webkit-font-smoothing:antialiased}
+.mono{font-family:'JetBrains Mono Variable','JetBrains Mono',monospace}
+.chip{display:inline-block;font-family:'JetBrains Mono Variable','JetBrains Mono',monospace;font-weight:700;font-size:20px;padding:5px 11px;border-radius:5px;margin:0 6px 8px 0}
+.chip.t1{background:var(--amber);color:var(--navy)}
+.chip.t2{background:var(--steel);color:#fff}
+.chip.t3{background:var(--ice);color:var(--navy)}
+.logo{display:flex;align-items:center;gap:14px;font-weight:700;letter-spacing:.18em;font-size:24px}
+
+body{width:1600px;height:1020px;overflow:hidden;background:#F8F9FC}
+
+.pad{padding:56px 64px}h2{margin:0;font-size:54px;color:var(--navy);letter-spacing:-.01em}
+.lead{margin:14px 0 34px;font-size:27px;line-height:1.4;max-width:1300px;color:#3a4049}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-top:6px solid var(--steel);border-radius:6px;padding:22px 24px;min-height:262px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.code{background:var(--navy);color:var(--amber);font-weight:700;font-size:26px;padding:5px 13px;border-radius:5px}
+.new{background:var(--amber);color:var(--navy);font-weight:700;font-size:20px;padding:4px 12px;border-radius:30px}
+h3{margin:16px 0 4px;font-size:29px;color:var(--navy)}
+.cnt{margin:0 0 14px;font-size:21px;color:var(--slate)}
+.legend{margin-top:30px;display:flex;align-items:center;gap:14px;font-size:22px;color:#3a4049}
+.legend .chip{margin:0}.legend span:not(.chip){margin-right:26px}</style></head><body>
+<div class="pad"><h2>Eight areas, 38 controls, 10 load-bearing</h2>
+<p class="lead">Every control pairs a business question for executives with a technical question for IT. Amber marks Tier 1 controls. A gap in any Tier 1 control caps reported readiness at 60 percent.</p>
+<div class="grid"><div class="card"><div class="top"><span class="code mono">GV</span></div><h3>Govern Your Risk</h3><p class="cnt">4 controls &middot; 1 load-bearing</p><div class="chips"><span class="chip t3">GV1</span><span class="chip t2">GV2</span><span class="chip t1">GV3</span><span class="chip t2">GV4</span></div></div><div class="card"><div class="top"><span class="code mono">ID</span></div><h3>Protect Your Identities</h3><p class="cnt">5 controls &middot; 2 load-bearing</p><div class="chips"><span class="chip t1">ID1</span><span class="chip t1">ID2</span><span class="chip t2">ID3</span><span class="chip t2">ID4</span><span class="chip t3">ID5</span></div></div><div class="card"><div class="top"><span class="code mono">DV</span></div><h3>Protect Your Devices</h3><p class="cnt">5 controls &middot; 2 load-bearing</p><div class="chips"><span class="chip t1">DV1</span><span class="chip t1">DV2</span><span class="chip t2">DV3</span><span class="chip t2">DV4</span><span class="chip t3">DV5</span></div></div><div class="card"><div class="top"><span class="code mono">NW</span></div><h3>Protect Your Networks</h3><p class="cnt">5 controls &middot; 1 load-bearing</p><div class="chips"><span class="chip t1">NW1</span><span class="chip t3">NW2</span><span class="chip t2">NW3</span><span class="chip t2">NW4</span><span class="chip t2">NW5</span></div></div><div class="card"><div class="top"><span class="code mono">DA</span></div><h3>Protect Your Data</h3><p class="cnt">5 controls &middot; 1 load-bearing</p><div class="chips"><span class="chip t1">DA1</span><span class="chip t3">DA2</span><span class="chip t2">DA3</span><span class="chip t3">DA4</span><span class="chip t3">DA5</span></div></div><div class="card"><div class="top"><span class="code mono">PE</span></div><h3>Protect Your People</h3><p class="cnt">4 controls &middot; 0 load-bearing</p><div class="chips"><span class="chip t2">PE1</span><span class="chip t2">PE2</span><span class="chip t3">PE3</span><span class="chip t3">PE4</span></div></div><div class="card"><div class="top"><span class="code mono">PA</span></div><h3>Protect Your Partnerships</h3><p class="cnt">5 controls &middot; 1 load-bearing</p><div class="chips"><span class="chip t1">PA1</span><span class="chip t2">PA2</span><span class="chip t3">PA3</span><span class="chip t2">PA4</span><span class="chip t2">PA5</span></div></div><div class="card"><div class="top"><span class="code mono">UP</span><span class="new">New in v2.0</span></div><h3>Protect Your Uptime</h3><p class="cnt">5 controls &middot; 2 load-bearing</p><div class="chips"><span class="chip t1">UP1</span><span class="chip t1">UP2</span><span class="chip t2">UP3</span><span class="chip t2">UP4</span><span class="chip t2">UP5</span></div></div></div>
+<div class="legend"><span class="chip t1">Tier 1</span><span>Weight 9 to 10, load-bearing</span><span class="chip t2">Tier 2</span><span>Weight 7 to 8, high contribution</span><span class="chip t3">Tier 3</span><span>Weight 4 to 6, foundational</span></div></div></body></html>

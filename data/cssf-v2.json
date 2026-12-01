@@ -1,0 +1,2835 @@
+{
+ "meta": {
+  "name": "Common Sense Security Framework",
+  "abbreviation": "CSSF",
+  "version": "2.0",
+  "release": "Revised release of v2.0, reconciled with the Govern area",
+  "site": "https://commonsenseframework.org/",
+  "maintainer": "Aetos One",
+  "maintainer_url": "https://aetosone.com/",
+  "last_reviewed": "2026-12-01",
+  "control_count": 38,
+  "area_count": 8
+ },
+ "areas": [
+  {
+   "name": "Govern Your Risk",
+   "code": "GV",
+   "slug": "govern",
+   "controls": [
+    "GV1",
+    "GV2",
+    "GV3",
+    "GV4"
+   ]
+  },
+  {
+   "name": "Protect Your Identities",
+   "code": "ID",
+   "slug": "identities",
+   "controls": [
+    "ID1",
+    "ID2",
+    "ID3",
+    "ID4",
+    "ID5"
+   ]
+  },
+  {
+   "name": "Protect Your Devices",
+   "code": "DV",
+   "slug": "devices",
+   "controls": [
+    "DV1",
+    "DV2",
+    "DV3",
+    "DV4",
+    "DV5"
+   ]
+  },
+  {
+   "name": "Protect Your Networks",
+   "code": "NW",
+   "slug": "networks",
+   "controls": [
+    "NW1",
+    "NW2",
+    "NW3",
+    "NW4",
+    "NW5"
+   ]
+  },
+  {
+   "name": "Protect Your Data",
+   "code": "DA",
+   "slug": "data",
+   "controls": [
+    "DA1",
+    "DA2",
+    "DA3",
+    "DA4",
+    "DA5"
+   ]
+  },
+  {
+   "name": "Protect Your People",
+   "code": "PE",
+   "slug": "people",
+   "controls": [
+    "PE1",
+    "PE2",
+    "PE3",
+    "PE4"
+   ]
+  },
+  {
+   "name": "Protect Your Partnerships",
+   "code": "PA",
+   "slug": "partnerships",
+   "controls": [
+    "PA1",
+    "PA2",
+    "PA3",
+    "PA4",
+    "PA5"
+   ]
+  },
+  {
+   "name": "Protect Your Uptime",
+   "code": "UP",
+   "slug": "uptime",
+   "controls": [
+    "UP1",
+    "UP2",
+    "UP3",
+    "UP4",
+    "UP5"
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "ref": "GV1",
+   "area": "Govern Your Risk",
+   "scope": "Executive accountability, decision rights, and reporting cadence for cyber risk",
+   "business_question": "Does one named leader own cyber risk, with the authority to shut down systems during an attack and a set schedule for reporting to the board?",
+   "technical_question": "Is a named executive accountable for cyber risk, with defined decision rights (including authority to halt operations or isolate systems during an incident) and a set reporting cadence to the board or sponsor?",
+   "weight": 6,
+   "tier": "Tier 3",
+   "risk_if_absent": "Unowned risk is unmanaged risk. Without pre-delegated authority, containment waits for a phone call at 2am. Drives operational and legal risk.",
+   "evidence": "Named owner and role, written decision rights and escalation thresholds, last four board or sponsor reporting packs, delegation of containment authority.",
+   "weight_basis": "WEF Global Cybersecurity Outlook 2026 records divergent CEO and CISO risk priorities, with CEOs ranking cyber enabled fraud first and CISOs ranking ransomware and supply chain first. Divergence at the top is a governance failure, not a technical one.",
+   "remediation_band": "Process only (under 25K)",
+   "nist": [
+    "GV.RR-01",
+    "GV.RR-02",
+    "GV.OC-02"
+   ],
+   "cisa_cpg": "1.B, 1.E",
+   "winter_shield": "Supports WS10 governance",
+   "insurance_control": "Governance posture reviewed at underwriting",
+   "ten_k_risks": "Operational & Strategic, Legal & Regulatory",
+   "iso": {
+    "primary": [
+     "5.2",
+     "5.4"
+    ],
+    "supporting": [
+     "5.1"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [],
+    "supporting": [
+     "17.1",
+     "17.5"
+    ],
+    "note": "CIS Controls v8.1 has no safeguard for executive accountability or board reporting. Mapping is supporting only."
+   },
+   "scenarios": []
+  },
+  {
+   "ref": "GV2",
+   "area": "Govern Your Risk",
+   "scope": "Risk appetite, business impact tiering, and downtime tolerance",
+   "business_question": "Have you decided how much downtime and cost each part of the business is able to absorb, so security spending follows what matters most?",
+   "technical_question": "Have you documented your risk appetite and tiered your business processes by downtime tolerance and revenue or cost at risk per day, so security spend follows business impact?",
+   "weight": 8,
+   "tier": "Tier 2",
+   "risk_if_absent": "Controls applied evenly across an uneven business protect the wrong things. Loss concentrates in a few processes. Drives operational, financial, and strategic risk.",
+   "evidence": "Written risk appetite statement, business impact analysis output, per process downtime tolerance and cost per day, sign off by process owners.",
+   "weight_basis": "NetDiligence 2025 shows loss concentration: 4 percent of SME claims exceeded 1 million dollars, and large companies at 2 percent of claims drove 51 percent of total incident cost. Enterprise wide averages hide the tail.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "GV.RM-01",
+    "GV.RM-04",
+    "ID.AM-05"
+   ],
+   "cisa_cpg": "1.A, 1.B",
+   "winter_shield": "Foundation for WS1 risk-based prioritization",
+   "insurance_control": "Risk management maturity reviewed at underwriting",
+   "ten_k_risks": "Operational & Strategic, Financial & Economic",
+   "iso": {
+    "primary": [
+     "5.30"
+    ],
+    "supporting": [
+     "5.29",
+     "5.1"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [],
+    "supporting": [
+     "3.7",
+     "11.1"
+    ],
+    "note": "CIS Controls v8.1 has no business impact analysis safeguard. Mapping is supporting only."
+   },
+   "scenarios": [
+    "S5"
+   ]
+  },
+  {
+   "ref": "GV3",
+   "area": "Govern Your Risk",
+   "scope": "Single authoritative inventory of hardware, software, cloud, SaaS, data stores, and identities",
+   "business_question": "Do you keep one master list of every device, app, cloud service, and account the business uses, with an owner and importance ranking for each?",
+   "technical_question": "Do you maintain one authoritative inventory of hardware, software, cloud workloads, SaaS applications, data stores, and identities, each with a named owner and a business criticality tier?",
+   "weight": 9,
+   "tier": "Tier 1",
+   "risk_if_absent": "Every other control scores against a denominator. Without an inventory, coverage percentages are guesses. Drives cybersecurity and operational risk.",
+   "evidence": "Inventory source of record, reconciliation between discovery tooling and the register, percent of records with a named owner, refresh frequency, count of unmanaged assets found in the last scan.",
+   "weight_basis": "DBIR 2026 puts exploitation of vulnerabilities at 31 percent of initial access, up 55 percent year over year. VulnCheck 2026 attributes 42.5 percent of 2025 exploited vulnerabilities to end of life or likely end of life edge devices. Both failures start as inventory failures.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "ID.AM-01",
+    "ID.AM-02",
+    "ID.AM-03",
+    "ID.AM-04"
+   ],
+   "cisa_cpg": "1.A, 2.Q",
+   "winter_shield": "WS8: Identify and inventory internet-facing systems",
+   "insurance_control": "Asset inventory: prerequisite for every coverage question",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Operational & Strategic",
+   "iso": {
+    "primary": [
+     "5.9"
+    ],
+    "supporting": [
+     "8.9"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "1.1",
+     "2.1",
+     "3.2",
+     "5.1"
+    ],
+    "supporting": [
+     "1.2",
+     "1.3",
+     "2.4",
+     "5.5",
+     "6.6",
+     "15.1"
+    ],
+    "note": ""
+   },
+   "scenarios": []
+  },
+  {
+   "ref": "GV4",
+   "area": "Govern Your Risk",
+   "scope": "Cyber insurance, sublimits, waiting periods, contingent business interruption, and retainers",
+   "business_question": "Is your cyber insurance sized to match a real loss, with a waiting period shorter than your recovery time, and reviewed every year?",
+   "technical_question": "Do you hold cyber coverage sized against a modelled loss, with the business interruption waiting period shorter than your demonstrated recovery time, and with contingent business interruption, social engineering, and retainer provisions reviewed annually?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "Policy terms set the net cost of a disruption more directly than most technical controls. A waiting period longer than your outage means the policy pays nothing. Drives financial and operational risk.",
+   "evidence": "Policy schedule with limits and sublimits, waiting period in hours against tested RTO, contingent and dependent business interruption wording, social engineering sublimit, named panel counsel and forensics retainer, ransom payment policy.",
+   "weight_basis": "NetDiligence 2025 reports insurer payouts covered 69 percent of total incident cost for organizations under 2 billion dollars in revenue and 27 percent for large companies. Coalition 2026 puts average loss at 116,000 dollars globally and 262,000 dollars for ransomware.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "GV.RM-06",
+    "GV.SC-01"
+   ],
+   "cisa_cpg": "Not addressed by CPG",
+   "winter_shield": "No Winter SHIELD equivalent",
+   "insurance_control": "Coverage adequacy, sublimits, waiting period, retainers",
+   "ten_k_risks": "Financial & Economic, Operational & Strategic",
+   "iso": {
+    "primary": [],
+    "supporting": [
+     "5.24",
+     "5.30",
+     "5.31"
+    ],
+    "note": "ISO/IEC 27002 has no cyber insurance control. Mapping is supporting only."
+   },
+   "cis": {
+    "primary": [],
+    "supporting": [
+     "17.4"
+    ],
+    "note": "CIS Controls v8.1 has no cyber insurance safeguard. Mapping is supporting only."
+   },
+   "scenarios": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "ref": "ID1",
+   "area": "Protect Your Identities",
+   "scope": "Remote, administrative, cloud, and SaaS sign in for every workforce identity",
+   "business_question": "Does every remote, admin, and cloud login require strong verification resistant to phishing, with old, weak login methods turned off?",
+   "technical_question": "Do you require phishing-resistant authentication (FIDO2, hardware keys, or certificate based) for remote access, administrative access, and all cloud and SaaS applications, with legacy authentication disabled?",
+   "weight": 9,
+   "tier": "Tier 1",
+   "risk_if_absent": "Standard MFA is bypassed by modern phishing and token theft. Attackers sign in rather than break in. Drives cybersecurity, financial, and legal risk.",
+   "evidence": "Authentication method inventory, percent of admins and remote users on phishing-resistant methods, confirmation legacy authentication is disabled, count of exception accounts.",
+   "weight_basis": "CrowdStrike 2026 reports 82 percent of detections were malware free. Microsoft Digital Defense Report 2025 states phishing-resistant MFA blocks over 99 percent of identity based attacks. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, found MFA deployments resistant to phishing correlated with 9 percent lower breach likelihood than MFA without phishing resistance, noting positive MFA adoption had by then reached 90 to 100 percent across most organizations, so the remaining differentiator is phishing resistance specifically. KnowBe4 2026 records a 31.4 percent rise in phishing evading secure email gateways, which moves the burden to authentication.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "PR.AA-01",
+    "PR.AA-02",
+    "PR.AA-03"
+   ],
+   "cisa_cpg": "1.C, 1.D, 2.H",
+   "winter_shield": "WS3: Adopt phish-resistant authentication",
+   "insurance_control": "Phishing-resistant MFA: core binding requirement",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Financial & Economic, Legal & Regulatory",
+   "iso": {
+    "primary": [
+     "8.5"
+    ],
+    "supporting": [
+     "5.16",
+     "5.17"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "6.3",
+     "6.4",
+     "6.5"
+    ],
+    "supporting": [
+     "5.2"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "ref": "ID2",
+   "area": "Protect Your Identities",
+   "scope": "Standing privileges, local admin rights, and privileged accounts across endpoints and cloud",
+   "business_question": "Do employees and contractors get admin access only for the task at hand, instead of holding the access all the time?",
+   "technical_question": "Do you reduce and tightly control administrative and privileged access, removing standing local admin rights and using just-in-time elevation, including for remote workers and contractors?",
+   "weight": 9,
+   "tier": "Tier 1",
+   "risk_if_absent": "Standing admin turns one compromised user into a full network breach, and the breach moves faster than a help desk ticket. Drives cybersecurity and operational risk.",
+   "evidence": "Count of standing local and privileged admins, just-in-time elevation logs, tiered admin model for identity systems, break glass account controls.",
+   "weight_basis": "Sophos Active Adversary Report 2026 records attackers reaching Active Directory at a median 3.4 hours from access, 70 percent faster than the prior year, while time from the attempt to detection rose 16 percent.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "PR.AA-05",
+    "PR.AA-01"
+   ],
+   "cisa_cpg": "2.E, 1.E",
+   "winter_shield": "WS9: Reduce administrator privileges",
+   "insurance_control": "Privileged access management: core binding requirement",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Operational & Strategic",
+   "iso": {
+    "primary": [
+     "8.2"
+    ],
+    "supporting": [
+     "5.15",
+     "5.18",
+     "8.18"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "5.4"
+    ],
+    "supporting": [
+     "6.5",
+     "6.8",
+     "12.8"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "ref": "ID3",
+   "area": "Protect Your Identities",
+   "scope": "User, service, and machine accounts, API keys, and OAuth tokens",
+   "business_question": "Do you regularly check who and what reaches your systems, remove access nobody needs, and refresh the digital keys linking your systems together?",
+   "technical_question": "Do you periodically review user, privileged, service, and machine access to enforce least privilege and individual accounts, and rotate and expire API keys and OAuth tokens?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "Stale and excess access is the quiet path to insider and post departure breach, and non human identities usually sit outside the review cycle entirely. Drives cybersecurity, legal, and operational risk.",
+   "evidence": "Access review cadence and records, shared account elimination, service and machine account inventory with rotation and expiry, OAuth grant review.",
+   "weight_basis": "Varonis 2025 reports 88 percent of organizations hold stale but enabled ghost user accounts and 52 percent of employees use high risk OAuth applications. DBIR 2026 places credential abuse at 13 percent of initial access, and stolen credentials at 39 percent within the System Intrusion pattern.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "PR.AA-05",
+    "ID.AM-05"
+   ],
+   "cisa_cpg": "2.E, 1.E",
+   "winter_shield": "WS9: Reduce privileges and govern access",
+   "insurance_control": "Access governance: insurer tracked",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Legal & Regulatory, Operational & Strategic",
+   "iso": {
+    "primary": [
+     "5.16",
+     "5.18"
+    ],
+    "supporting": [
+     "5.15",
+     "5.17",
+     "8.3"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "5.1",
+     "5.3",
+     "5.5"
+    ],
+    "supporting": [
+     "5.6",
+     "6.1",
+     "6.2",
+     "6.8"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "ref": "ID4",
+   "area": "Protect Your Identities",
+   "scope": "Identity provider, directory, and authentication logs",
+   "business_question": "Do you watch login activity for warning signs, such as an unusual sign-in, and keep those records long enough to investigate?",
+   "technical_question": "Do you centrally collect and actively monitor identity and authentication logs, alert on anomalous sign in and privilege change, and preserve them for a defined period?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "Without identity logs you cannot detect valid account abuse or prove scope to an insurer or regulator. Drives cybersecurity, legal, and operational risk.",
+   "evidence": "Central log platform, monitored identity sources, anomalous sign in alerting, retention period in days, two sample investigations end to end.",
+   "weight_basis": "CrowdStrike 2026 attributes 35 percent of cloud incidents to valid account abuse. Sophos 2026 records missing logs as a leading impediment to investigation, with firewall retention defaults of seven days and in some cases 24 hours.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "DE.CM-01",
+    "DE.CM-03",
+    "PR.PS-04"
+   ],
+   "cisa_cpg": "2.T, 2.U",
+   "winter_shield": "WS2: Protect and preserve security logs",
+   "insurance_control": "Logging and monitoring: insurer tracked",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Legal & Regulatory, Operational & Strategic",
+   "iso": {
+    "primary": [
+     "8.15",
+     "8.16"
+    ],
+    "supporting": [
+     "8.17"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "8.2",
+     "8.9",
+     "8.10"
+    ],
+    "supporting": [
+     "8.4",
+     "8.5",
+     "8.11",
+     "13.1"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "ref": "ID5",
+   "area": "Protect Your Identities",
+   "scope": "AI tools, agents, copilots, and model integrations, including unmanaged AI",
+   "business_question": "Do you know which AI tools your people use, control what company data those tools reach, and block AI tools nobody approved?",
+   "technical_question": "Do you inventory the AI tools and agents in use, govern their data access and permissions under least privilege, and prohibit and detect unmanaged AI?",
+   "weight": 6,
+   "tier": "Tier 3",
+   "risk_if_absent": "Agents with excessive permissions act on data at machine speed and outside policy, and unmanaged tools move data off platform without a log. Drives operational, legal, and cybersecurity risk.",
+   "evidence": "AI and agent inventory, permission and data access scoping per tool, unmanaged AI detection results, named owner, acceptable use policy, agent action logging.",
+   "weight_basis": "Varonis 2025 reports 99 percent of organizations have sensitive data exposed to AI tools, 90 percent have sensitive files exposed to all employees through M365 Copilot, and 98 percent have unverified applications including unsanctioned AI. Cisco 2026 names excessive agency a primary vulnerability category, with 83 percent planning agentic AI and 29 percent feeling ready.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "GV.SC-04",
+    "PR.AA-05",
+    "ID.AM-02"
+   ],
+   "cisa_cpg": "1.A applied to AI assets",
+   "winter_shield": "No Winter SHIELD equivalent (emerging)",
+   "insurance_control": "Not yet insurer tracked. Emerging exposure",
+   "ten_k_risks": "Operational & Strategic, Legal & Regulatory, Cybersecurity & Data Privacy",
+   "iso": {
+    "primary": [],
+    "supporting": [
+     "5.9",
+     "5.10",
+     "5.15",
+     "5.23",
+     "8.3"
+    ],
+    "note": "ISO/IEC 27002 has no AI-specific control. ISO/IEC 42001 addresses AI management systems. Mapping is supporting only."
+   },
+   "cis": {
+    "primary": [],
+    "supporting": [
+     "2.1",
+     "2.3",
+     "3.3",
+     "6.8"
+    ],
+    "note": "CIS Controls v8.1 has no AI-specific safeguard. Mapping is supporting only."
+   },
+   "scenarios": [
+    "S4"
+   ]
+  },
+  {
+   "ref": "DV1",
+   "area": "Protect Your Devices",
+   "scope": "Laptops, workstations, servers, mobile, remote, and BYOD devices",
+   "business_question": "Is every laptop, phone, and server your people use for work protected by software which detects and stops attacks, including personal devices?",
+   "technical_question": "Do you run endpoint detection and response on every workstation, laptop, server, and mobile device, including remote and personally owned devices used for work?",
+   "weight": 9,
+   "tier": "Tier 1",
+   "risk_if_absent": "Partial coverage is the normal failure. Attackers land on the uncovered fraction. Drives cybersecurity, operational, and financial risk.",
+   "evidence": "EDR coverage as agents deployed divided by GV3 inventory count, by device class, including contractor and BYOD devices, plus agent health and tamper protection status.",
+   "weight_basis": "Deployment findings apply full value only at full coverage, which is why this control scores on measured coverage rather than a yes. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, found each 25 percentage point jump in EDR deployment across workstations and laptops correlated with an additional 10 percent decrease in breach likelihood, and ranked EDR the second most effective of twelve tracked controls. DBIR 2026 places ransomware in 48 percent of breaches, up from 44 percent.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "DE.CM-01",
+    "PR.PS-05",
+    "DE.AE-02"
+   ],
+   "cisa_cpg": "2.M, 3.A",
+   "winter_shield": "WS8: Protect internet-facing and end-user systems",
+   "insurance_control": "EDR at full coverage: core binding requirement",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Operational & Strategic, Financial & Economic",
+   "iso": {
+    "primary": [
+     "8.1",
+     "8.7"
+    ],
+    "supporting": [
+     "8.16"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "10.1",
+     "10.6",
+     "10.7"
+    ],
+    "supporting": [
+     "10.2",
+     "10.5",
+     "13.2",
+     "13.7"
+    ],
+    "note": ""
+   },
+   "scenarios": []
+  },
+  {
+   "ref": "DV2",
+   "area": "Protect Your Devices",
+   "scope": "Operating systems, applications, and server and cloud workloads",
+   "business_question": "Do you fix known, actively exploited security holes on a set schedule, and do you track whether the fix is complete, not partly done?",
+   "technical_question": "Do you patch on a risk-based schedule with a defined SLA for CISA Known Exploited Vulnerabilities, and do you measure the percent of KEV items fully remediated rather than partially remediated?",
+   "weight": 9,
+   "tier": "Tier 1",
+   "risk_if_absent": "Exploitation is the leading way in, and partial remediation leaves the exploited instance live. Drives cybersecurity, operational, and financial risk.",
+   "evidence": "Percent of KEV entries fully remediated, median days to full remediation, count of partially remediated CVEs, patch SLA by severity, cloud workload scan coverage.",
+   "weight_basis": "DBIR 2026 puts exploitation of vulnerabilities at 31 percent of initial access, up 55 percent year over year, and reports only 26 percent of CISA KEV vulnerabilities fully remediated in 2025, down from 38 percent, with 16 percent unremediated.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "ID.RA-01",
+    "ID.RA-06",
+    "PR.PS-02"
+   ],
+   "cisa_cpg": "1.E, 2.W, 5.A",
+   "winter_shield": "WS1: Risk-based vulnerability management",
+   "insurance_control": "Patch and vulnerability management: core binding requirement",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Operational & Strategic, Financial & Economic",
+   "iso": {
+    "primary": [
+     "8.8"
+    ],
+    "supporting": [
+     "5.7",
+     "8.19",
+     "8.32"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "7.1",
+     "7.2",
+     "7.3",
+     "7.4",
+     "7.7"
+    ],
+    "supporting": [
+     "2.2",
+     "7.5",
+     "7.6"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1"
+   ]
+  },
+  {
+   "ref": "DV3",
+   "area": "Protect Your Devices",
+   "scope": "Server, workload, cloud, and identity system configuration",
+   "business_question": "Do your servers, cloud systems, and login systems follow a documented security setup standard, and do you check for drift from the standard?",
+   "technical_question": "Do you apply documented hardening baselines such as CIS Benchmarks to devices, servers, cloud workloads, and identity systems, and check for configuration drift?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "Default and drifted configuration is the cheapest path in and the cheapest to close. Drives cybersecurity and operational risk.",
+   "evidence": "Baseline standard in use, CIS-CAT or OpenSCAP scores by system class, drift detection results and mean time to correct, cloud security posture findings.",
+   "weight_basis": "Marsh McLennan Cyber Risk Analytics Center, Using Data to Prioritize Cybersecurity Investments, April 6, 2023: organizations using automated hardening techniques which apply baseline security configurations to servers and operating systems are nearly six times less likely to have a cyber incident than organizations which do not, the largest effect of any control studied. Held at Tier 2 rather than Tier 1 because the figure is a claims correlation with budget, staffing, and sector as unseparated confounders, not a controlled effect.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "PR.PS-01",
+    "PR.IR-01"
+   ],
+   "cisa_cpg": "2.X, 2.A, 2.B",
+   "winter_shield": "WS8: Harden and protect systems",
+   "insurance_control": "Configuration hardening: insurer tracked",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Operational & Strategic",
+   "iso": {
+    "primary": [
+     "8.9"
+    ],
+    "supporting": [
+     "8.1",
+     "8.19"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "4.1",
+     "4.2"
+    ],
+    "supporting": [
+     "4.6",
+     "4.7",
+     "4.8"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S4"
+   ]
+  },
+  {
+   "ref": "DV4",
+   "area": "Protect Your Devices",
+   "scope": "End of life operating systems, applications, and edge hardware",
+   "business_question": "Do you track software and equipment no longer supported by its maker, and retire or wall off the equipment on a set schedule?",
+   "technical_question": "Do you track end of life operating systems, applications, and edge devices, and retire or isolate them on a defined schedule?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "End of life technology carries permanent unpatched holes and is disproportionately represented in real exploitation. Drives operational, financial, and cybersecurity risk.",
+   "evidence": "Inventory with support end dates, retirement schedule with budget attached, isolation controls for anything past end of life, count of end of life systems reachable from the internet.",
+   "weight_basis": "VulnCheck 2026 attributes 42.5 percent of 2025 exploited vulnerabilities to end of life or likely end of life edge devices. Sophos 2026 found 13 percent of identified Windows Server versions already end of life with a further 27 percent approaching end of life.",
+   "remediation_band": "Over 500K",
+   "nist": [
+    "ID.AM-08",
+    "PR.PS-02"
+   ],
+   "cisa_cpg": "2.Q, 1.A",
+   "winter_shield": "WS5: Track and retire end-of-life technology",
+   "insurance_control": "End-of-life replacement: insurer tracked",
+   "ten_k_risks": "Operational & Strategic, Financial & Economic, Cybersecurity & Data Privacy",
+   "iso": {
+    "primary": [],
+    "supporting": [
+     "5.9",
+     "8.8",
+     "8.9"
+    ],
+    "note": "ISO/IEC 27002 has no dedicated end-of-life control. Mapping is supporting only."
+   },
+   "cis": {
+    "primary": [
+     "2.2",
+     "12.1"
+    ],
+    "supporting": [
+     "1.1",
+     "2.1",
+     "9.1"
+    ],
+    "note": ""
+   },
+   "scenarios": []
+  },
+  {
+   "ref": "DV5",
+   "area": "Protect Your Devices",
+   "scope": "Change, release, and third-party agent and firmware updates",
+   "business_question": "Do you test software and firmware updates before they go live, with a way to undo them if something breaks, and hold outside providers to the same standard?",
+   "technical_question": "Do you test, stage, and stage-roll third-party agent, firmware, and application updates with a proven rollback path, and require the same of managed providers pushing changes into your environment?",
+   "weight": 6,
+   "tier": "Tier 3",
+   "risk_if_absent": "More mid-market downtime comes from your own changes and vendor pushes than from adversaries. A global vendor update with no staging is an unmanaged single point of failure. Drives operational and financial risk.",
+   "evidence": "Change approval records, staged rollout policy for security agents and firmware, documented and exercised rollback, contractual staging rights with managed providers, count of unplanned outages caused by change in the last 12 months.",
+   "weight_basis": "New in v2.0. No control in previous versions addressed self-inflicted or vendor-inflicted outage, despite disruption being the framework's stated target.",
+   "remediation_band": "Process only (under 25K)",
+   "nist": [
+    "PR.PS-01",
+    "ID.RA-07",
+    "GV.SC-07"
+   ],
+   "cisa_cpg": "2.X, 4.C",
+   "winter_shield": "No Winter SHIELD equivalent",
+   "insurance_control": "Change management: reviewed after 2024 vendor update outages",
+   "ten_k_risks": "Operational & Strategic, Financial & Economic",
+   "iso": {
+    "primary": [
+     "8.32"
+    ],
+    "supporting": [
+     "5.22",
+     "8.19",
+     "8.31"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [],
+    "supporting": [
+     "7.4",
+     "15.6",
+     "16.8"
+    ],
+    "note": "CIS Controls v8.1 has no change management safeguard. Mapping is supporting only."
+   },
+   "scenarios": [
+    "S3"
+   ]
+  },
+  {
+   "ref": "NW1",
+   "area": "Protect Your Networks",
+   "scope": "Internet facing systems, edge devices, and remote management interfaces",
+   "business_question": "Do you check, from the outside, what of the business is visible on the internet, and have you closed remote access points which should not be exposed?",
+   "technical_question": "Do you validate your internet-facing footprint by external scan rather than from memory, and remove direct exposure of remote access and management interfaces such as RDP?",
+   "weight": 9,
+   "tier": "Tier 1",
+   "risk_if_absent": "A question about unknown assets cannot be answered by the person who does not know about them. Unknown exposure is weaponized within hours. Drives cybersecurity and operational risk.",
+   "evidence": "External attack surface scan output dated within 90 days, delta count against the prior scan, exposed service list with owner and justification, confirmation RDP and management ports are closed or gated.",
+   "weight_basis": "GreyNoise 2026 puts the window from disclosure to exploitation for edge facing infrastructure at hours. VulnCheck 2026 reports all seven 2025 edge ransomware CVEs were enterprise VPN or firewall products.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "ID.AM-01",
+    "PR.IR-01",
+    "DE.CM-02"
+   ],
+   "cisa_cpg": "2.Q, 2.W, 1.A",
+   "winter_shield": "WS8: Inventory and protect internet-facing systems",
+   "insurance_control": "External attack surface: insurer scanned at quote",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Operational & Strategic",
+   "iso": {
+    "primary": [
+     "8.20"
+    ],
+    "supporting": [
+     "8.8",
+     "8.21",
+     "8.22"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "7.6"
+    ],
+    "supporting": [
+     "4.8",
+     "12.3",
+     "13.5"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1"
+   ]
+  },
+  {
+   "ref": "NW2",
+   "area": "Protect Your Networks",
+   "scope": "Email gateway, business email, and message filtering",
+   "business_question": "Does your email system block spoofed senders and screen incoming links and attachments for malware, across email, chat, and other messaging tools?",
+   "technical_question": "Do you authenticate email with SPF, DKIM, and DMARC at enforcement, and filter malicious links and attachments with sandboxing across email, chat, and collaboration platforms?",
+   "weight": 6,
+   "tier": "Tier 3",
+   "risk_if_absent": "Weak email controls enable phishing and business email compromise. The loss is frequent but rarely produces downtime, which is why the weight sits below the disruption controls. Drives cybersecurity and financial risk.",
+   "evidence": "DMARC policy at reject or quarantine, sandboxing coverage, blocked message reporting, coverage of Teams and Slack style channels, secure email gateway bypass rate.",
+   "weight_basis": "Coalition 2026 puts business email compromise at 31 percent of claims but an average loss of 27,000 dollars, the lowest severity of the major event types. KnowBe4 2026 records a 41 percent rise in Teams based attacks and a 49 percent rise in calendar invite phishing over six months. Mandiant 2026 shows email phishing down to 6 percent of initial infection vectors.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "PR.DS-02",
+    "DE.CM-01",
+    "PR.AT-01"
+   ],
+   "cisa_cpg": "2.M, 2.G",
+   "winter_shield": "WS7: Email authentication and content protection",
+   "insurance_control": "Email filtering and DMARC: core binding requirement",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Financial & Economic",
+   "iso": {
+    "primary": [
+     "5.14"
+    ],
+    "supporting": [
+     "6.3",
+     "8.7",
+     "8.23"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "9.5",
+     "9.6",
+     "9.7"
+    ],
+    "supporting": [
+     "9.2",
+     "9.3",
+     "14.2"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S2"
+   ]
+  },
+  {
+   "ref": "NW3",
+   "area": "Protect Your Networks",
+   "scope": "Wired, wireless, cloud, remote, guest, vendor, and OT traffic",
+   "business_question": "Are guest, vendor, remote, and operational systems kept separate from your core business systems, and have you tested whether the separation holds?",
+   "technical_question": "Do you segment networks so remote, guest, third-party, and operational technology traffic stays isolated from core systems, and do you test the segmentation rather than diagram the design?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "Flat networks let one foothold reach everything, and a diagram is not a test. Drives operational and cybersecurity risk, with safety stakes where OT is present.",
+   "evidence": "Segmentation design, VLAN or microsegmentation policy, results of a segmentation validation test, isolation of guest, vendor, and OT access, east-west traffic controls.",
+   "weight_basis": "DBIR 2026 places ransomware in 48 percent of breaches. Segmentation is a duration and blast radius control rather than an entry control, which places the control in Tier 2.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "PR.IR-01",
+    "PR.AA-05"
+   ],
+   "cisa_cpg": "2.F, 2.X",
+   "winter_shield": "WS8: Network protection through segmentation",
+   "insurance_control": "Network segmentation: insurer tracked",
+   "ten_k_risks": "Operational & Strategic, Cybersecurity & Data Privacy",
+   "iso": {
+    "primary": [
+     "8.22"
+    ],
+    "supporting": [
+     "8.20",
+     "8.21"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "12.2",
+     "13.4"
+    ],
+    "supporting": [
+     "3.12",
+     "12.4",
+     "13.9"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1"
+   ]
+  },
+  {
+   "ref": "NW4",
+   "area": "Protect Your Networks",
+   "scope": "Security logs from network, edge, server, and cloud systems",
+   "business_question": "Do you collect security records from your network, systems, and cloud in one place, and keep them long enough to investigate an incident?",
+   "technical_question": "Do you centrally collect security logs from network, edge, server, and cloud systems, with retention long enough to investigate, and have you confirmed edge and firewall retention defaults were raised?",
+   "weight": 8,
+   "tier": "Tier 2",
+   "risk_if_absent": "Without preserved logs you cannot detect an intrusion, size the breach, or prove scope to regulators and insurers. Unproven scope means notifying everyone. Drives cybersecurity, legal, and financial risk.",
+   "evidence": "Central log platform, source coverage against GV3 inventory, retention period per source in days, firewall and edge retention setting, two sample investigations end to end.",
+   "weight_basis": "Sophos 2026 names missing logs the second most common impediment in investigations, with retention issues doubling year over year, driven by firewall appliances defaulting to seven days and in some cases 24 hours.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "DE.CM-01",
+    "DE.AE-03",
+    "PR.PS-04"
+   ],
+   "cisa_cpg": "2.T, 2.U",
+   "winter_shield": "WS2: Protect and preserve security logs",
+   "insurance_control": "Logging and retention: insurer tracked, required for claim proof",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Legal & Regulatory, Financial & Economic",
+   "iso": {
+    "primary": [
+     "8.15"
+    ],
+    "supporting": [
+     "5.28",
+     "8.16",
+     "8.17"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "8.1",
+     "8.2",
+     "8.3",
+     "8.9",
+     "8.10"
+    ],
+    "supporting": [
+     "8.4",
+     "8.6",
+     "8.11",
+     "8.12",
+     "13.6"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1",
+    "S5"
+   ]
+  },
+  {
+   "ref": "NW5",
+   "area": "Protect Your Networks",
+   "scope": "Internet facing and business critical applications, SaaS, and APIs",
+   "business_question": "Do you regularly test your public-facing and business-critical applications for weaknesses, and does anything you build follow secure coding practices?",
+   "technical_question": "Do you run a risk-based vulnerability management program for internet facing and business critical applications, including SaaS and APIs, with secure development requirements for what you build?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "Unpatched or insecure applications raise intrusion likelihood, downtime, and notification exposure at the same time. Drives cybersecurity, operational, legal, and financial risk.",
+   "evidence": "Application scan reports, remediation SLAs by severity, secure development standard, API inventory reconciled to GV3, authenticated testing coverage.",
+   "weight_basis": "DBIR 2026 identifies Basic Web Application Attacks among the top three patterns across most regions and industries, alongside System Intrusion and Social Engineering.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "ID.RA-01",
+    "PR.PS-06",
+    "DE.CM-09"
+   ],
+   "cisa_cpg": "2.W, 5.A",
+   "winter_shield": "WS1 and WS8 applied to applications and APIs",
+   "insurance_control": "Application security: insurer tracked",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Operational & Strategic, Legal & Regulatory",
+   "iso": {
+    "primary": [
+     "8.8"
+    ],
+    "supporting": [
+     "8.25",
+     "8.26",
+     "8.28",
+     "8.29"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "16.2",
+     "16.6"
+    ],
+    "supporting": [
+     "13.10",
+     "16.1",
+     "16.4",
+     "16.5",
+     "16.12",
+     "16.13",
+     "18.2"
+    ],
+    "note": ""
+   },
+   "scenarios": []
+  },
+  {
+   "ref": "DA1",
+   "area": "Protect Your Data",
+   "scope": "Backups of critical data, systems, identity services, and virtualization management",
+   "business_question": "Do you keep backups of critical data and systems which an attacker cannot reach or alter, protected by separate logins, and test restoring from them?",
+   "technical_question": "Do you keep offline or immutable backups of critical data, systems, identity services, and virtualization management, protect the backup system itself with separate credentials, and test full restoration at scope?",
+   "weight": 10,
+   "tier": "Tier 1",
+   "risk_if_absent": "Backups the attacker reaches, or which fail on restore, turn an incident into a shutdown. Modern ransomware targets backups, identity, and virtualization specifically to deny recovery. Drives operational, financial, legal, and cybersecurity risk.",
+   "evidence": "Immutable or offline design, separate credential domain for backup infrastructure, last full scope restore test date and measured duration, backup of identity and virtualization management planes, restore success rate.",
+   "weight_basis": "Mandiant 2026 documents ransomware deliberately targeting backups, identity, and virtualization to deny recovery. Veeam 2026 reports only 28 percent of organizations hit by operational loss or encryption incidents fully recovered their data. DBIR 2026 places ransomware in 48 percent of breaches.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "PR.DS-11",
+    "RC.RP-01",
+    "RC.RP-04"
+   ],
+   "cisa_cpg": "2.R, 5.A",
+   "winter_shield": "WS6: Offline immutable backups with tested restoration",
+   "insurance_control": "Secured and tested backups: core binding requirement",
+   "ten_k_risks": "Operational & Strategic, Financial & Economic, Legal & Regulatory, Cybersecurity & Data Privacy",
+   "iso": {
+    "primary": [
+     "8.13"
+    ],
+    "supporting": [
+     "5.29",
+     "5.30",
+     "8.14"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "11.1",
+     "11.2",
+     "11.3",
+     "11.4",
+     "11.5"
+    ],
+    "supporting": [],
+    "note": ""
+   },
+   "scenarios": [
+    "S1"
+   ]
+  },
+  {
+   "ref": "DA2",
+   "area": "Protect Your Data",
+   "scope": "Data at rest, data in motion, and cloud and SaaS data",
+   "business_question": "Is sensitive data encrypted, both stored and while the data moves, including data held in cloud and outside software?",
+   "technical_question": "Do you encrypt sensitive data at rest and in transit, including data held in cloud and SaaS platforms, with managed keys?",
+   "weight": 5,
+   "tier": "Tier 3",
+   "risk_if_absent": "Unencrypted data turns a device loss into a reportable disclosure. Encryption reduces notification cost more than downtime. Drives cybersecurity and legal risk.",
+   "evidence": "Encryption standard, disk and database encryption coverage against GV3 inventory, key management approach and rotation, cloud and SaaS encryption settings.",
+   "weight_basis": "Weight set at Tier 3 because encryption addresses disclosure cost rather than operational disruption. Ransomware operators exfiltrate through authorized sessions, where data at rest encryption offers no protection. Sophos 2026 confirms exfiltration in 49.77 percent of ransomware cases.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "PR.DS-01",
+    "PR.DS-02"
+   ],
+   "cisa_cpg": "2.K, 2.L",
+   "winter_shield": "WS6: Protect critical data",
+   "insurance_control": "Encryption: insurer tracked and a privacy law driver",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Legal & Regulatory",
+   "iso": {
+    "primary": [
+     "8.24"
+    ],
+    "supporting": [
+     "5.14",
+     "5.23"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "3.6",
+     "3.10",
+     "3.11"
+    ],
+    "supporting": [
+     "3.9"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S5"
+   ]
+  },
+  {
+   "ref": "DA3",
+   "area": "Protect Your Data",
+   "scope": "Sensitive data discovery, classification, and access scope",
+   "business_question": "Do you know exactly where sensitive data lives, how the data is labeled, and who has access, based on real scans rather than guesswork?",
+   "technical_question": "Do you know where your sensitive data lives, classify the data, and limit access on a least-privilege basis across on premises, cloud, and SaaS, with tooling output rather than judgement as the evidence?",
+   "weight": 8,
+   "tier": "Tier 2",
+   "risk_if_absent": "Over broad access turns one compromised account into mass exfiltration, and the exposure is the single largest driver of extortion bargaining power. Drives cybersecurity, legal, and operational risk.",
+   "evidence": "Data discovery tooling output, classification coverage, count of sensitive stores open to all employees, count of accounts able to export all data, stale permission review records, public link inventory.",
+   "weight_basis": "Varonis 2025 reports 90 percent of organizations have exposed sensitive cloud data, 90 percent have sensitive files exposed to all employees through Copilot, 100 percent have at least one account able to export all data, and 66 percent have cloud data exposed to anonymous users.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "ID.AM-07",
+    "PR.AA-05",
+    "PR.DS-01"
+   ],
+   "cisa_cpg": "1.A, 2.E",
+   "winter_shield": "WS9: Reduce privileges and govern access to data",
+   "insurance_control": "Data access governance: insurer tracked",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Legal & Regulatory, Operational & Strategic",
+   "iso": {
+    "primary": [
+     "5.12",
+     "5.15",
+     "8.3"
+    ],
+    "supporting": [
+     "5.9",
+     "5.13",
+     "8.11",
+     "8.12"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "3.2",
+     "3.3",
+     "3.7"
+    ],
+    "supporting": [
+     "3.1",
+     "3.8",
+     "3.12",
+     "3.13",
+     "3.14",
+     "6.8"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1",
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "ref": "DA4",
+   "area": "Protect Your Data",
+   "scope": "Wire transfers, payment instructions, and vendor bank detail changes",
+   "business_question": "Before your team changes a payment or wire instruction, do they confirm the request through a separately verified phone number, not one supplied in the request?",
+   "technical_question": "Do you require out-of-band verification and dual authorization for payment instructions, wire transfers, and vendor bank detail changes, using a phone number pulled from a source independent of the request itself, such as a maintained vendor directory, rather than a number supplied in the email, call, or voicemail asking for the change?",
+   "weight": 6,
+   "tier": "Tier 3",
+   "risk_if_absent": "Business email compromise and funds transfer fraud are the most frequent cyber claims and are pure process failures. EDR and backups do not catch them. AI voice cloning now defeats a simple callback if the callback number itself came from the attacker. The loss is financial rather than operational. Drives financial and legal risk.",
+   "evidence": "Out-of-band verification policy naming an independent number source, dual authorization thresholds, vendor bank change verification process, finance team training records, count of attempted fraud caught by the process.",
+   "weight_basis": "Coalition 2026 puts business email compromise at 31 percent of claims with an average loss of 27,000 dollars, and funds transfer fraud at 27 percent of claims with an average loss of 141,000 dollars. High frequency, low disruption, which places the weight in Tier 3. Corrected in v2.0: v2.0 described these as among the costliest claims. FBI IC3 2025 Annual Report: businesses reported over 30 million dollars in BEC losses with a confirmed AI nexus, primarily voice cloning used to request a wire payment, which is why the control now names the callback number source as the control point rather than the callback itself.",
+   "remediation_band": "Process only (under 25K)",
+   "nist": [
+    "PR.AT-01",
+    "GV.PO-01",
+    "DE.CM-09"
+   ],
+   "cisa_cpg": "2.G, 4.A",
+   "winter_shield": "No Winter SHIELD equivalent. Closes the loop WS7 leaves open",
+   "insurance_control": "Funds transfer controls: crime and social engineering underwriting",
+   "ten_k_risks": "Financial & Economic, Operational & Strategic, Legal & Regulatory",
+   "iso": {
+    "primary": [
+     "5.3"
+    ],
+    "supporting": [
+     "5.14",
+     "6.3",
+     "6.8"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [],
+    "supporting": [
+     "9.5",
+     "14.2",
+     "14.6"
+    ],
+    "note": "CIS Controls v8.1 has no payment verification safeguard. Mapping is supporting only."
+   },
+   "scenarios": [
+    "S2"
+   ]
+  },
+  {
+   "ref": "DA5",
+   "area": "Protect Your Data",
+   "scope": "Data protection compliance and breach notification readiness",
+   "business_question": "Do you know your legal duties for protecting data and reporting a breach, and are you ready to notify the right people if one happens?",
+   "technical_question": "Do you map your data protection obligations across privacy law, contract, and sector rules, and maintain breach notification readiness including knowing what data would be reportable and to whom?",
+   "weight": 5,
+   "tier": "Tier 3",
+   "risk_if_absent": "A breach is a legal and disclosure event as well as a technical one. Not knowing what is reportable lengthens notification and raises legal cost. Drives legal, financial, and market risk.",
+   "evidence": "Obligation map by jurisdiction and contract, notification playbook with clock start definitions, record of reportable data classes by system, retained breach counsel, customer contract notification SLAs.",
+   "weight_basis": "Weight set at Tier 3 as a cost-of-loss control rather than a frequency or duration control. Its effect appears in post incident legal and notification spend, which NetDiligence 2025 tracks within crisis services costs.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "GV.OC-03",
+    "ID.IM-04",
+    "RS.CO-02"
+   ],
+   "cisa_cpg": "4.A, 4.B",
+   "winter_shield": "Supports WS10 disclosure readiness",
+   "insurance_control": "Privacy posture reviewed at underwriting",
+   "ten_k_risks": "Legal & Regulatory, Financial & Economic, Market & Competitive",
+   "iso": {
+    "primary": [
+     "5.5",
+     "5.31",
+     "5.34"
+    ],
+    "supporting": [
+     "5.24",
+     "5.26",
+     "5.33"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "17.2"
+    ],
+    "supporting": [
+     "3.1",
+     "3.2",
+     "3.4",
+     "17.4"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S5"
+   ]
+  },
+  {
+   "ref": "PE1",
+   "area": "Protect Your People",
+   "scope": "All staff, contractors, on-site partners, and help desk and support functions",
+   "business_question": "Are your people trained to spot scams, including fake executive phone or video calls, and does your help desk verify identity before resetting a password?",
+   "technical_question": "Do you train your people to identify and report threats across email, voice, and messaging, including AI-generated voice and video impersonation of executives or familiar contacts, run realistic phishing and vishing simulations, and equip help desk staff with identity verification procedures for password and MFA reset requests?",
+   "weight": 8,
+   "tier": "Tier 2",
+   "risk_if_absent": "Voice phishing and help desk impersonation now bypass email controls entirely, and a help desk MFA reset defeats your strongest authentication control. AI voice and video cloning has moved this from a theoretical risk to a reported loss category. Drives cybersecurity and operational risk.",
+   "evidence": "Training completion rates, phishing and vishing simulation click and report rates over time, help desk identity verification procedure and its exception rate, synthetic media awareness module completion for finance and executive-adjacent staff, reporting rate as the primary metric rather than click rate.",
+   "weight_basis": "Mandiant 2026 ranks voice phishing the second most common initial infection vector at 11 percent, while email phishing fell to 6 percent. DBIR 2026 places the human element in 62 percent of breaches and pretexting at 6 percent of initial access. KnowBe4 2026 reports 85.8 percent of phishing attacks were AI driven over six months. FBI IC3 2025 Annual Report: over 22,000 complaints reported an AI nexus with adjusted losses exceeding 893 million dollars, including voice cloning used in BEC, distress or grandparent scams, and investment fraud, and identifies finance and executive-adjacent staff as the consistent target population.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "PR.AT-01",
+    "PR.AT-02",
+    "PR.AA-03"
+   ],
+   "cisa_cpg": "2.I, 2.G, 4.C",
+   "winter_shield": "Supports WS3 and WS7 by reducing the human vector",
+   "insurance_control": "Awareness and phishing testing: insurer tracked",
+   "ten_k_risks": "Cybersecurity & Data Privacy, Operational & Strategic",
+   "iso": {
+    "primary": [
+     "6.3",
+     "6.8"
+    ],
+    "supporting": [],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "14.1",
+     "14.2",
+     "14.6",
+     "14.9"
+    ],
+    "supporting": [
+     "14.3",
+     "14.4",
+     "14.5",
+     "14.7",
+     "14.8",
+     "17.3"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "ref": "PE2",
+   "area": "Protect Your People",
+   "scope": "Executives, legal, communications, IT, finance, and key vendors",
+   "business_question": "Have you run a real incident drill with leadership and key vendors, covering ransomware, wire fraud, and a vendor outage, and fixed what the drill exposed?",
+   "technical_question": "Do you exercise your incident response plan with all stakeholders, with scenarios covering ransomware with data theft, funds transfer fraud, and a critical vendor outage, and do you carry the findings into remediation?",
+   "weight": 8,
+   "tier": "Tier 2",
+   "risk_if_absent": "An untested plan fails under pressure, and the failure shows up as hours of additional downtime. Drives operational, legal, financial, and market risk.",
+   "evidence": "Tested plan, last tabletop date and participant list including executives and legal, scenario coverage against the Loss Scenarios tab, after action items with owners and closure dates.",
+   "weight_basis": "Set at Tier 2. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, ranked incident response planning fourth among twelve tracked controls in reducing breach claim likelihood, behind EDR, logging and monitoring, and awareness and phishing testing, and noted planning also drives secondary gains in security behavior and control implementation. No percentage reduction was published for this control, the earlier v2.0 workbook's 13 percent figure does not appear in the source and has been removed rather than corrected. Weight reflects the ordinal ranking, not an unverified statistic.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "RS.MA-01",
+    "ID.IM-02",
+    "RC.RP-01"
+   ],
+   "cisa_cpg": "2.S, 5.A",
+   "winter_shield": "WS10: Exercise the incident response plan with all stakeholders",
+   "insurance_control": "Tested incident response plan: core binding requirement",
+   "ten_k_risks": "Operational & Strategic, Legal & Regulatory, Financial & Economic, Market & Competitive",
+   "iso": {
+    "primary": [
+     "5.24"
+    ],
+    "supporting": [
+     "5.26",
+     "5.27",
+     "5.29",
+     "5.30"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "17.4",
+     "17.7"
+    ],
+    "supporting": [
+     "17.5",
+     "17.6",
+     "17.8",
+     "17.9"
+    ],
+    "note": ""
+   },
+   "scenarios": []
+  },
+  {
+   "ref": "PE3",
+   "area": "Protect Your People",
+   "scope": "Hiring, onboarding, offboarding, and security policy foundation",
+   "business_question": "Do you verify the identity of new hires and contractors, including remote interviews where someone might fake a voice or video, and control access from day one to their last day?",
+   "technical_question": "Do you screen new hires and contractors appropriately, verify identity at hire including for remote and video-interviewed roles where a candidate might use voice or video spoofing to obtain network access, and govern access at onboarding and offboarding with completion records?",
+   "weight": 6,
+   "tier": "Tier 3",
+   "risk_if_absent": "Weak hiring and offboarding leaves orphaned access and, increasingly, fraudulent employees inside the perimeter. Remote video interviewing has created a distinct new path where a spoofed candidate's goal is network access rather than a paycheck. Drives legal, operational, and cybersecurity risk.",
+   "evidence": "Background check policy, remote identity verification procedure covering video interview integrity checks, onboarding and offboarding access checklists with completion records, time from departure to access removal, reconciliation of active accounts to active employees.",
+   "weight_basis": "Mandiant 2026 attributes part of the rise in global median dwell time to 14 days to DPRK IT worker operations. Varonis 2025 reports 88 percent of organizations carry stale but enabled ghost user accounts. FBI IC3 2025 Annual Report documents voice and video spoofing during remote job interviews, noting audio and lip movement misalignment as an observable indicator, with the goal typically network access rather than direct financial loss.",
+   "remediation_band": "Process only (under 25K)",
+   "nist": [
+    "PR.AA-01",
+    "GV.RR-04",
+    "ID.AM-05"
+   ],
+   "cisa_cpg": "2.E, 1.E",
+   "winter_shield": "Foundation for WS9 access governance",
+   "insurance_control": "Joiner mover leaver controls: insurer tracked",
+   "ten_k_risks": "Legal & Regulatory, Operational & Strategic, Cybersecurity & Data Privacy",
+   "iso": {
+    "primary": [
+     "5.11",
+     "6.1",
+     "6.5"
+    ],
+    "supporting": [
+     "5.18",
+     "6.2",
+     "6.4",
+     "6.6"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "6.1",
+     "6.2"
+    ],
+    "supporting": [
+     "5.1",
+     "5.3",
+     "14.1"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S5"
+   ]
+  },
+  {
+   "ref": "PE4",
+   "area": "Protect Your People",
+   "scope": "Remote, hybrid, traveling workers, and off premises company devices",
+   "business_question": "Are laptops and devices used outside the office protected with encryption, screen privacy, and a safe way to dispose of old equipment?",
+   "technical_question": "Do you secure remote and home work environments and company devices off premises, covering managed enrollment, full disk encryption, screen privacy, and secure disposal of media?",
+   "weight": 5,
+   "tier": "Tier 3",
+   "risk_if_absent": "The workplace is everywhere. Unmanaged home setups extend the attack surface into uncontrolled space. Drives operational, cybersecurity, and legal risk.",
+   "evidence": "Remote work policy, managed enrollment percentage, full disk encryption coverage on remote devices, secure disposal process and certificates.",
+   "weight_basis": "Set at Tier 3 because the underlying protection is delivered by ID1, DV1, and DA2 measured at full coverage. This control exists to stop remote and BYOD populations being excluded from those denominators.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "PR.PS-01",
+    "PR.DS-01",
+    "PR.AA-05"
+   ],
+   "cisa_cpg": "2.K, 2.X",
+   "winter_shield": "Extends WS3, WS8, and WS9 to the remote workforce",
+   "insurance_control": "Remote device security: cuts across MFA, EDR, and encryption",
+   "ten_k_risks": "Operational & Strategic, Cybersecurity & Data Privacy, Legal & Regulatory",
+   "iso": {
+    "primary": [
+     "6.7",
+     "7.9",
+     "8.1"
+    ],
+    "supporting": [
+     "7.7"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "3.6",
+     "4.11"
+    ],
+    "supporting": [
+     "4.1",
+     "4.3",
+     "4.5",
+     "4.10",
+     "4.12",
+     "12.7",
+     "14.8"
+    ],
+    "note": ""
+   },
+   "scenarios": []
+  },
+  {
+   "ref": "PA1",
+   "area": "Protect Your Partnerships",
+   "scope": "Vendors, SaaS platforms, managed providers, and development partners",
+   "business_question": "Do you rank vendors by risk and monitor their security on an ongoing basis, instead of relying on a one-time questionnaire?",
+   "technical_question": "Do you maintain a tiered vendor inventory and verify the security posture of critical vendors through continuous external monitoring and evidence, rather than through a questionnaire and an attestation alone?",
+   "weight": 9,
+   "tier": "Tier 1",
+   "risk_if_absent": "Unmanaged vendor risk transfers their failures to your balance sheet and your customers, and the category grows fastest in the data. Drives operational, legal, market, and cybersecurity risk.",
+   "evidence": "Tiered vendor inventory reconciled to spend and to system access, percent of tier 1 vendors under continuous monitoring, SOC 2 or equivalent with scope and exceptions read rather than filed, evidence of vendor patching timelines.",
+   "weight_basis": "DBIR 2026 reports third-party involvement in 48 percent of breaches, up 60 percent year over year after doubling the year before, and finds only 23 percent of third-party organizations fully remediated missing or improperly secured cloud MFA. SecurityScorecard 2026 reports 78 percent of organizations cover under 50 percent of their vendor ecosystem while 90 percent remain confident of seamless continuity.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "GV.SC-01",
+    "GV.SC-04",
+    "GV.SC-07"
+   ],
+   "cisa_cpg": "1.G, 1.I",
+   "winter_shield": "WS4: Manage third-party risk",
+   "insurance_control": "Vendor and supply chain risk: insurer tracked",
+   "ten_k_risks": "Operational & Strategic, Legal & Regulatory, Market & Competitive, Cybersecurity & Data Privacy",
+   "iso": {
+    "primary": [
+     "5.19",
+     "5.21",
+     "5.22"
+    ],
+    "supporting": [
+     "5.20",
+     "5.23"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "15.1",
+     "15.2",
+     "15.3",
+     "15.5",
+     "15.6"
+    ],
+    "supporting": [
+     "15.4",
+     "15.7"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S3"
+   ]
+  },
+  {
+   "ref": "PA2",
+   "area": "Protect Your Partnerships",
+   "scope": "Vendor access to your systems, data, and accounts",
+   "business_question": "Do vendors get only the access they need to your systems, with strong login security, and is the access removed the moment the engagement ends?",
+   "technical_question": "Do you govern and least-privilege the access vendors and providers hold to your systems, data, and cloud accounts, require phishing-resistant authentication on those accounts, and remove access promptly when an engagement ends?",
+   "weight": 8,
+   "tier": "Tier 2",
+   "risk_if_absent": "Vendor accounts and integrations are a standing path in, and lingering access after an engagement ends is a breach waiting for a schedule. Drives operational, cybersecurity, and legal risk.",
+   "evidence": "Vendor access inventory, least privilege scoping per vendor, authentication method on vendor accounts, access expiry dates, offboarding records with dates, OAuth and SaaS-to-SaaS integration review.",
+   "weight_basis": "CrowdStrike 2026 attributes 35 percent of cloud incidents to valid account abuse. Varonis 2025 reports 52 percent of employees use high risk OAuth applications, the same integration path vendors use.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "GV.SC-04",
+    "PR.AA-05",
+    "PR.AA-01"
+   ],
+   "cisa_cpg": "1.G, 2.E",
+   "winter_shield": "WS4 and WS9: Third-party risk and privilege reduction",
+   "insurance_control": "Third-party access governance: insurer tracked",
+   "ten_k_risks": "Operational & Strategic, Cybersecurity & Data Privacy, Legal & Regulatory",
+   "iso": {
+    "primary": [
+     "5.15",
+     "5.18"
+    ],
+    "supporting": [
+     "5.19",
+     "5.20",
+     "8.2",
+     "8.5"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "6.1",
+     "6.2",
+     "6.8"
+    ],
+    "supporting": [
+     "5.3",
+     "6.3",
+     "6.4",
+     "15.6"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S3"
+   ]
+  },
+  {
+   "ref": "PA3",
+   "area": "Protect Your Partnerships",
+   "scope": "On-site vendors, contractors, building systems, and OT",
+   "business_question": "Do you control who is allowed to enter your buildings and operational areas, including visitors, vendors, and contractors?",
+   "technical_question": "Do you govern physical and on-site access for visitors, vendors, and contractors, including building and operational technology systems, and protect any physical sites you operate?",
+   "weight": 4,
+   "tier": "Tier 3",
+   "risk_if_absent": "On-site vendors and building systems are an overlooked path to core and safety systems. Drives operational and cybersecurity risk, with safety stakes where critical infrastructure is present.",
+   "evidence": "Visitor and vendor sign in, escort policy, locked server and network rooms, segregated OT and building system access, contractor offboarding.",
+   "weight_basis": "Set at Tier 3 for the general population. Where operational technology is present, the Sector Overlay tab replaces this control with a scored OT control set at Tier 1 and Tier 2 weights.",
+   "remediation_band": "Process only (under 25K)",
+   "nist": [
+    "PR.AA-06",
+    "ID.AM-01"
+   ],
+   "cisa_cpg": "2.O, 1.A",
+   "winter_shield": "WS4 and WS8 applied to on-site third parties and OT",
+   "insurance_control": "Physical and on-site access: lower insurer signal",
+   "ten_k_risks": "Operational & Strategic, Cybersecurity & Data Privacy, Geopolitical & Environmental",
+   "iso": {
+    "primary": [
+     "7.1",
+     "7.2",
+     "7.3"
+    ],
+    "supporting": [
+     "5.19",
+     "7.4",
+     "7.6"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [],
+    "supporting": [
+     "13.9"
+    ],
+    "note": "CIS Controls v8.1 gives limited coverage of physical security. Mapping is supporting only."
+   },
+   "scenarios": []
+  },
+  {
+   "ref": "PA4",
+   "area": "Protect Your Partnerships",
+   "scope": "Vendor concentration and single points of failure",
+   "business_question": "Have you identified every vendor whose failure would stop a critical process, and do you have a backup plan for each one?",
+   "technical_question": "Have you identified every vendor or platform which supports a critical process with no tested alternative, and do you hold a documented fallback or exit plan for each?",
+   "weight": 8,
+   "tier": "Tier 2",
+   "risk_if_absent": "Concentration converts one vendor's incident into your outage, and no security control you own will shorten the outage. This is the disruption exposure most often missing from a vendor program. Drives operational, financial, and market risk.",
+   "evidence": "Critical process to vendor map from the Critical Processes tab, list of single points of failure with no alternative, documented fallback or exit plan per item, last exit or failover test date, contractual data portability terms.",
+   "weight_basis": "New in v2.0. DBIR 2026 places third-party involvement at 48 percent of breaches. SecurityScorecard 2026 reports 90 percent of leaders believe operations would continue seamlessly through a critical vendor incident while 78 percent cover under half their ecosystem, which is a confidence gap rather than a capability.",
+   "remediation_band": "Process only (under 25K)",
+   "nist": [
+    "GV.SC-02",
+    "GV.SC-08",
+    "ID.AM-04"
+   ],
+   "cisa_cpg": "1.G, 1.I",
+   "winter_shield": "No Winter SHIELD equivalent",
+   "insurance_control": "Concentration and aggregation: a carrier portfolio concern now reaching insureds",
+   "ten_k_risks": "Operational & Strategic, Financial & Economic, Market & Competitive",
+   "iso": {
+    "primary": [
+     "5.30",
+     "8.14"
+    ],
+    "supporting": [
+     "5.21",
+     "5.22",
+     "5.29"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [],
+    "supporting": [
+     "15.3",
+     "15.5",
+     "15.7"
+    ],
+    "note": "CIS Controls v8.1 has no vendor concentration safeguard. Mapping is supporting only."
+   },
+   "scenarios": [
+    "S3"
+   ]
+  },
+  {
+   "ref": "PA5",
+   "area": "Protect Your Partnerships",
+   "scope": "Contractual notification, restoration, and audit terms",
+   "business_question": "Do your key vendor contracts require them to report a breach within hours, commit to restoring service, and let you audit their security?",
+   "technical_question": "Do your critical vendor contracts carry a breach notification SLA measured in hours, restoration commitments, subcontractor disclosure, audit rights, and a defined communication channel for use during an incident?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "Without contractual terms you learn about your vendor's incident from the news and wait in line for restoration behind their larger customers. Drives operational, legal, and market risk.",
+   "evidence": "Contract clause inventory across tier 1 vendors, notification SLA in hours, restoration and service credit terms, subcontractor disclosure obligation, named incident contact and out of band channel, audit rights exercised at least once.",
+   "weight_basis": "New in v2.0. SecurityScorecard 2026 reports 55 percent of organizations still coordinate with vendors during a breach by phone, meeting, or email, and 60 percent take eight days or more to remediate a high severity issue.",
+   "remediation_band": "Process only (under 25K)",
+   "nist": [
+    "GV.SC-05",
+    "GV.SC-06",
+    "GV.SC-08"
+   ],
+   "cisa_cpg": "1.G, 1.H, 1.I",
+   "winter_shield": "Supports WS4 through contract",
+   "insurance_control": "Contractual notification and restoration terms: reviewed at underwriting",
+   "ten_k_risks": "Operational & Strategic, Legal & Regulatory, Market & Competitive",
+   "iso": {
+    "primary": [
+     "5.20"
+    ],
+    "supporting": [
+     "5.19",
+     "5.21",
+     "5.22"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "15.4"
+    ],
+    "supporting": [
+     "15.2",
+     "15.5",
+     "15.7"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S3"
+   ]
+  },
+  {
+   "ref": "UP1",
+   "area": "Protect Your Uptime",
+   "scope": "Around the clock detection, triage, and containment authority",
+   "business_question": "Do you have someone watching for attacks around the clock, with pre-approved authority to shut systems down fast, and a guaranteed response time?",
+   "technical_question": "Do you have detection and response coverage outside business hours, with a named responder, pre-delegated authority to isolate systems without waiting for executive approval, and a contractual response time?",
+   "weight": 10,
+   "tier": "Tier 1",
+   "risk_if_absent": "Attackers work when you do not. Every hour between compromise and containment is an hour of dwell, exfiltration, and eventual downtime. This is the highest impact control on disruption duration. Drives operational, financial, and cybersecurity risk.",
+   "evidence": "Hours of monitoring coverage, named provider or internal rota with contractual response time, pre-delegated containment authority in writing, mean time to detect and mean time to contain over the last four incidents, out of hours escalation test result.",
+   "weight_basis": "Sophos 2026 reports 88.10 percent of ransomware was deployed during non-business hours and 78.85 percent of exfiltration occurred off hours, and records median dwell of 2 days for managed detection cases against 5 days for reactive incident response cases. Mandiant 2026 documents access handoffs between actors in under 30 seconds.",
+   "remediation_band": "100K to 500K",
+   "nist": [
+    "DE.CM-01",
+    "DE.AE-06",
+    "RS.MA-02",
+    "RS.MI-01"
+   ],
+   "cisa_cpg": "2.T, 2.S, 3.A",
+   "winter_shield": "Supports WS2 and WS10 by making logs and plans operational",
+   "insurance_control": "24/7 monitoring and MDR: increasingly a binding requirement",
+   "ten_k_risks": "Operational & Strategic, Financial & Economic, Cybersecurity & Data Privacy",
+   "iso": {
+    "primary": [
+     "5.25",
+     "5.26",
+     "8.16"
+    ],
+    "supporting": [
+     "5.24",
+     "6.8",
+     "8.15"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "13.1",
+     "17.1",
+     "17.5"
+    ],
+    "supporting": [
+     "8.11",
+     "10.7",
+     "13.2",
+     "13.11",
+     "17.3"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1",
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "ref": "UP2",
+   "area": "Protect Your Uptime",
+   "scope": "Recovery time and recovery point objectives, proven by test",
+   "business_question": "Have you set a target for how fast you need to recover and how much data loss you accept, and proven you meet the target with a real test?",
+   "technical_question": "Have you defined recovery time and recovery point objectives for each critical process and proven them by full-scope restoration test within the last 12 months, with the measured result recorded rather than the target?",
+   "weight": 9,
+   "tier": "Tier 1",
+   "risk_if_absent": "Confidence in recovery is not recovery capability, and the gap only appears during the incident. An unmeasured RTO is a guess your insurance waiting period is priced against. Drives operational and financial risk.",
+   "evidence": "RTO and RPO per critical process, last full scope test date, measured restore duration against target, scope of what was restored, gap register with owners.",
+   "weight_basis": "Veeam 2026 reports 90 percent of security leaders were highly to extremely confident of recovering inside their defined RTOs, while only 28 percent of organizations suffering operational loss or encryption fully recovered their data, 29 percent ended with data loss, downtime, or business disruption, and 38 percent experienced extended downtime of critical systems.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "RC.RP-01",
+    "RC.RP-02",
+    "RC.RP-04",
+    "RC.RP-05"
+   ],
+   "cisa_cpg": "5.A, 2.R",
+   "winter_shield": "Extends WS6 from backup existence to proven restoration",
+   "insurance_control": "Tested recovery: insurer tracked, sets the BI waiting period",
+   "ten_k_risks": "Operational & Strategic, Financial & Economic",
+   "iso": {
+    "primary": [
+     "5.30",
+     "8.13"
+    ],
+    "supporting": [
+     "5.29",
+     "8.14"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "11.1",
+     "11.5"
+    ],
+    "supporting": [
+     "11.2",
+     "11.4"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1"
+   ]
+  },
+  {
+   "ref": "UP3",
+   "area": "Protect Your Uptime",
+   "scope": "Manual workarounds and degraded-mode operating procedures",
+   "business_question": "Do your most critical business processes keep running without computers for a while, and have staff practiced the workaround?",
+   "technical_question": "Do your top critical processes have documented manual or degraded-mode operating procedures which keep the business running without IT, and have staff exercised the procedures in the last 12 months?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "Revenue stops when the process stops, not when the server stops. A workable manual path converts a shutdown into a slowdown. Drives operational, financial, and market risk.",
+   "evidence": "Documented workaround per critical process, last exercise date and participants, maximum duration the workaround sustains, dependencies the workaround still requires, customer communication plan for degraded mode.",
+   "weight_basis": "New in v2.0. Veeam 2026 reports 38 percent of organizations experienced extended downtime of critical systems, which is the exposure this control addresses directly and no v2.0 control addressed at all.",
+   "remediation_band": "Process only (under 25K)",
+   "nist": [
+    "RC.RP-03",
+    "ID.IM-01"
+   ],
+   "cisa_cpg": "5.A",
+   "winter_shield": "No Winter SHIELD equivalent",
+   "insurance_control": "Business continuity: reviewed for BI underwriting",
+   "ten_k_risks": "Operational & Strategic, Financial & Economic, Market & Competitive",
+   "iso": {
+    "primary": [
+     "5.29",
+     "5.30"
+    ],
+    "supporting": [],
+    "note": ""
+   },
+   "cis": {
+    "primary": [],
+    "supporting": [],
+    "note": "CIS Controls v8.1 does not address manual or degraded-mode operations. No mapping."
+   },
+   "scenarios": [
+    "S3"
+   ]
+  },
+  {
+   "ref": "UP4",
+   "area": "Protect Your Uptime",
+   "scope": "Process to system to vendor dependency mapping",
+   "business_question": "Do you know which systems, data, and vendors each critical business process depends on, and do you update the map every year?",
+   "technical_question": "Do you maintain a dependency map from each critical process to the systems, data, identities, and vendors the process requires, and refresh the map at least annually?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "Without a dependency map, recovery sequencing is improvised during the worst hours of the year, and restoration order determines total downtime. Drives operational and financial risk.",
+   "evidence": "Dependency map per critical process, recovery sequencing order derived from the map, identity and authentication dependencies identified, vendor dependencies reconciled to PA4, last refresh date.",
+   "weight_basis": "New in v2.0. Mandiant 2026 documents ransomware targeting identity and virtualization management, which are dependencies rather than assets and are routinely missing from recovery plans.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "ID.AM-04",
+    "ID.AM-05",
+    "RC.RP-03"
+   ],
+   "cisa_cpg": "1.A, 5.A",
+   "winter_shield": "Supports WS6 and WS10 recovery sequencing",
+   "insurance_control": "Dependency mapping: reviewed for BI and contingent BI underwriting",
+   "ten_k_risks": "Operational & Strategic, Financial & Economic",
+   "iso": {
+    "primary": [
+     "5.9",
+     "5.30"
+    ],
+    "supporting": [
+     "5.19",
+     "5.21"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [],
+    "supporting": [
+     "1.1",
+     "2.1",
+     "3.8",
+     "12.4",
+     "15.1",
+     "15.3"
+    ],
+    "note": "CIS Controls v8.1 has no process dependency mapping safeguard. Mapping is supporting only."
+   },
+   "scenarios": [
+    "S3"
+   ]
+  },
+  {
+   "ref": "UP5",
+   "area": "Protect Your Uptime",
+   "scope": "Crisis management, external response capability, and disclosure execution",
+   "business_question": "Do you have response help lined up in advance, including forensics, legal, and communications support, and have you already decided your stance on paying a ransom?",
+   "technical_question": "Do you hold pre-arranged incident response, forensics, breach counsel, and communications capability with defined activation authority, plus a decided position on ransom payment before you need one?",
+   "weight": 7,
+   "tier": "Tier 2",
+   "risk_if_absent": "Negotiating retainers during an incident costs days and bargaining power. An undecided ransom position turns a technical decision into a board argument mid-outage. Drives operational, legal, financial, and market risk.",
+   "evidence": "Signed retainers or panel arrangements with response times, named activation authority and threshold, ransom payment position approved in advance, holding statements drafted, out of band communication method tested, insurer notification requirements understood.",
+   "weight_basis": "New in v2.0, splitting execution capability from PE2 exercise. Coalition 2026 shows active claims management stabilizing loss trends, with global severity down 19 percent year over year to an average of 116,000 dollars.",
+   "remediation_band": "25K to 100K",
+   "nist": [
+    "RS.MA-01",
+    "RS.CO-02",
+    "RS.CO-03",
+    "RC.CO-03"
+   ],
+   "cisa_cpg": "2.S, 4.A, 4.B",
+   "winter_shield": "WS10: Exercise the plan, extended to execution capability",
+   "insurance_control": "Panel counsel, forensics retainer, ransom position: carrier required",
+   "ten_k_risks": "Operational & Strategic, Legal & Regulatory, Financial & Economic, Market & Competitive",
+   "iso": {
+    "primary": [
+     "5.24",
+     "5.26"
+    ],
+    "supporting": [
+     "5.5",
+     "5.6",
+     "5.28"
+    ],
+    "note": ""
+   },
+   "cis": {
+    "primary": [
+     "17.4",
+     "17.5",
+     "17.6"
+    ],
+    "supporting": [
+     "17.2",
+     "17.8"
+    ],
+    "note": ""
+   },
+   "scenarios": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "S1",
+   "name": "Ransomware with data theft and denied recovery",
+   "note": "The severity event. Coalition 2026 average loss 262,000 dollars, DBIR 2026 ransomware present in 48 percent of breaches.",
+   "chain": [
+    {
+     "ref": "NW1",
+     "stage": "Entry: exposed edge"
+    },
+    {
+     "ref": "DV2",
+     "stage": "Entry: unpatched exploit"
+    },
+    {
+     "ref": "ID1",
+     "stage": "Entry: credential and session theft"
+    },
+    {
+     "ref": "PE1",
+     "stage": "Entry: vishing and help desk reset"
+    },
+    {
+     "ref": "ID2",
+     "stage": "Escalation: standing privilege"
+    },
+    {
+     "ref": "NW3",
+     "stage": "Spread: flat network"
+    },
+    {
+     "ref": "UP1",
+     "stage": "Detection: off hours containment"
+    },
+    {
+     "ref": "NW4",
+     "stage": "Investigation: log retention"
+    },
+    {
+     "ref": "DA3",
+     "stage": "Impact: exfiltration scope"
+    },
+    {
+     "ref": "DA1",
+     "stage": "Recovery: immutable tested backups"
+    },
+    {
+     "ref": "UP2",
+     "stage": "Recovery: proven RTO"
+    },
+    {
+     "ref": "UP5",
+     "stage": "Recovery: crisis execution"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "name": "Business email compromise and funds transfer fraud",
+   "note": "The frequency event. Coalition 2026: 31 percent and 27 percent of claims, average loss 27,000 and 141,000 dollars.",
+   "chain": [
+    {
+     "ref": "NW2",
+     "stage": "Entry: email authentication and filtering"
+    },
+    {
+     "ref": "ID1",
+     "stage": "Entry: session and token theft"
+    },
+    {
+     "ref": "PE1",
+     "stage": "Entry: staff and help desk"
+    },
+    {
+     "ref": "ID4",
+     "stage": "Detection: anomalous sign in"
+    },
+    {
+     "ref": "DA4",
+     "stage": "Interruption: out of band payment verification"
+    },
+    {
+     "ref": "GV4",
+     "stage": "Transfer: social engineering sublimit"
+    },
+    {
+     "ref": "UP5",
+     "stage": "Recovery: recall and notification speed"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "name": "Critical vendor or SaaS outage",
+   "note": "The concentration event. DBIR 2026: third-party involvement in 48 percent of breaches, up 60 percent year over year.",
+   "chain": [
+    {
+     "ref": "PA1",
+     "stage": "Exposure: vendor posture"
+    },
+    {
+     "ref": "PA2",
+     "stage": "Exposure: vendor access"
+    },
+    {
+     "ref": "PA4",
+     "stage": "Exposure: single point of failure"
+    },
+    {
+     "ref": "PA5",
+     "stage": "Response: contractual terms"
+    },
+    {
+     "ref": "DV5",
+     "stage": "Trigger: unstaged vendor change"
+    },
+    {
+     "ref": "UP4",
+     "stage": "Response: dependency map"
+    },
+    {
+     "ref": "UP3",
+     "stage": "Continuity: manual workaround"
+    },
+    {
+     "ref": "GV4",
+     "stage": "Transfer: contingent business interruption"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "name": "Cloud and SaaS tenancy compromise",
+   "note": "The identity event. CrowdStrike 2026: 82 percent of detections malware free, 35 percent of cloud incidents involved valid accounts.",
+   "chain": [
+    {
+     "ref": "ID1",
+     "stage": "Entry: phishing-resistant authentication"
+    },
+    {
+     "ref": "ID3",
+     "stage": "Entry: tokens and service accounts"
+    },
+    {
+     "ref": "ID2",
+     "stage": "Escalation: privileged roles"
+    },
+    {
+     "ref": "DV3",
+     "stage": "Exposure: configuration and drift"
+    },
+    {
+     "ref": "ID5",
+     "stage": "Exposure: agent permissions"
+    },
+    {
+     "ref": "ID4",
+     "stage": "Detection: identity telemetry"
+    },
+    {
+     "ref": "UP1",
+     "stage": "Containment: off hours response"
+    },
+    {
+     "ref": "DA3",
+     "stage": "Impact: data exposure scope"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "name": "Insider, offboarding, and mass data exfiltration",
+   "note": "The quiet event. Varonis 2025: 88 percent hold enabled ghost users, 100 percent have an account able to export all data.",
+   "chain": [
+    {
+     "ref": "PE3",
+     "stage": "Entry: screening and offboarding"
+    },
+    {
+     "ref": "ID3",
+     "stage": "Exposure: access review"
+    },
+    {
+     "ref": "DA3",
+     "stage": "Exposure: data discovery and scope"
+    },
+    {
+     "ref": "DA2",
+     "stage": "Impact: encryption and key control"
+    },
+    {
+     "ref": "NW4",
+     "stage": "Detection: log coverage"
+    },
+    {
+     "ref": "UP1",
+     "stage": "Detection: response coverage"
+    },
+    {
+     "ref": "GV2",
+     "stage": "Impact: knowing what matters"
+    },
+    {
+     "ref": "DA5",
+     "stage": "Cost: notification readiness"
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "verification": [
+   {
+    "name": "Asserted",
+    "multiplier": 0.4,
+    "meaning": "Executive states the control exists. No document reviewed."
+   },
+   {
+    "name": "Documented",
+    "multiplier": 0.55,
+    "meaning": "A written policy, standard, or design document exists."
+   },
+   {
+    "name": "Evidenced",
+    "multiplier": 0.7,
+    "meaning": "A report, export, or console screenshot shows the control operating."
+   },
+   {
+    "name": "Tested",
+    "multiplier": 0.85,
+    "meaning": "The control was exercised against a real or simulated failure in the last 12 months."
+   },
+   {
+    "name": "Independently validated",
+    "multiplier": 1.0,
+    "meaning": "An outside assessor, auditor, or red team confirmed operation in the last 12 months."
+   }
+  ],
+  "control_tiers": [
+   {
+    "tier": "Tier 1",
+    "weight_range": "Weight 9 to 10",
+    "meaning": "Load bearing. A gap here caps reported readiness at 60 percent regardless of every other score."
+   },
+   {
+    "tier": "Tier 2",
+    "weight_range": "Weight 7 to 8",
+    "meaning": "High contribution to loss frequency or loss duration."
+   },
+   {
+    "tier": "Tier 3",
+    "weight_range": "Weight 4 to 6",
+    "meaning": "Foundational, regulatory, or emerging. Real but lower measured contribution."
+   }
+  ],
+  "floor_rules": [
+   {
+    "rule": "Floor rule 1",
+    "text": "Any Tier 1 control marked No caps reported readiness at 60 percent."
+   },
+   {
+    "rule": "Floor rule 2",
+    "text": "Any Tier 1 control below 50 percent enterprise coverage caps reported readiness at 60 percent."
+   },
+   {
+    "rule": "Floor rule 3",
+    "text": "Any Tier 1 control at verification tier Asserted caps reported readiness at 60 percent."
+   }
+  ],
+  "floor_cap": 0.6
+ },
+ "critical_process_columns": [
+  "#",
+  "Business Process",
+  "Process Owner",
+  "Revenue or Cost at Risk per Day ($)",
+  "Max Tolerable Downtime (hours)",
+  "Demonstrated RTO (hours, tested)",
+  "Gap (hours)",
+  "Supporting Systems",
+  "Critical Vendors",
+  "Single Point of Failure? (Y/N)",
+  "Manual Workaround Exists? (Y/N)",
+  "Last Workaround Exercise",
+  "Estimated Cost of a 5-Day Outage ($)"
+ ],
+ "cadence": {
+  "activities": [
+   {
+    "activity": "Full assessment",
+    "frequency": "Annual",
+    "scope": "All 38 controls, with evidence review. Sets the baseline."
+   },
+   {
+    "activity": "Leading indicator refresh",
+    "frequency": "Quarterly",
+    "scope": "The indicator table below. Trend matters more than level."
+   },
+   {
+    "activity": "Tier 1 control check",
+    "frequency": "Monthly",
+    "scope": "Ten controls only. Coverage and verification status."
+   },
+   {
+    "activity": "External attack surface scan",
+    "frequency": "Quarterly",
+    "scope": "Feeds NW1. Report the delta against the prior scan, not the total."
+   },
+   {
+    "activity": "Board or sponsor reporting",
+    "frequency": "Quarterly",
+    "scope": "Reported readiness, critical asset gap, weakest scenario, and the Tier 1 failing count."
+   },
+   {
+    "activity": "Scenario re-scoring",
+    "frequency": "Semi-annual",
+    "scope": "Or immediately after any material change to vendors, architecture, or the critical process list."
+   }
+  ],
+  "indicators": [
+   {
+    "indicator": "EDR coverage",
+    "control": "DV1",
+    "measure": "Agents deployed divided by GV3 inventory count",
+    "frequency": "Monthly",
+    "target": "100 percent",
+    "owner": "Security operations"
+   },
+   {
+    "indicator": "KEV full remediation rate",
+    "control": "DV2",
+    "measure": "Percent of CISA KEV items fully remediated",
+    "frequency": "Monthly",
+    "target": "Above 90 percent within SLA",
+    "owner": "IT operations"
+   },
+   {
+    "indicator": "Median days to full KEV remediation",
+    "control": "DV2",
+    "measure": "Scanner survival curve",
+    "frequency": "Monthly",
+    "target": "Under 14 days for internet facing",
+    "owner": "IT operations"
+   },
+   {
+    "indicator": "Phishing-resistant enrollment",
+    "control": "ID1",
+    "measure": "Percent of admins and remote users on FIDO2 or certificate auth",
+    "frequency": "Monthly",
+    "target": "100 percent of admins",
+    "owner": "Identity owner"
+   },
+   {
+    "indicator": "Standing privileged accounts",
+    "control": "ID2",
+    "measure": "Count of accounts with standing admin",
+    "frequency": "Monthly",
+    "target": "Trending to zero",
+    "owner": "Identity owner"
+   },
+   {
+    "indicator": "Mean time to detect",
+    "control": "UP1",
+    "measure": "Detection timestamp minus first attacker action",
+    "frequency": "Per incident",
+    "target": "Under 24 hours",
+    "owner": "Detection provider"
+   },
+   {
+    "indicator": "Mean time to contain",
+    "control": "UP1",
+    "measure": "Containment timestamp minus detection",
+    "frequency": "Per incident",
+    "target": "Under 4 hours",
+    "owner": "Detection provider"
+   },
+   {
+    "indicator": "Out of hours escalation test",
+    "control": "UP1",
+    "measure": "Unannounced call test outside business hours",
+    "frequency": "Quarterly",
+    "target": "Response inside contracted SLA",
+    "owner": "Security operations"
+   },
+   {
+    "indicator": "Days since full scope restore test",
+    "control": "UP2",
+    "measure": "Calendar days",
+    "frequency": "Monthly",
+    "target": "Under 180",
+    "owner": "IT operations"
+   },
+   {
+    "indicator": "Measured RTO against target",
+    "control": "UP2",
+    "measure": "Tested restore duration divided by target",
+    "frequency": "Per test",
+    "target": "At or under 1.0",
+    "owner": "IT operations"
+   },
+   {
+    "indicator": "Tier 1 vendors under continuous monitoring",
+    "control": "PA1",
+    "measure": "Monitored divided by tier 1 count",
+    "frequency": "Quarterly",
+    "target": "100 percent",
+    "owner": "Vendor risk owner"
+   },
+   {
+    "indicator": "Vendor single points of failure without a fallback",
+    "control": "PA4",
+    "measure": "Count from the Critical Processes tab",
+    "frequency": "Quarterly",
+    "target": "Trending to zero",
+    "owner": "COO"
+   },
+   {
+    "indicator": "Phishing and vishing report rate",
+    "control": "PE1",
+    "measure": "Reported divided by delivered simulations",
+    "frequency": "Quarterly",
+    "target": "Above 40 percent reporting",
+    "owner": "Awareness owner"
+   },
+   {
+    "indicator": "Days since executive tabletop",
+    "control": "PE2",
+    "measure": "Calendar days",
+    "frequency": "Quarterly",
+    "target": "Under 180",
+    "owner": "Named GV1 owner"
+   },
+   {
+    "indicator": "Unplanned outages caused by change",
+    "control": "DV5",
+    "measure": "Count in trailing 12 months",
+    "frequency": "Quarterly",
+    "target": "Trending to zero",
+    "owner": "IT operations"
+   },
+   {
+    "indicator": "Coverage gap on critical assets",
+    "control": "GV2",
+    "measure": "Enterprise readiness minus critical asset readiness",
+    "frequency": "Quarterly",
+    "target": "Under 5 points",
+    "owner": "Named GV1 owner"
+   }
+  ]
+ },
+ "ot_overlay": [
+  {
+   "ref": "OT1",
+   "weight": 9,
+   "tier": "Tier 1",
+   "question": "Is the OT or production network separated from the corporate network by an enforced boundary, with no flat path from a compromised office endpoint to a control system?",
+   "risk_if_absent": "A corporate ransomware event which reaches production stops revenue, not only email. DBIR 2026 records 3,627 manufacturing incidents, among the largest verticals in the dataset.",
+   "evidence": "Boundary design and rule set, results of a segmentation validation test, documented data flows crossing the boundary, jump host or broker configuration."
+  },
+  {
+   "ref": "OT2",
+   "weight": 9,
+   "tier": "Tier 1",
+   "question": "Do you hold a current inventory of control systems, PLCs, HMIs, historians, and their firmware versions, including end of life status?",
+   "risk_if_absent": "OT assets outlive IT assets by decades and sit outside standard discovery. Unknown control systems cannot be patched, isolated, or recovered.",
+   "evidence": "OT asset register with firmware and support status, discovery method used, count of end of life devices, owner per asset."
+  },
+  {
+   "ref": "OT3",
+   "weight": 8,
+   "tier": "Tier 2",
+   "question": "Is vendor and integrator remote access to control systems brokered, time bound, session recorded, and approved per session rather than standing?",
+   "risk_if_absent": "Integrator remote access is the most common OT entry path and is usually a permanent tunnel nobody owns.",
+   "evidence": "Remote access broker configuration, list of standing OT tunnels, session recordings, per session approval records, vendor account authentication method."
+  },
+  {
+   "ref": "OT4",
+   "weight": 8,
+   "tier": "Tier 2",
+   "question": "Have you tested recovery of control systems and production data specifically, rather than assuming IT backups cover them?",
+   "risk_if_absent": "Control system recovery involves configuration, firmware, and licences which standard backup jobs miss. Discovering the gap during an outage adds days.",
+   "evidence": "OT specific backup scope, last control system restore test date and measured duration, offline copies of engineering workstations and project files, licence and configuration escrow."
+  },
+  {
+   "ref": "OT5",
+   "weight": 7,
+   "tier": "Tier 2",
+   "question": "Are safety instrumented systems isolated from both IT and OT networks, with changes controlled and physically verifiable?",
+   "risk_if_absent": "Safety systems carry consequences beyond downtime. A cyber pathway into safety functions is a life safety issue and a regulatory one.",
+   "evidence": "Safety system network isolation evidence, change control records, physical key or switch controls, functional safety assessment date."
+  }
+ ],
+ "sources": [
+  {
+   "source": "Verizon DBIR 2026",
+   "findings": "Exploitation of vulnerabilities is the leading initial access vector at 31 percent, up 55 percent year over year. Ransomware present in 48 percent of breaches, up from 44 percent. Third-party involvement in 48 percent of breaches, up 60 percent after doubling the prior year. Credential abuse at 13 percent of initial access, and stolen credentials at 39 percent within the System Intrusion pattern. Human element in 62 percent of breaches. Only 26 percent of CISA KEV vulnerabilities fully remediated in 2025, down from 38 percent. Only 23 percent of third-party organizations fully remediated missing cloud MFA. Median ransom paid 139,875 dollars, with 69 percent of victims not paying."
+  },
+  {
+   "source": "Sophos Active Adversary Report 2026",
+   "findings": "661 cases from November 2024 to October 2025. 88.10 percent of ransomware deployed during non-business hours, 78.85 percent of exfiltration off hours. Median dwell 2 days for MDR cases against 5 days for IR cases. Attackers reach Active Directory at a median 3.4 hours, 70 percent faster year over year, while time to detection of the attempt rose 16 percent. Exfiltration at 78.83 hours from attack start but only 1.87 hours before detection. Confirmed exfiltration in 49.77 percent of ransomware cases. Missing logs the second most common investigative impediment, driven by firewall retention defaults of seven days and in some cases 24 hours. 13 percent of identified Windows Server versions end of life, with 27 percent approaching."
+  },
+  {
+   "source": "Coalition Cyber Claims Report 2026",
+   "findings": "Global claims frequency 1.54 percent, up 3 percent. Global claims severity down 19 percent to an average loss of 116,000 dollars. Business email compromise 31 percent of claims, frequency 0.47 percent, average loss 27,000 dollars. Funds transfer fraud 27 percent of claims, average loss 141,000 dollars. Ransomware frequency flat at 0.32 percent, average loss 262,000 dollars."
+  },
+  {
+   "source": "Veeam Data Trust and Resilience Report 2026",
+   "findings": "Survey of more than 900 security leaders. 90 percent highly to extremely confident of recovering within defined RTOs. Only 28 percent of organizations suffering operational loss or encryption fully recovered their data. 29 percent ended with data loss, downtime, or business disruption. 38 percent experienced extended downtime of critical systems. Nearly 3 in 10 had a cyber incident causing data loss, downtime, or disruption in 12 months."
+  },
+  {
+   "source": "Mandiant M-Trends 2026",
+   "findings": "Exploits the top initial infection vector for a sixth year at 32 percent. Voice phishing second at 11 percent. Email phishing down to 6 percent from 14 percent. Global median dwell time risen to 14 days from 11, driven by espionage and DPRK IT worker operations. Access handoffs between actors observed in under 30 seconds. Ransomware targeting backups, identity, and virtualization to deny recovery."
+  },
+  {
+   "source": "CrowdStrike Global Threat Report 2026",
+   "findings": "82 percent of detections malware free. Valid account abuse in 35 percent of cloud incidents. Identity centric cross-domain intrusion as the dominant pattern."
+  },
+  {
+   "source": "Varonis State of Data Security 2025",
+   "findings": "90 percent of organizations have exposed sensitive cloud data. 88 percent have stale but enabled ghost users. 98 percent have unverified applications including unsanctioned AI, averaging 1,200 unofficial apps. 52 percent of employees use high risk OAuth apps. 99 percent have sensitive data exposed to AI tools. 90 percent have sensitive files exposed to all employees through M365 Copilot. 100 percent have at least one account able to export all data. 66 percent have cloud data exposed to anonymous users."
+  },
+  {
+   "source": "SecurityScorecard Supply Chain 2026",
+   "findings": "78 percent of organizations cover under 50 percent of their total vendor ecosystem. 90 percent remain confident operations would continue seamlessly through a critical vendor incident. 55 percent still coordinate with vendors during a breach by phone, meeting, or email. 60 percent take eight days or more to remediate a high severity issue. Only 9 percent oversee more than three quarters of their ecosystem."
+  },
+  {
+   "source": "VulnCheck State of Exploitation: Network Edge 2026",
+   "findings": "42.5 percent of 2025 exploited vulnerabilities affected end of life or likely end of life edge devices. All seven edge ransomware CVEs were enterprise VPN or firewall products."
+  },
+  {
+   "source": "GreyNoise State of the Edge 2026",
+   "findings": "Window from disclosure to exploitation compressed to hours for edge facing infrastructure."
+  },
+  {
+   "source": "NetDiligence Cyber Claims Study 2025",
+   "findings": "98 percent of claims came from organizations under 2 billion dollars in revenue, totalling 2.4 billion dollars. Ransomware and business email compromise the two leading causes of loss, near 55 percent of SME claims in 2024. 4 percent of SME claims exceeded 1 million dollars. Large companies at 2 percent of claims drove 51 percent of total incident cost. Insurer payouts covered 69 percent of incident cost for SMEs and 27 percent for large companies."
+  },
+  {
+   "source": "KnowBe4 Phishing Threat Trends Volume 7, 2026",
+   "findings": "85.8 percent of phishing attacks AI driven over six months. 41 percent rise in Teams based attacks. 49 percent rise in calendar invite phishing. 31.4 percent increase in phishing evading secure email gateways."
+  },
+  {
+   "source": "Cisco State of AI Security 2026",
+   "findings": "83 percent of organizations plan agentic AI while 29 percent feel ready. Excessive agency named a primary vulnerability category. Agent protocols an unmonitored attack surface."
+  },
+  {
+   "source": "Microsoft Digital Defense Report 2025",
+   "findings": "Phishing-resistant MFA blocks over 99 percent of identity based attacks."
+  },
+  {
+   "source": "WEF Global Cybersecurity Outlook 2026",
+   "findings": "CEOs rank cyber enabled fraud their top concern while CISOs rank ransomware and supply chain resilience, a divergence between boardroom and front line priorities."
+  },
+  {
+   "source": "Marsh McLennan, Using Data to Prioritize Cybersecurity Investments (April 6, 2023)",
+   "findings": "Automated configuration hardening techniques correlated with organizations being nearly six times less likely to have a cyber incident, the largest effect of any of the twelve controls studied. Top five controls by effectiveness: hardening techniques, privileged access management, endpoint detection and response, logging and monitoring, and patched systems."
+  },
+  {
+   "source": "Marsh McLennan Cyber Risk Intelligence Center report (August 27, 2025)",
+   "findings": "Each 25 percentage point jump in EDR deployment across workstations and laptops correlated with an additional 10 percent decrease in breach likelihood. Phishing-resistant MFA correlated with 9 percent lower breach likelihood than non-resistant MFA. Incident response planning ranked fourth of twelve controls by effectiveness, behind EDR, logging and monitoring, and awareness and phishing testing, with no percentage figure published for the control. Findings are correlational, drawn from Marsh's Cyber Self-Assessment paired against claims data, and are not adjusted for a control group."
+  },
+  {
+   "source": "FBI IC3 2025 Annual Report",
+   "findings": "1,008,597 complaints and 20.877 billion dollars in reported losses across all of internet-enabled crime, up 26 percent year over year. Investment fraud the largest loss category at 8.6 billion dollars, driven substantially by cryptocurrency investment scams at 7.2 billion dollars. BEC held near 3 billion dollars in reported losses across 24,768 complaints. Over 22,000 complaints carried a reported AI nexus with adjusted losses exceeding 893 million dollars, including voice cloning in BEC, distress and grandparent scams, and investment fraud, and voice or video spoofing during remote job interviews aimed at network access. This is victim-reported crime data across the general public and all business sizes, not enterprise breach telemetry or claims data from insured organizations, and is used in this workbook to confirm fraud pattern existence and growth rather than to derive control weights."
+  },
+  {
+   "source": "NIST CSF 2.0",
+   "findings": "Reference framework for the crosswalk. Six functions: Govern, Identify, Protect, Detect, Respond, Recover."
+  },
+  {
+   "source": "CISA Cross-Sector Cybersecurity Performance Goals 2.0",
+   "findings": "Voluntary baseline goals used in the crosswalk. Mapping is directional and should be confirmed against the current CPG release before publication."
+  },
+  {
+   "source": "FBI Operation Winter SHIELD",
+   "findings": "Ten key cyber defenses. Launched January 28, 2026. Voluntary, no regulatory force. Retained in v2.0 as a supporting reference only, not as a weighting input, because the campaign has a limited shelf life and carries no published effect data."
+  },
+  {
+   "source": "SEC Form 10-K risk categories",
+   "findings": "Financial and Economic, Cybersecurity and Data Privacy, Legal and Regulatory, Operational and Strategic, Market and Competitive, Geopolitical and Environmental."
+  },
+  {
+   "source": "IBM and Ponemon Institute, Cost of a Data Breach Report 2026",
+   "findings": "Global average breach cost of 4.99 million dollars, up 12 percent. United States average of 11.5 million dollars, a record. Mean time to identify and contain a breach of 247 days. Phishing was the top initial attack vector for the fourth year in a row. AI-driven attacks rose 56 percent and added 1 million dollars on average per breach. Security teams using AI and automation extensively cut breach time by 65 days and cost by 1.93 million dollars. Used for context in the repository. Not a weighting input."
+  }
+ ],
+ "validation": [
+  {
+   "test": "V1. Retrospective validity",
+   "method": "Score ten documented incidents against v2.0 using only facts publicly known before the incident date. Report how many would have scored above 70 percent enterprise readiness, and how many would have been caught by the floor rules or a scenario minimum.",
+   "metric": "Candidate cases: KNP Logistics, Sensata Technologies, Change Healthcare, MGM Resorts, Clorox, Anchor Industries, plus four mid-market cases from claims data.",
+   "reporting_rule": "Publish the misses. A framework with no published misses has not been tested."
+  },
+  {
+   "test": "V2. Inter-rater reliability",
+   "method": "Two independent assessors score the same five organizations blind, without conferring. Compare control level scores and the composite.",
+   "metric": "Correlation across control scores, plus the count of controls where the two answers differ by more than one verification tier or 20 coverage points.",
+   "reporting_rule": "A correlation under 0.8 means the questions still carry too much interpretation and need further decomposition."
+  },
+  {
+   "test": "V3. Predictive tracking",
+   "method": "Recruit twenty portfolio companies. Record baseline v2.0 scores, then track claims, downtime hours, and mean time to contain over 24 months.",
+   "metric": "Correlation between baseline scenario minimum score and subsequent downtime hours. Note the confound: Coalition 2026 reports global severity already down 19 percent year over year, so any improvement must be measured against the market trend rather than against the baseline alone.",
+   "reporting_rule": "Publish the result whichever way the result falls. State the confound in the publication."
+  }
+ ],
+ "weight_notes": [
+  {
+   "topic": "Scale",
+   "text": "1 to 10. v2.0 used 3 to 5, which permitted at most 1.67 times differentiation while the underlying evidence spans a far wider range. A scale which asserts differentiation and then removes the differentiation is worse than no scale."
+  },
+  {
+   "topic": "Tier 1, weight 9 to 10",
+   "text": "Controls where the evidence shows a direct effect on whether a disruption happens or how long the disruption lasts. Ten controls. A gap in any one caps reported readiness at 60 percent."
+  },
+  {
+   "topic": "Tier 2, weight 7 to 8",
+   "text": "Controls with measured contribution to loss frequency or duration, but where the effect is mediated by other controls."
+  },
+  {
+   "topic": "Tier 3, weight 4 to 6",
+   "text": "Foundational, regulatory, or emerging controls. Real contribution, mostly to cost of loss rather than to occurrence or duration."
+  },
+  {
+   "topic": "Removed from v2.0",
+   "text": "Four control-effect figures attributed to carrier studies (a six times reduction from configuration hardening, a 10 percent reduction per 25 percent EDR deployment, a 9 percent reduction from phishing-resistant over standard MFA, and a 13 percent reduction in material event likelihood from exercise programs) were not traceable to a locatable primary source during this revision. They no longer appear in any weight rationale. Reinstate any of them with a full citation if the source is located."
+  },
+  {
+   "topic": "What weights are not",
+   "text": "They are not effect sizes. They are not probabilities. They are a defensible ordering of where to spend next, and they should be adjusted to your own risk appetite and sector."
+  },
+  {
+   "topic": "Known confounders",
+   "text": "Every control study available to this framework draws on organizations which chose to implement the control. Budget, staffing, sector, and management attention travel with the control and are not separated out. Coalition 2026 also reports global severity down 19 percent year over year, so improvement following adoption cannot be attributed to adoption without a control group."
+  }
+ ],
+ "iso_titles": {
+  "5.1": "Policies for information security",
+  "5.2": "Information security roles and responsibilities",
+  "5.3": "Segregation of duties",
+  "5.4": "Management responsibilities",
+  "5.5": "Contact with authorities",
+  "5.6": "Contact with special interest groups",
+  "5.7": "Threat intelligence",
+  "5.8": "Information security in project management",
+  "5.9": "Inventory of information and other associated assets",
+  "5.10": "Acceptable use of information and other associated assets",
+  "5.11": "Return of assets",
+  "5.12": "Classification of information",
+  "5.13": "Labelling of information",
+  "5.14": "Information transfer",
+  "5.15": "Access control",
+  "5.16": "Identity management",
+  "5.17": "Authentication information",
+  "5.18": "Access rights",
+  "5.19": "Information security in supplier relationships",
+  "5.20": "Addressing information security within supplier agreements",
+  "5.21": "Managing information security in the ICT supply chain",
+  "5.22": "Monitoring, review and change management of supplier services",
+  "5.23": "Information security for use of cloud services",
+  "5.24": "Information security incident management planning and preparation",
+  "5.25": "Assessment and decision on information security events",
+  "5.26": "Response to information security incidents",
+  "5.27": "Learning from information security incidents",
+  "5.28": "Collection of evidence",
+  "5.29": "Information security during disruption",
+  "5.30": "ICT readiness for business continuity",
+  "5.31": "Legal, statutory, regulatory and contractual requirements",
+  "5.32": "Intellectual property rights",
+  "5.33": "Protection of records",
+  "5.34": "Privacy and protection of PII",
+  "5.35": "Independent review of information security",
+  "5.36": "Compliance with policies, rules and standards for information security",
+  "5.37": "Documented operating procedures",
+  "6.1": "Screening",
+  "6.2": "Terms and conditions of employment",
+  "6.3": "Information security awareness, education and training",
+  "6.4": "Disciplinary process",
+  "6.5": "Responsibilities after termination or change of employment",
+  "6.6": "Confidentiality or non-disclosure agreements",
+  "6.7": "Remote working",
+  "6.8": "Information security event reporting",
+  "7.1": "Physical security perimeters",
+  "7.2": "Physical entry",
+  "7.3": "Securing offices, rooms and facilities",
+  "7.4": "Physical security monitoring",
+  "7.5": "Protecting against physical and environmental threats",
+  "7.6": "Working in secure areas",
+  "7.7": "Clear desk and clear screen",
+  "7.8": "Equipment siting and protection",
+  "7.9": "Security of assets off-premises",
+  "7.10": "Storage media",
+  "7.11": "Supporting utilities",
+  "7.12": "Cabling security",
+  "7.13": "Equipment maintenance",
+  "7.14": "Secure disposal or re-use of equipment",
+  "8.1": "User endpoint devices",
+  "8.2": "Privileged access rights",
+  "8.3": "Information access restriction",
+  "8.4": "Access to source code",
+  "8.5": "Secure authentication",
+  "8.6": "Capacity management",
+  "8.7": "Protection against malware",
+  "8.8": "Management of technical vulnerabilities",
+  "8.9": "Configuration management",
+  "8.10": "Information deletion",
+  "8.11": "Data masking",
+  "8.12": "Data leakage prevention",
+  "8.13": "Information backup",
+  "8.14": "Redundancy of information processing facilities",
+  "8.15": "Logging",
+  "8.16": "Monitoring activities",
+  "8.17": "Clock synchronization",
+  "8.18": "Use of privileged utility programs",
+  "8.19": "Installation of software on operational systems",
+  "8.20": "Networks security",
+  "8.21": "Security of network services",
+  "8.22": "Segregation of networks",
+  "8.23": "Web filtering",
+  "8.24": "Use of cryptography",
+  "8.25": "Secure development life cycle",
+  "8.26": "Application security requirements",
+  "8.27": "Secure system architecture and engineering principles",
+  "8.28": "Secure coding",
+  "8.29": "Security testing in development and acceptance",
+  "8.30": "Outsourced development",
+  "8.31": "Separation of development, test and production environments",
+  "8.32": "Change management",
+  "8.33": "Test information",
+  "8.34": "Protection of information systems during audit testing"
+ },
+ "cis_safeguards": {
+  "1.1": "Establish and Maintain Detailed Enterprise Asset Inventory",
+  "1.2": "Address Unauthorized Assets",
+  "1.3": "Use an Active Discovery Tool",
+  "1.4": "Use Dynamic Host Configuration Protocol (DHCP) Logging to Update Enterprise Asset Inventory",
+  "1.5": "Use a Passive Asset Discovery Tool",
+  "2.1": "Establish and Maintain a Software Inventory",
+  "2.2": "Ensure Authorized Software is Currently Supported",
+  "2.3": "Address Unauthorized Software",
+  "2.4": "Use Automated Software Inventory Tools",
+  "2.5": "Allowlist Authorized Software",
+  "2.6": "Allowlist Authorized Libraries",
+  "2.7": "Allowlist Authorized Scripts",
+  "3.1": "Establish and Maintain a Data Management Process",
+  "3.2": "Establish and Maintain a Data Inventory",
+  "3.3": "Configure Data Access Control Lists",
+  "3.4": "Enforce Data Retention",
+  "3.5": "Securely Dispose of Data",
+  "3.6": "Encrypt Data on End-User Devices",
+  "3.7": "Establish and Maintain a Data Classification Scheme",
+  "3.8": "Document Data Flows",
+  "3.9": "Encrypt Data on Removable Media",
+  "3.10": "Encrypt Sensitive Data in Transit",
+  "3.11": "Encrypt Sensitive Data at Rest",
+  "3.12": "Segment Data Processing and Storage Based on Sensitivity",
+  "3.13": "Deploy a Data Loss Prevention Solution",
+  "3.14": "Log Sensitive Data Access",
+  "4.1": "Establish and Maintain a Secure Configuration Process",
+  "4.2": "Establish and Maintain a Secure Configuration Process for Network Infrastructure",
+  "4.3": "Configure Automatic Session Locking on Enterprise Assets",
+  "4.4": "Implement and Manage a Firewall on Servers",
+  "4.5": "Implement and Manage a Firewall on End-User Devices",
+  "4.6": "Securely Manage Enterprise Assets and Software",
+  "4.7": "Manage Default Accounts on Enterprise Assets and Software",
+  "4.8": "Uninstall or Disable Unnecessary Services on Enterprise Assets and Software",
+  "4.9": "Configure Trusted DNS Servers on Enterprise Assets",
+  "4.10": "Enforce Automatic Device Lockout on Portable End-User Devices",
+  "4.11": "Enforce Remote Wipe Capability on Portable End-User Devices",
+  "4.12": "Separate Enterprise Workspaces on Mobile End-User Devices",
+  "5.1": "Establish and Maintain an Inventory of Accounts",
+  "5.2": "Use Unique Passwords",
+  "5.3": "Disable Dormant Accounts",
+  "5.4": "Restrict Administrator Privileges to Dedicated Administrator Accounts",
+  "5.5": "Establish and Maintain an Inventory of Service Accounts",
+  "5.6": "Centralize Account Management",
+  "6.1": "Establish an Access Granting Process",
+  "6.2": "Establish an Access Revoking Process",
+  "6.3": "Require MFA for Externally-Exposed Applications",
+  "6.4": "Require MFA for Remote Network Access",
+  "6.5": "Require MFA for Administrative Access",
+  "6.6": "Establish and Maintain an Inventory of Authentication and Authorization Systems",
+  "6.7": "Centralize Access Control",
+  "6.8": "Define and Maintain Role-Based Access Control",
+  "7.1": "Establish and Maintain a Vulnerability Management Process",
+  "7.2": "Establish and Maintain a Remediation Process",
+  "7.3": "Perform Automated Operating System Patch Management",
+  "7.4": "Perform Automated Application Patch Management",
+  "7.5": "Perform Automated Vulnerability Scans of Internal Enterprise Assets",
+  "7.6": "Perform Automated Vulnerability Scans of Externally-Exposed Enterprise Assets",
+  "7.7": "Remediate Detected Vulnerabilities",
+  "8.1": "Establish and Maintain an Audit Log Management Process",
+  "8.2": "Collect Audit Logs",
+  "8.3": "Ensure Adequate Audit Log Storage",
+  "8.4": "Standardize Time Synchronization",
+  "8.5": "Collect Detailed Audit Logs",
+  "8.6": "Collect DNS Query Audit Logs",
+  "8.7": "Collect URL Request Audit Logs",
+  "8.8": "Collect Command-Line Audit Logs",
+  "8.9": "Centralize Audit Logs",
+  "8.10": "Retain Audit Logs",
+  "8.11": "Conduct Audit Log Reviews",
+  "8.12": "Collect Service Provider Logs",
+  "9.1": "Ensure Use of Only Fully Supported Browsers and Email Clients",
+  "9.2": "Use DNS Filtering Services",
+  "9.3": "Maintain and Enforce Network-Based URL Filters",
+  "9.4": "Restrict Unnecessary or Unauthorized Browser and Email Client Extensions",
+  "9.5": "Implement DMARC",
+  "9.6": "Block Unnecessary File Types",
+  "9.7": "Deploy and Maintain Email Server Anti-Malware Protections",
+  "10.1": "Deploy and Maintain Anti-Malware Software",
+  "10.2": "Configure Automatic Anti-Malware Signature Updates",
+  "10.3": "Disable Autorun and Autoplay for Removable Media",
+  "10.4": "Configure Automatic Anti-Malware Scanning of Removable Media",
+  "10.5": "Enable Anti-Exploitation Features",
+  "10.6": "Centrally Manage Anti-Malware Software",
+  "10.7": "Use Behavior-Based Anti-Malware Software",
+  "11.1": "Establish and Maintain a Data Recovery Process",
+  "11.2": "Perform Automated Backups",
+  "11.3": "Protect Recovery Data",
+  "11.4": "Establish and Maintain an Isolated Instance of Recovery Data",
+  "11.5": "Test Data Recovery",
+  "12.1": "Ensure Network Infrastructure is Up-to-Date",
+  "12.2": "Establish and Maintain a Secure Network Architecture",
+  "12.3": "Securely Manage Network Infrastructure",
+  "12.4": "Establish and Maintain Architecture Diagram(s)",
+  "12.5": "Centralize Network Authentication, Authorization, and Auditing (AAA)",
+  "12.6": "Use of Secure Network Management and Communication Protocols",
+  "12.7": "Ensure Remote Devices Use a VPN and are Connecting to an Enterprise's AAA Infrastructure",
+  "12.8": "Establish and Maintain Dedicated Computing Resources for All Administrative Work",
+  "13.1": "Centralize Security Event Alerting",
+  "13.2": "Deploy a Host-Based Intrusion Detection Solution",
+  "13.3": "Deploy a Network Intrusion Detection Solution",
+  "13.4": "Perform Traffic Filtering Between Network Segments",
+  "13.5": "Manage Access Control for Remote Assets",
+  "13.6": "Collect Network Traffic Flow Logs",
+  "13.7": "Deploy a Host-Based Intrusion Prevention Solution",
+  "13.8": "Deploy a Network Intrusion Prevention Solution",
+  "13.9": "Deploy Port-Level Access Control",
+  "13.10": "Perform Application Layer Filtering",
+  "13.11": "Tune Security Event Alerting Thresholds",
+  "14.1": "Establish and Maintain a Security Awareness Program",
+  "14.2": "Train Workforce Members to Recognize Social Engineering Attacks",
+  "14.3": "Train Workforce Members on Authentication Best Practices",
+  "14.4": "Train Workforce on Data Handling Best Practices",
+  "14.5": "Train Workforce Members on Causes of Unintentional Data Exposure",
+  "14.6": "Train Workforce Members on Recognizing and Reporting Security Incidents",
+  "14.7": "Train Workforce on How to Identify and Report if Their Enterprise Assets are Missing Security Updates",
+  "14.8": "Train Workforce on the Dangers of Connecting to and Transmitting Enterprise Data Over Insecure Networks",
+  "14.9": "Conduct Role-Specific Security Awareness and Skills Training",
+  "15.1": "Establish and Maintain an Inventory of Service Providers",
+  "15.2": "Establish and Maintain a Service Provider Management Policy",
+  "15.3": "Classify Service Providers",
+  "15.4": "Ensure Service Provider Contracts Include Security Requirements",
+  "15.5": "Assess Service Providers",
+  "15.6": "Monitor Service Providers",
+  "15.7": "Securely Decommission Service Providers",
+  "16.1": "Establish and Maintain a Secure Application Development Process",
+  "16.2": "Establish and Maintain a Process to Accept and Address Software Vulnerabilities",
+  "16.3": "Perform Root Cause Analysis on Security Vulnerabilities",
+  "16.4": "Establish and Manage an Inventory of Third-Party Software Components",
+  "16.5": "Use Up-to-Date and Trusted Third-Party Software Components",
+  "16.6": "Establish and Maintain a Severity Rating System and Process for Application Vulnerabilities",
+  "16.7": "Use Standard Hardening Configuration Templates for Application Infrastructure",
+  "16.8": "Separate Production and Non-Production Systems",
+  "16.9": "Train Developers in Application Security Concepts and Secure Coding",
+  "16.10": "Apply Secure Design Principles in Application Architectures",
+  "16.11": "Use Vetted Modules or Services for Application Security Components",
+  "16.12": "Implement Code-Level Security Checks",
+  "16.13": "Conduct Application Penetration Testing",
+  "16.14": "Conduct Threat Modeling",
+  "17.1": "Designate Personnel to Manage Incident Handling",
+  "17.2": "Establish and Maintain Contact Information for Reporting Security Incidents",
+  "17.3": "Establish and Maintain an Enterprise Process for Reporting Incidents",
+  "17.4": "Establish and Maintain an Incident Response Process",
+  "17.5": "Assign Key Roles and Responsibilities",
+  "17.6": "Define Mechanisms for Communicating During Incident Response",
+  "17.7": "Conduct Routine Incident Response Exercises",
+  "17.8": "Conduct Post-Incident Reviews",
+  "17.9": "Establish and Maintain Security Incident Thresholds",
+  "18.1": "Establish and Maintain a Penetration Testing Program",
+  "18.2": "Perform Periodic External Penetration Tests",
+  "18.3": "Remediate Penetration Test Findings",
+  "18.4": "Validate Security Measures",
+  "18.5": "Perform Periodic Internal Penetration Tests"
+ },
+ "cis_controls": {
+  "1": "Inventory and Control of Enterprise Assets",
+  "2": "Inventory and Control of Software Assets",
+  "3": "Data Protection",
+  "4": "Secure Configuration of Enterprise Assets and Software",
+  "5": "Account Management",
+  "6": "Access Control Management",
+  "7": "Continuous Vulnerability Management",
+  "8": "Audit Log Management",
+  "9": "Email and Web Browser Protections",
+  "10": "Malware Defenses",
+  "11": "Data Recovery",
+  "12": "Network Infrastructure Management",
+  "13": "Network Monitoring and Defense",
+  "14": "Security Awareness and Skills Training",
+  "15": "Service Provider Management",
+  "16": "Application Software Security",
+  "17": "Incident Response Management",
+  "18": "Penetration Testing"
+ }
+}

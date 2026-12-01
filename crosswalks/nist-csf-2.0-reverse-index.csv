@@ -1,0 +1,107 @@
+csf_function,csf_category_id,csf_category_name,csf_subcategory_id,csf_subcategory_text,cssf_controls_workbook_crosswalk,cssf_controls_via_roadmap_primary,roadmap_projects_primary,roadmap_projects_supporting,critical_projects
+Govern,GV.OC,Organizational Context,GV.OC-01,The organizational mission is understood and informs cybersecurity risk management,,GV1,PRJ-11,,0
+Govern,GV.OC,Organizational Context,GV.OC-02,"Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered",GV1,GV1,PRJ-11,,0
+Govern,GV.OC,Organizational Context,GV.OC-03,"Legal, regulatory, and contractual requirements regarding cybersecurity, including privacy and civil liberties obligations, are understood and managed",DA5,GV1,PRJ-11,PRJ-13,"0, 8"
+Govern,GV.OC,Organizational Context,GV.OC-04,"Critical objectives, capabilities, and services on which external stakeholders depend, or which stakeholders expect from the organization, are understood and communicated",,"GV2, GV4, UP4",PRJ-07,PRJ-12,
+Govern,GV.OC,Organizational Context,GV.OC-05,"Outcomes, capabilities, and services on which the organization depends are understood and communicated",,"GV2, GV4, UP4",PRJ-07,,
+Govern,GV.OV,Oversight,GV.OV-01,Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,,GV1,PRJ-11,,0
+Govern,GV.OV,Oversight,GV.OV-02,The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks,,GV1,PRJ-11,,0
+Govern,GV.OV,Oversight,GV.OV-03,Organizational cybersecurity risk management performance is evaluated and reviewed for adjustments needed,,GV1,PRJ-11,,0
+Govern,GV.PO,Policy,GV.PO-01,"Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",DA4,GV1,PRJ-11,,0
+Govern,GV.PO,Policy,GV.PO-02,"Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",,GV1,PRJ-11,,0
+Govern,GV.RM,Risk Management Strategy,GV.RM-01,Risk management objectives are established and agreed to by organizational stakeholders,GV2,"GV2, GV4, UP4",PRJ-07,,
+Govern,GV.RM,Risk Management Strategy,GV.RM-02,"Risk appetite and risk tolerance statements are established, communicated, and maintained",,"GV2, GV4, UP4",PRJ-07,,
+Govern,GV.RM,Risk Management Strategy,GV.RM-03,Cybersecurity risk management activities and outcomes are included in enterprise risk management processes,,"GV2, GV4, UP4",PRJ-07,,
+Govern,GV.RM,Risk Management Strategy,GV.RM-04,Strategic direction describing appropriate risk response options is established and communicated,GV2,"GV2, GV4, UP4",PRJ-07,,
+Govern,GV.RM,Risk Management Strategy,GV.RM-05,"Lines of communication across the organization are established for cybersecurity risks, including risks from suppliers and other third parties",,GV1,PRJ-11,,0
+Govern,GV.RM,Risk Management Strategy,GV.RM-06,"A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated",GV4,"GV2, GV4, UP4",PRJ-07,,
+Govern,GV.RM,Risk Management Strategy,GV.RM-07,"Strategic opportunities (i.e., positive risks) are characterized and are included in organizational cybersecurity risk discussions",,"GV2, GV4, UP4",PRJ-07,,
+Govern,GV.RR,"Roles, Responsibilities, and Authorities",GV.RR-01,"Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture which is risk-aware, ethical, and continually improving",GV1,GV1,PRJ-11,,0
+Govern,GV.RR,"Roles, Responsibilities, and Authorities",GV.RR-02,"Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",GV1,GV1,PRJ-11,,0
+Govern,GV.RR,"Roles, Responsibilities, and Authorities",GV.RR-03,"Adequate resources are allocated commensurate with the cybersecurity risk strategy, roles, responsibilities, and policies",,GV1,PRJ-11,,0
+Govern,GV.RR,"Roles, Responsibilities, and Authorities",GV.RR-04,Cybersecurity is included in human resources practices,PE3,"DA4, PE1, PE3",PRJ-08,,5
+Govern,GV.SC,Cybersecurity Supply Chain Risk Management,GV.SC-01,"A cybersecurity supply chain risk management program, strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders","GV4, PA1","PA1, PA4, PA5",PRJ-02,,7
+Govern,GV.SC,Cybersecurity Supply Chain Risk Management,GV.SC-02,"Cybersecurity roles and responsibilities for suppliers, customers, and partners are established, communicated, and coordinated internally and externally",PA4,"PA1, PA4, PA5",PRJ-02,,7
+Govern,GV.SC,Cybersecurity Supply Chain Risk Management,GV.SC-03,"Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",,"PA1, PA4, PA5",PRJ-02,PRJ-07,7
+Govern,GV.SC,Cybersecurity Supply Chain Risk Management,GV.SC-04,Suppliers are known and prioritized by criticality,"ID5, PA1, PA2","PA1, PA4, PA5",PRJ-02,,7
+Govern,GV.SC,Cybersecurity Supply Chain Risk Management,GV.SC-05,"Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties",PA5,"PA1, PA4, PA5",PRJ-02,,7
+Govern,GV.SC,Cybersecurity Supply Chain Risk Management,GV.SC-06,Planning and due diligence are performed to reduce risks before entering into formal supplier or other third-party relationships,PA5,"PA1, PA4, PA5",PRJ-02,,7
+Govern,GV.SC,Cybersecurity Supply Chain Risk Management,GV.SC-07,"The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship","DV5, PA1","PA1, PA4, PA5",PRJ-02,,7
+Govern,GV.SC,Cybersecurity Supply Chain Risk Management,GV.SC-08,"Relevant suppliers and other third parties are included in incident planning, response, and recovery activities","PA4, PA5","PA1, PA4, PA5",PRJ-02,PRJ-13,"7, 8"
+Govern,GV.SC,Cybersecurity Supply Chain Risk Management,GV.SC-09,"Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",,"PA1, PA4, PA5",PRJ-02,,7
+Govern,GV.SC,Cybersecurity Supply Chain Risk Management,GV.SC-10,Cybersecurity supply chain risk management plans include provisions for activities occurring after the conclusion of a partnership or service agreement,,"PA1, PA4, PA5",PRJ-02,,7
+Identify,ID.AM,Asset Management,ID.AM-01,Inventories of hardware managed by the organization are maintained,"GV3, NW1, PA3",GV3,PRJ-06,PRJ-03,"3, 4"
+Identify,ID.AM,Asset Management,ID.AM-02,"Inventories of software, services, and systems managed by the organization are maintained","GV3, ID5",GV3,PRJ-06,,4
+Identify,ID.AM,Asset Management,ID.AM-03,Representations of the organization's authorized network communication and internal and external network data flows are maintained,GV3,GV3,PRJ-06,PRJ-16,4
+Identify,ID.AM,Asset Management,ID.AM-04,Inventories of services provided by suppliers are maintained,"GV3, PA4, UP4",GV3,PRJ-06,"PRJ-02, PRJ-07","4, 7"
+Identify,ID.AM,Asset Management,ID.AM-05,"Assets are prioritized based on classification, criticality, resources, and impact on the mission","GV2, ID3, PE3, UP4","GV2, GV4, UP4",PRJ-07,,
+Identify,ID.AM,Asset Management,ID.AM-07,Inventories of data and corresponding metadata for designated data types are maintained,DA3,"DA2, DA3",PRJ-15,,
+Identify,ID.AM,Asset Management,ID.AM-08,"Systems, hardware, software, services, and data are managed throughout their life cycles",DV4,GV3,PRJ-06,,4
+Identify,ID.IM,Improvement,ID.IM-01,Improvements are identified from evaluations,UP3,GV1,PRJ-11,,0
+Identify,ID.IM,Improvement,ID.IM-02,"Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",PE2,"DA5, PE2, UP5",PRJ-13,,8
+Identify,ID.IM,Improvement,ID.IM-03,"Improvements are identified from execution of operational processes, procedures, and activities",,GV1,PRJ-11,,0
+Identify,ID.IM,Improvement,ID.IM-04,"Incident response plans and other cybersecurity plans affecting operations are established, communicated, maintained, and improved",DA5,"DA5, PE2, UP5",PRJ-13,PRJ-12,8
+Identify,ID.RA,Risk Assessment,ID.RA-01,"Vulnerabilities in assets are identified, validated, and recorded","DV2, NW5","DV2, DV4, NW1, NW5",PRJ-03,,"3, 4"
+Identify,ID.RA,Risk Assessment,ID.RA-02,Cyber threat intelligence is received from information sharing forums and sources,,"DV1, NW2, UP1",PRJ-05,,"5, 6"
+Identify,ID.RA,Risk Assessment,ID.RA-03,Internal and external threats to the organization are identified and recorded,,"GV2, GV4, UP4",PRJ-07,,
+Identify,ID.RA,Risk Assessment,ID.RA-04,Potential impacts and likelihoods of threats exploiting vulnerabilities are identified and recorded,,"GV2, GV4, UP4",PRJ-07,,
+Identify,ID.RA,Risk Assessment,ID.RA-05,"Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response prioritization",,"GV2, GV4, UP4",PRJ-07,,
+Identify,ID.RA,Risk Assessment,ID.RA-06,"Risk responses are chosen, prioritized, planned, tracked, and communicated",DV2,"GV2, GV4, UP4",PRJ-07,,
+Identify,ID.RA,Risk Assessment,ID.RA-07,"Changes and exceptions are managed, assessed for risk impact, recorded, and tracked",DV5,"DV3, DV5, PE4",PRJ-09,,3
+Identify,ID.RA,Risk Assessment,ID.RA-08,"Processes for receiving, analyzing, and responding to vulnerability disclosures are established",,"DV2, DV4, NW1, NW5",PRJ-03,,"3, 4"
+Identify,ID.RA,Risk Assessment,ID.RA-09,The authenticity and integrity of hardware and software are assessed prior to acquisition and use,,"PA1, PA4, PA5",PRJ-02,,7
+Identify,ID.RA,Risk Assessment,ID.RA-10,Critical suppliers are assessed prior to acquisition,,"PA1, PA4, PA5",PRJ-02,,7
+Protect,PR.AA,"Identity Management, Authentication, and Access Control",PR.AA-01,"Identities and credentials for authorized users, services, and hardware are managed by the organization","ID1, ID2, PA2, PE3","ID1, ID2, ID3, ID5, PA2",PRJ-01,,"1, 7"
+Protect,PR.AA,"Identity Management, Authentication, and Access Control",PR.AA-02,Identities are proofed and bound to credentials based on the context of interactions,ID1,"ID1, ID2, ID3, ID5, PA2",PRJ-01,PRJ-08,"1, 5, 7"
+Protect,PR.AA,"Identity Management, Authentication, and Access Control",PR.AA-03,"Users, services, and hardware are authenticated","ID1, PE1","ID1, ID2, ID3, ID5, PA2",PRJ-01,,"1, 7"
+Protect,PR.AA,"Identity Management, Authentication, and Access Control",PR.AA-04,"Identity assertions are protected, conveyed, and verified",,"ID1, ID2, ID3, ID5, PA2",PRJ-01,,"1, 7"
+Protect,PR.AA,"Identity Management, Authentication, and Access Control",PR.AA-05,"Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties","DA3, ID2, ID3, ID5, NW3, PA2, PE4","ID1, ID2, ID3, ID5, PA2",PRJ-01,PRJ-15,"1, 7"
+Protect,PR.AA,"Identity Management, Authentication, and Access Control",PR.AA-06,"Physical access to assets is managed, monitored, and enforced commensurate with risk",PA3,PA3,PRJ-10,,
+Protect,PR.AT,Awareness and Training,PR.AT-01,Personnel are provided with awareness and training so they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind,"DA4, NW2, PE1","DA4, PE1, PE3",PRJ-08,,5
+Protect,PR.AT,Awareness and Training,PR.AT-02,Individuals in specialized roles are provided with awareness and training so they possess the knowledge and skills to perform relevant tasks with cybersecurity risks in mind,PE1,"DA4, PE1, PE3",PRJ-08,,5
+Protect,PR.DS,Data Security,PR.DS-01,"The confidentiality, integrity, and availability of data-at-rest are protected","DA2, DA3, PE4","DA2, DA3",PRJ-15,PRJ-09,3
+Protect,PR.DS,Data Security,PR.DS-02,"The confidentiality, integrity, and availability of data-in-transit are protected","DA2, NW2","DA2, DA3",PRJ-15,"PRJ-05, PRJ-16","5, 6"
+Protect,PR.DS,Data Security,PR.DS-10,"The confidentiality, integrity, and availability of data-in-use are protected",,"DA2, DA3",PRJ-15,,
+Protect,PR.DS,Data Security,PR.DS-11,"Backups of data are created, protected, maintained, and tested",DA1,"DA1, UP2",PRJ-04,,2
+Protect,PR.IR,Technology Infrastructure Resilience,PR.IR-01,Networks and environments are protected from unauthorized logical access and usage,"DV3, NW1, NW3",NW3,PRJ-16,,
+Protect,PR.IR,Technology Infrastructure Resilience,PR.IR-02,The organization's technology assets are protected from environmental threats,,UP3,PRJ-12,PRJ-10,
+Protect,PR.IR,Technology Infrastructure Resilience,PR.IR-03,Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,,UP3,PRJ-12,,
+Protect,PR.IR,Technology Infrastructure Resilience,PR.IR-04,Adequate resource capacity to ensure availability is maintained,,UP3,PRJ-12,,
+Protect,PR.PS,Platform Security,PR.PS-01,Configuration management practices are established and applied,"DV3, DV5, PE4","DV3, DV5, PE4",PRJ-09,,3
+Protect,PR.PS,Platform Security,PR.PS-02,"Software is maintained, replaced, and removed commensurate with risk","DV2, DV4","DV2, DV4, NW1, NW5",PRJ-03,,"3, 4"
+Protect,PR.PS,Platform Security,PR.PS-03,"Hardware is maintained, replaced, and removed commensurate with risk",,GV3,PRJ-06,,4
+Protect,PR.PS,Platform Security,PR.PS-04,Log records are generated and made available for continuous monitoring,"ID4, NW4","ID4, NW4",PRJ-14,,6
+Protect,PR.PS,Platform Security,PR.PS-05,Installation and execution of unauthorized software are prevented,DV1,"DV3, DV5, PE4",PRJ-09,PRJ-05,"3, 5, 6"
+Protect,PR.PS,Platform Security,PR.PS-06,"Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",NW5,"DV2, DV4, NW1, NW5",PRJ-03,,"3, 4"
+Detect,DE.AE,Adverse Event Analysis,DE.AE-02,Potentially adverse events are analyzed to better understand associated activities,DV1,"DV1, NW2, UP1",PRJ-05,,"5, 6"
+Detect,DE.AE,Adverse Event Analysis,DE.AE-03,Information is correlated from multiple sources,NW4,"ID4, NW4",PRJ-14,,6
+Detect,DE.AE,Adverse Event Analysis,DE.AE-04,The estimated impact and scope of adverse events are understood,,"DV1, NW2, UP1",PRJ-05,,"5, 6"
+Detect,DE.AE,Adverse Event Analysis,DE.AE-06,Information on adverse events is provided to authorized staff and tools,UP1,"DV1, NW2, UP1",PRJ-05,,"5, 6"
+Detect,DE.AE,Adverse Event Analysis,DE.AE-07,Cyber threat intelligence and other contextual information are integrated into the analysis,,"DV1, NW2, UP1",PRJ-05,,"5, 6"
+Detect,DE.AE,Adverse Event Analysis,DE.AE-08,Incidents are declared when adverse events meet the defined incident criteria,,"DV1, NW2, UP1",PRJ-05,PRJ-13,"5, 6, 8"
+Detect,DE.CM,Continuous Monitoring,DE.CM-01,Networks and network services are monitored to find potentially adverse events,"DV1, ID4, NW2, NW4, UP1","DV1, NW2, UP1",PRJ-05,PRJ-14,"5, 6"
+Detect,DE.CM,Continuous Monitoring,DE.CM-02,The physical environment is monitored to find potentially adverse events,NW1,PA3,PRJ-10,,
+Detect,DE.CM,Continuous Monitoring,DE.CM-03,Personnel activity and technology usage are monitored to find potentially adverse events,ID4,"ID4, NW4",PRJ-14,PRJ-01,"1, 6, 7"
+Detect,DE.CM,Continuous Monitoring,DE.CM-06,External service provider activities and services are monitored to find potentially adverse events,,"PA1, PA4, PA5",PRJ-02,PRJ-14,"6, 7"
+Detect,DE.CM,Continuous Monitoring,DE.CM-09,"Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events","DA4, NW5","DV1, NW2, UP1",PRJ-05,PRJ-03,"3, 4, 5, 6"
+Respond,RS.AN,Incident Analysis,RS.AN-03,Analysis is performed to establish what has taken place during an incident and the root cause of the incident,,"DA5, PE2, UP5",PRJ-13,,8
+Respond,RS.AN,Incident Analysis,RS.AN-06,"Actions performed during an investigation are recorded, and the records' integrity and provenance are preserved",,"DA5, PE2, UP5",PRJ-13,,8
+Respond,RS.AN,Incident Analysis,RS.AN-07,"Incident data and metadata are collected, and their integrity and provenance are preserved",,"ID4, NW4",PRJ-14,,6
+Respond,RS.AN,Incident Analysis,RS.AN-08,An incident's magnitude is estimated and validated,,"DA5, PE2, UP5",PRJ-13,,8
+Respond,RS.CO,Incident Response Reporting and Communication,RS.CO-02,Internal and external stakeholders are notified of incidents,"DA5, UP5","DA5, PE2, UP5",PRJ-13,,8
+Respond,RS.CO,Incident Response Reporting and Communication,RS.CO-03,Information is shared with designated internal and external stakeholders,UP5,"DA5, PE2, UP5",PRJ-13,,8
+Respond,RS.MA,Incident Management,RS.MA-01,The incident response plan is executed in coordination with relevant third parties once an incident is declared,"PE2, UP5","DA5, PE2, UP5",PRJ-13,,8
+Respond,RS.MA,Incident Management,RS.MA-02,Incident reports are triaged and validated,UP1,"DV1, NW2, UP1",PRJ-05,,"5, 6"
+Respond,RS.MA,Incident Management,RS.MA-03,Incidents are categorized and prioritized,,"DV1, NW2, UP1",PRJ-05,,"5, 6"
+Respond,RS.MA,Incident Management,RS.MA-04,Incidents are escalated or elevated as needed,,"DA5, PE2, UP5",PRJ-13,,8
+Respond,RS.MA,Incident Management,RS.MA-05,The criteria for initiating incident recovery are applied,,"DA5, PE2, UP5",PRJ-13,,8
+Respond,RS.MI,Incident Mitigation,RS.MI-01,Incidents are contained,UP1,"DV1, NW2, UP1",PRJ-05,,"5, 6"
+Respond,RS.MI,Incident Mitigation,RS.MI-02,Incidents are eradicated,,"DV1, NW2, UP1",PRJ-05,,"5, 6"
+Recover,RC.CO,Incident Recovery Communication,RC.CO-03,Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders,UP5,"DA5, PE2, UP5",PRJ-13,,8
+Recover,RC.CO,Incident Recovery Communication,RC.CO-04,Public updates on incident recovery are shared using approved methods and messaging,,"DA5, PE2, UP5",PRJ-13,,8
+Recover,RC.RP,Incident Recovery Plan Execution,RC.RP-01,The recovery portion of the incident response plan is executed once initiated from the incident response process,"DA1, PE2, UP2","DA5, PE2, UP5",PRJ-13,PRJ-04,"2, 8"
+Recover,RC.RP,Incident Recovery Plan Execution,RC.RP-02,"Recovery actions are selected, scoped, prioritized, and performed",UP2,"DA1, UP2",PRJ-04,,2
+Recover,RC.RP,Incident Recovery Plan Execution,RC.RP-03,The integrity of backups and other restoration assets is verified before using them for restoration,"UP3, UP4","DA1, UP2",PRJ-04,,2
+Recover,RC.RP,Incident Recovery Plan Execution,RC.RP-04,Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms,"DA1, UP2",UP3,PRJ-12,,
+Recover,RC.RP,Incident Recovery Plan Execution,RC.RP-05,"The integrity of restored assets is verified, systems and services are restored, and normal operating status is confirmed",UP2,"DA1, UP2",PRJ-04,,2
+Recover,RC.RP,Incident Recovery Plan Execution,RC.RP-06,"The end of incident recovery is declared based on criteria, and incident-related documentation is completed",,"DA5, PE2, UP5",PRJ-13,,8

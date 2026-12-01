@@ -1,0 +1,522 @@
+{
+ "projects": [
+  {
+   "number": 0,
+   "title": "Name one executive owner",
+   "full_title": "Prerequisite: Name one executive owner",
+   "what_you_do": "Pick one executive to own cyber risk. Give this person written authority to shut down systems during an attack without waiting for a meeting. None of the eight projects below move forward without a named owner.",
+   "why": "",
+   "it_calls_this": "",
+   "slug": "00-name-an-executive-owner",
+   "short": "Name an executive owner",
+   "controls_primary": [
+    "GV1"
+   ],
+   "controls_supporting": [
+    "PE2",
+    "GV2"
+   ],
+   "roadmap": [
+    "PRJ-11"
+   ],
+   "roadmap_shared": [],
+   "first_30": [
+    "Name the executive. Pick a leader with budget authority, not only the IT lead.",
+    "Sign the delegation memo in the planning templates. State who isolates systems, when, and without which approvals.",
+    "Name a deputy for nights, weekends, and travel.",
+    "Put the first quarterly cyber report on the board or sponsor calendar."
+   ],
+   "plan_60": [
+    "Hold the first quarterly report. Show reported readiness, the critical asset gap, the weakest scenario, and the Tier 1 failing count.",
+    "Record decision rights for incident declaration, system isolation, ransom position, and customer notice."
+   ],
+   "plan_90": [
+    "Review the memo with legal counsel and your insurer.",
+    "Confirm the executive owner sponsors the other eight projects."
+   ],
+   "ask": [
+    "Who decides to isolate a system at 2 a.m., and is the authority in writing?",
+    "When did the board or sponsor last receive a cyber report, and what did the report show?",
+    "Who covers when the named executive is unreachable?"
+   ],
+   "pitfalls": [
+    "Naming an owner without budget authority.",
+    "Granting shutdown authority by word of mouth.",
+    "Leaving no deputy for nights and weekends."
+   ],
+   "done": [
+    "A named executive owns cyber risk.",
+    "A signed memo delegates authority to isolate systems.",
+    "Four quarterly reports sit on the calendar."
+   ]
+  },
+  {
+   "number": 1,
+   "title": "Lock down every login",
+   "full_title": "1. Lock down every login",
+   "what_you_do": "Require a sign-in method fake websites fail to steal, such as a physical security key or a passkey on a company phone. Remove permanent administrator rights from everyday accounts, and grant elevated access only for the task at hand. Require your help desk or IT provider to verify a caller's identity before resetting a password.",
+   "why": "Most attacks today start with a stolen login, not broken software. Sophos found compromised logins behind 67% of the incidents investigated in 2025. Once inside, attackers took control of the system governing every account in a median of 3.4 hours.",
+   "it_calls_this": "Phishing-resistant MFA (FIDO2 or passkeys) and privileged access management.",
+   "slug": "01-lock-down-every-login",
+   "short": "Lock down every login",
+   "controls_primary": [
+    "ID1",
+    "ID2"
+   ],
+   "controls_supporting": [
+    "ID3",
+    "PE1",
+    "PA2"
+   ],
+   "roadmap": [
+    "PRJ-01"
+   ],
+   "roadmap_shared": [],
+   "first_30": [
+    "Inventory sign-in methods by application. Count accounts on legacy authentication.",
+    "Enroll every administrator in a security key or a passkey on a company phone.",
+    "Write the help desk caller verification procedure and brief the help desk.",
+    "Create two break-glass accounts. Store the credentials offline and alert on any use."
+   ],
+   "plan_60": [
+    "Extend phishing-resistant sign-in to remote access, email, finance, and HR applications.",
+    "Remove standing admin rights from everyday accounts.",
+    "Start just-in-time elevation for server and cloud administrators."
+   ],
+   "plan_90": [
+    "Move the remaining cloud and SaaS applications to phishing-resistant sign-in.",
+    "Disable legacy authentication.",
+    "Run the first quarterly access review. Cover service accounts, machine identities, vendors, and AI agents.",
+    "Record every exception with an owner and an end date."
+   ],
+   "ask": [
+    "What percent of administrators and remote users sign in with a phishing-resistant method today?",
+    "How many accounts hold standing administrator rights?",
+    "Is legacy authentication off for every application?",
+    "Who approves a help desk password or MFA reset, and how does the help desk verify the caller?",
+    "How many exception accounts exist, and who owns each?"
+   ],
+   "pitfalls": [
+    "Counting any MFA as done. Text messages and push approvals fail against modern phishing.",
+    "Leaving a weak fallback method for administrators.",
+    "Exempting executives.",
+    "Letting the help desk reset process bypass the strong sign-in."
+   ],
+   "done": [
+    "100 percent of administrators use phishing-resistant sign-in.",
+    "Standing privileged accounts trend to zero.",
+    "Legacy authentication is off.",
+    "The help desk verifies every caller before a reset."
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Make sure you recover from a ransomware attack",
+   "full_title": "2. Make sure you recover from a ransomware attack",
+   "what_you_do": "Store copies of critical data out of reach of anyone inside your network, including an attacker using a stolen administrator account. Set a target for how fast each critical part of the business must be running again. Test a full restore once a year and time the result against the target.",
+   "why": "Ransomware groups now go after backups first to block your recovery. Veeam 2026 found only 28% of organizations hit by ransomware or data encryption fully recovered their data. In the same study, 90% of security leaders felt confident of recovering on time.",
+   "it_calls_this": "Immutable or offline backups, and a recovery time objective proven by test.",
+   "slug": "02-recover-from-ransomware",
+   "short": "Recover from ransomware",
+   "controls_primary": [
+    "DA1",
+    "UP2"
+   ],
+   "controls_supporting": [
+    "UP4",
+    "UP3",
+    "GV2"
+   ],
+   "roadmap": [
+    "PRJ-04"
+   ],
+   "roadmap_shared": [],
+   "first_30": [
+    "Rank your critical processes. Use the critical processes worksheet.",
+    "Set a recovery time target for each critical process.",
+    "List what the backups cover: data, systems, identity services, and virtualization management.",
+    "Add one backup copy beyond the reach of any administrator account."
+   ],
+   "plan_60": [
+    "Give the backup system separate credentials and strong sign-in.",
+    "Turn on immutability or keep an offline copy.",
+    "Restore one critical system to an isolated location. Time the restore."
+   ],
+   "plan_90": [
+    "Run a full-scope restore for your top critical process. Compare the time with the target.",
+    "Log the gap and the fix list in the restore test log.",
+    "Schedule the next full test inside 180 days."
+   ],
+   "ask": [
+    "Which systems fall inside backup scope? Do the backups include identity services and virtualization management?",
+    "Does any administrator account hold rights to delete or encrypt a backup?",
+    "When was the last full-scope restore, and how long did the restore take against the target?",
+    "Who holds the credentials to the backup system?"
+   ],
+   "pitfalls": [
+    "Backups share credentials with production.",
+    "Testing a single file restore and calling the test complete.",
+    "Setting no recovery time target.",
+    "Assuming a SaaS vendor backs up your data."
+   ],
+   "done": [
+    "A protected copy exists outside administrator reach.",
+    "A full-scope restore ran inside the last 12 months.",
+    "The measured recovery time is at or under the target."
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Fix the flaws attackers use right now",
+   "full_title": "3. Fix the flaws attackers use right now",
+   "what_you_do": "Install security updates on a fixed schedule, starting with flaws criminals already use in active attacks. Set every computer and server to a published secure configuration, and check for changes from the standard.",
+   "why": "Exploiting known software flaws is now the top way attackers break in, at 31% of breaches in the 2026 Verizon Data Breach Investigations Report. The same report found only 26% of actively exploited flaws on the federal government's watch list were fully fixed in 2025.",
+   "it_calls_this": "Patching against the CISA Known Exploited Vulnerabilities catalog, a free federal list, and hardening to CIS Benchmarks, a free set of configuration standards.",
+   "slug": "03-fix-the-flaws-attackers-use",
+   "short": "Fix the flaws attackers use now",
+   "controls_primary": [
+    "DV2",
+    "DV3"
+   ],
+   "controls_supporting": [
+    "DV4",
+    "DV5",
+    "NW5"
+   ],
+   "roadmap": [
+    "PRJ-03",
+    "PRJ-09"
+   ],
+   "roadmap_shared": [
+    "PRJ-03"
+   ],
+   "first_30": [
+    "Match the CISA Known Exploited Vulnerabilities catalog against your asset list.",
+    "Set a written patch window. Put the shortest window on internet-facing systems with KEV matches.",
+    "Name one owner for each platform: endpoints, servers, network gear, cloud, applications.",
+    "Pick the CIS Benchmark for each platform."
+   ],
+   "plan_60": [
+    "Fix every KEV match on internet-facing systems.",
+    "Build new systems from the approved baseline.",
+    "Start a weekly drift report."
+   ],
+   "plan_90": [
+    "Report KEV remediation rate and median days to fix.",
+    "Extend baselines to servers, cloud workloads, and identity systems.",
+    "Stage vendor and agent updates in rings with a rollback path."
+   ],
+   "ask": [
+    "What is the written window for KEV items?",
+    "What percent of KEV items did we fully remediate last quarter?",
+    "How many days does a fix take at the median for internet-facing systems?",
+    "Which systems have no hardening baseline?",
+    "Who reviews drift, and how often?"
+   ],
+   "pitfalls": [
+    "Ranking by severity score alone and skipping KEV.",
+    "Skipping firewalls, VPN gear, and firmware.",
+    "Counting a scan as a fix.",
+    "Pushing patches with no rollback."
+   ],
+   "done": [
+    "KEV items reach full remediation above 90 percent inside the window.",
+    "Median fix time on internet-facing systems stays under 14 days.",
+    "Every platform has a baseline and a drift report."
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Know what the internet sees of your business",
+   "full_title": "4. Know what the internet sees of your business",
+   "what_you_do": "Run a scan from outside your network to list every system reachable from the internet. Close anything without a business reason to be exposed. Replace firewalls, remote access gear, and routers no longer supported by the maker.",
+   "why": "VulnCheck attributes 42.5% of flaws exploited in 2025 to network equipment past or near the end of manufacturer support. GreyNoise measures the gap between public disclosure of a flaw and attacks on internet-facing equipment in hours, not weeks.",
+   "it_calls_this": "External attack surface scanning and retirement of end-of-life edge devices.",
+   "slug": "04-know-what-the-internet-sees",
+   "short": "Know what the internet sees of your business",
+   "controls_primary": [
+    "NW1",
+    "DV4"
+   ],
+   "controls_supporting": [
+    "GV3",
+    "NW3",
+    "DV2"
+   ],
+   "roadmap": [
+    "PRJ-03",
+    "PRJ-06"
+   ],
+   "roadmap_shared": [
+    "PRJ-03"
+   ],
+   "first_30": [
+    "Run an external scan of every public address and domain you own.",
+    "Reconcile the scan against your inventory. Name an owner and a reason for every exposed system.",
+    "Close remote desktop and management interfaces open to the internet."
+   ],
+   "plan_60": [
+    "Replace or isolate firewalls, remote access gear, and routers past manufacturer support.",
+    "Schedule replacement for gear near end of support."
+   ],
+   "plan_90": [
+    "Repeat the scan. Report the change against the prior scan.",
+    "Add cloud and SaaS subdomains to the scan scope.",
+    "Put the quarterly scan on the calendar."
+   ],
+   "ask": [
+    "When was the last external scan, and who ran the scan?",
+    "How many exposed services have no owner?",
+    "Which firewalls, VPN appliances, and routers are past or near end of support?",
+    "Does any management interface answer on the public internet?"
+   ],
+   "pitfalls": [
+    "Scanning only the address ranges you remember.",
+    "Skipping cloud and SaaS subdomains.",
+    "Reporting the total instead of the change.",
+    "Leaving an unsupported device in place because the device still works."
+   ],
+   "done": [
+    "Every exposed system has an owner and a reason.",
+    "No unsupported edge device faces the internet.",
+    "A quarterly scan reports the delta."
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Stop payment fraud and executive impersonation",
+   "full_title": "5. Stop payment fraud and executive impersonation",
+   "what_you_do": "Before anyone changes vendor bank details or sends a wire, confirm by phone using a number from your own records, never a number from the request. Require two approvers above a set dollar amount. Train finance and executive staff to spot fake voice and video calls posing as leaders or vendors. Configure company email to stop criminals from sending messages posing as your business.",
+   "why": "Coalition 2026 claims data ranks business email compromise and funds transfer fraud as the two most common cyber claims, at 31% and 27%. The average funds transfer fraud loss was $141,000. FBI IC3 recorded $3.05 billion in business email compromise losses in 2025, including over $30 million tied to AI voice cloning.",
+   "it_calls_this": "Out-of-band payment verification, dual authorization, and DMARC enforcement, an email setting blocking spoofed messages.",
+   "slug": "05-stop-payment-fraud",
+   "short": "Stop payment fraud and executive impersonation",
+   "controls_primary": [
+    "DA4",
+    "NW2",
+    "PE1"
+   ],
+   "controls_supporting": [
+    "GV4",
+    "ID4",
+    "UP5"
+   ],
+   "roadmap": [
+    "PRJ-08",
+    "PRJ-05"
+   ],
+   "roadmap_shared": [
+    "PRJ-05"
+   ],
+   "first_30": [
+    "Write the payment verification procedure. Use the template in the planning folder.",
+    "Freeze vendor bank detail changes until the callback step is in place.",
+    "Read your policy. Find the funds transfer fraud and social engineering sublimits."
+   ],
+   "plan_60": [
+    "Set the dollar threshold for two approvers.",
+    "Move DMARC from monitor to quarantine to reject.",
+    "Train finance, assistants, and executives on voice and video impersonation."
+   ],
+   "plan_90": [
+    "Audit 12 months of bank detail changes against the procedure.",
+    "Test the help desk and finance team with a simulated voice call.",
+    "Track the report rate as the main training metric."
+   ],
+   "ask": [
+    "Who changes vendor bank details, and how does the team verify each change?",
+    "What dollar amount triggers two approvers?",
+    "Is DMARC at none, quarantine, or reject?",
+    "What limit does our policy carry for funds transfer fraud and social engineering?"
+   ],
+   "pitfalls": [
+    "Calling the number in the request.",
+    "Skipping the check for urgent executive requests.",
+    "Letting one person act as both approvers.",
+    "Leaving DMARC at monitor mode."
+   ],
+   "done": [
+    "No bank detail change or wire proceeds without a callback.",
+    "DMARC runs at enforcement.",
+    "Staff report more than 40 percent of simulated attacks."
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Watch for attacks around the clock",
+   "full_title": "6. Watch for attacks around the clock",
+   "what_you_do": "Install protection software on every laptop, server, and phone used for work, set to stop threats, not only report them. Have a person or provider watch alerts 24 hours a day, with pre-approved authority to disconnect a compromised machine. Keep security records for at least 90 days so investigators see what happened.",
+   "why": "Sophos found 88% of ransomware launched outside business hours. Cases with around-the-clock monitoring found attackers in a median of 2 days, against 5 days for firms calling for help after the fact. Many firewalls keep records for only seven days by default. Marsh McLennan found the benefit of this software rises with coverage, so partial rollout leaves gaps attackers find.",
+   "it_calls_this": "Endpoint detection and response (EDR) in blocking mode, managed detection and response, and log retention. The 90-day figure is a planning assumption, not a sourced standard.",
+   "slug": "06-watch-around-the-clock",
+   "short": "Watch for attacks around the clock",
+   "controls_primary": [
+    "UP1",
+    "DV1",
+    "NW4"
+   ],
+   "controls_supporting": [
+    "ID4",
+    "DA1",
+    "PE2"
+   ],
+   "roadmap": [
+    "PRJ-05",
+    "PRJ-14"
+   ],
+   "roadmap_shared": [
+    "PRJ-05"
+   ],
+   "first_30": [
+    "Compare endpoints with the inventory. List devices without protection.",
+    "Set the protection software to block threats, not only report.",
+    "Write the pre-approved authority to disconnect a compromised machine.",
+    "Choose how nights and weekends get covered: provider, staff rotation, or both."
+   ],
+   "plan_60": [
+    "Send logs from identity, firewall, servers, and cloud to one place.",
+    "Set retention to at least 90 days. Treat 90 days as a planning assumption.",
+    "Route alerts to the around-the-clock responder.",
+    "Run the first unannounced out-of-hours call test."
+   ],
+   "plan_90": [
+    "Measure coverage, time to detect, and time to contain.",
+    "Tune alerts with the responder.",
+    "Schedule the call test every quarter."
+   ],
+   "ask": [
+    "Who answers an alert at 2 a.m. on a Sunday, and does the responder hold authority to isolate a host alone?",
+    "What percent of the inventory runs protection in blocking mode?",
+    "How long do firewall and identity logs stay available?",
+    "Which log sources are missing?"
+   ],
+   "pitfalls": [
+    "Running protection in detect-only mode.",
+    "Sending alerts to a shared inbox.",
+    "Keeping the firewall default of seven days of logs.",
+    "Rolling out to part of the fleet and calling the job done."
+   ],
+   "done": [
+    "Protection covers 100 percent of the inventory.",
+    "The responder meets the contracted time on every call test.",
+    "Mean time to contain stays under 4 hours."
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Control what your vendors reach",
+   "full_title": "7. Control what your vendors reach",
+   "what_you_do": "List every outside company with access to your systems, including your IT provider, software vendors, and consultants. Give each one access only to what the job requires. Require the same strong sign-in as Project 1. Remove access the day the work ends, and review the list on a set schedule.",
+   "why": "The 2026 Verizon report found an outside company involved in 55% of breaches at organizations under 1,000 employees. The same report found only 23% of those outside companies fully fixed weak or missing MFA on their cloud accounts. Your vendors' security gaps become your gaps.",
+   "it_calls_this": "Third-party access management and least privilege.",
+   "slug": "07-control-what-vendors-reach",
+   "short": "Control what your vendors reach",
+   "controls_primary": [
+    "PA2",
+    "PA1"
+   ],
+   "controls_supporting": [
+    "PA5",
+    "PA4",
+    "ID1",
+    "ID3"
+   ],
+   "roadmap": [
+    "PRJ-02",
+    "PRJ-01"
+   ],
+   "roadmap_shared": [
+    "PRJ-01"
+   ],
+   "first_30": [
+    "List every outside company with access to your systems or data.",
+    "Mark the vendors supporting a critical process. These are your Tier 1 vendors.",
+    "List the accounts and access paths each Tier 1 vendor holds."
+   ],
+   "plan_60": [
+    "Cut each vendor to the access the job requires.",
+    "Require phishing-resistant sign-in for vendor accounts.",
+    "Add contract terms: breach notice in hours, restoration commitments, and audit rights."
+   ],
+   "plan_90": [
+    "Remove vendor access on the day work ends.",
+    "Start the quarterly vendor access review.",
+    "Name each vendor without a tested fallback and set an exit plan."
+   ],
+   "ask": [
+    "Which vendors reach production systems or sensitive data?",
+    "Which vendor accounts hold standing administrator rights?",
+    "Which vendors lack strong sign-in on their cloud accounts?",
+    "How fast must each critical vendor tell us about a breach?"
+   ],
+   "pitfalls": [
+    "Sharing one vendor account across a team.",
+    "Leaving permanent remote tunnels open.",
+    "Never removing access after a project ends.",
+    "Treating a questionnaire as monitoring."
+   ],
+   "done": [
+    "Every Tier 1 vendor sits under continuous monitoring.",
+    "Vendor access ends with the contract.",
+    "Vendor single points of failure without a fallback trend to zero."
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Rehearse your response before you need one",
+   "full_title": "8. Rehearse your response before you need one",
+   "what_you_do": "Run a practice session with leadership, legal, finance, and your IT provider, covering a ransomware attack, a wire fraud loss, and a key vendor outage. Sign agreements in advance with an incident response firm and a breach attorney. Decide your position on paying a ransom before an attack forces the question. Confirm your insurance starts paying before your expected recovery time ends.",
+   "why": "Marsh McLennan ranked incident response planning and testing among the top five of 12 control groups, and found organizations running regular exercises performed better across the board. NetDiligence 2025 found insurance covered 69% of total incident cost for organizations under $2 billion in revenue, leaving the rest on your books.",
+   "it_calls_this": "Tabletop exercise, incident response retainer, and the business interruption waiting period in your cyber policy.",
+   "slug": "08-rehearse-your-response",
+   "short": "Rehearse your response before you need one",
+   "controls_primary": [
+    "PE2",
+    "UP5"
+   ],
+   "controls_supporting": [
+    "DA5",
+    "GV4",
+    "UP3"
+   ],
+   "roadmap": [
+    "PRJ-13"
+   ],
+   "roadmap_shared": [],
+   "first_30": [
+    "Book the tabletop inside 60 days. Invite leadership, legal, finance, and your IT provider.",
+    "Sign agreements with an incident response firm and a breach attorney.",
+    "Decide your position on paying a ransom.",
+    "Read the business interruption waiting period in your cyber policy."
+   ],
+   "plan_60": [
+    "Run the tabletop with three scenarios: ransomware, wire fraud, and a key vendor outage. Use the exercise kit.",
+    "Record decisions, gaps, and owners.",
+    "Compare the waiting period with your tested recovery time."
+   ],
+   "plan_90": [
+    "Close the gaps from the tabletop.",
+    "Update the incident contact card.",
+    "Schedule the next exercise inside 180 days."
+   ],
+   "ask": [
+    "Who has authority to isolate systems and declare an incident?",
+    "Do retainers exist for incident response, forensics, and breach counsel?",
+    "How many hours is the policy waiting period, and how does the period compare with our tested recovery time?",
+    "What is our position on paying a ransom, and who decides?"
+   ],
+   "pitfalls": [
+    "Holding the exercise with IT alone.",
+    "Skipping legal and finance.",
+    "Recording no decisions.",
+    "Treating the exercise as a slide presentation."
+   ],
+   "done": [
+    "The last tabletop ran inside 180 days.",
+    "Retainers are signed.",
+    "The waiting period is shorter than the tested recovery time."
+   ]
+  }
+ ],
+ "source_note": "What you do, Why, and What your IT team calls this are the Aetos One text from the eight critical projects brief."
+}

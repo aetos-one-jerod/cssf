@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aetos One | Common Sense Security Framework Self-Assessment</title>
+<meta name="description" content="Free CSSF v2.0 base self-assessment from Aetos One. Answer Yes or No on 38 controls across 8 areas, see where cyber risk stands, and find the first project to plan. Works offline. Nothing is saved or transmitted.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%23101830'/%3E%3Cpath%20d='M32%2016%20L20%2048%20M32%2016%20L44%2048%20M24.5%2039%20L39.5%2039'%20fill='none'%20stroke='%23F8F9FC'%20stroke-width='5'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+/*__FONTS__*/
+  :root {
+    --navy: #101830;
+    --steel: #375984;
+    --steel-deep: #243a55;
+    --amber: #E6AC2F;
+    --amber-soft: #f6e6c0;
+    --red: #B02A37;
+    --red-bg: #f6e1e3;
+    --white: #F8F9FC;
+    --ice: #DCE8F5;
+    --gunmetal: #2C363F;
+    --slate: #6C757D;
+    --ink: #2C363F;
+    --paper: #eef1f6;
+    --panel: #ffffff;
+    --line: #d4dbe6;
+    --line-strong: #243a55;
+    --met: #2f6b4f;
+    --met-bg: #e1efe7;
+    --na: #6C757D;
+    --na-bg: #e8eaee;
+    --open: #b07f1f;
+    --muted: #6C757D;
+    --shadow: 0 1px 0 rgba(16,24,48,0.04), 0 12px 32px -18px rgba(16,24,48,0.45);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Inter Variable", "Inter", Arial, system-ui, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .mono { font-family: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; }
+
+  /* ---- Masthead ---- */
+  header.masthead {
+    background: var(--navy);
+    color: var(--white);
+    border-bottom: 3px solid var(--amber);
+  }
+  .masthead-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 26px 28px 24px;
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 16px;
+  }
+  .brand-mark {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand-mark svg { display: block; }
+  .brand-logo { color: var(--white); }
+  .brand-name {
+    font-family: "Inter Variable", "Inter", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: 0.16em;
+    color: var(--white);
+  }
+  .eyebrow {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin: 0 0 8px;
+  }
+  .masthead h1 {
+    margin: 0;
+    font-family: "Inter Variable", "Inter", Arial, sans-serif;
+    font-size: clamp(28px, 4.5vw, 42px);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.06;
+  }
+  .masthead p.sub {
+    margin: 12px 0 0;
+    max-width: 66ch;
+    color: var(--ice);
+    font-size: 16px;
+  }
+  .ref-note {
+    margin: 14px 0 0;
+    font-size:16px;
+    color: #9fb2c8;
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+  }
+  .ref-note a { color: #cfe0f2; }
+
+  /* ---- Layout ---- */
+  main {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 28px 90px;
+  }
+
+  /* ---- Progress dashboard ---- */
+  .dashboard {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--paper);
+    padding: 16px 0 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  .status-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--na);
+    border-radius: 4px;
+    padding: 14px 18px;
+    box-shadow: var(--shadow);
+    flex-wrap: wrap;
+  }
+  .status-banner.strong { border-left-color: var(--met); }
+  .status-banner.watch { border-left-color: var(--amber); }
+  .status-banner.weak { border-left-color: var(--red); }
+  .verdict { display: flex; flex-direction: column; gap: 2px; }
+  .verdict .label {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .verdict .value { font-size: 20px; font-weight: 700; }
+  .verdict .value.strong { color: var(--met); }
+  .verdict .value.watch { color: #b07f1f; }
+  .verdict .value.weak { color: var(--red); }
+  .verdict .value.pending { color: var(--na); }
+
+  .tallies { display: flex; gap: 8px; flex-wrap: wrap; }
+  .tally {
+    text-align: center;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 6px 12px;
+    min-width: 62px;
+    background: var(--white);
+  }
+  .tally .n { font-size: 19px; font-weight: 700; line-height: 1; }
+  .tally .t {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  .tally.yes .n { color: var(--met); }
+  .tally.no .n { color: var(--red); }
+  .tally.open .n { color: var(--open); }
+  .tally.score .n { color: var(--steel); }
+
+  .progress-track {
+    height: 6px;
+    background: var(--line);
+    border-radius: 3px;
+    margin-top: 12px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--steel), var(--amber));
+    transition: width 0.4s ease;
+  }
+  .progress-caption {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    color: var(--muted);
+    margin-top: 7px;
+  }
+
+  /* ---- Scope intro panel ---- */
+  .scope-panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--steel);
+    border-radius: 4px;
+    padding: 22px 24px;
+    margin: 26px 0 8px;
+    box-shadow: var(--shadow);
+  }
+  .scope-panel h2 { margin: 0 0 4px; font-size: 20px; font-weight: 700; }
+  .step-tag {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber-alert, var(--amber));
+    color: #b07f1f;
+    margin: 0 0 10px;
+  }
+  .scope-panel p { margin: 0 0 14px; max-width: 74ch; color: #2a3340; }
+  .field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+  .field { display: flex; flex-direction: column; gap: 5px; }
+  .field.wide { grid-column: 1 / -1; }
+  .field label {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .field input, .field textarea {
+    font-family: inherit;
+    font-size:16px;
+    padding: 9px 11px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--white);
+    color: var(--ink);
+  }
+  .field input:focus, .field textarea:focus {
+    outline: 2px solid var(--steel);
+    outline-offset: 1px;
+    border-color: var(--steel);
+  }
+  .field textarea { resize: vertical; min-height: 58px; }
+
+  /* ---- Area sections ---- */
+  .domain { margin-top: 34px; }
+  .domain-head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    border-bottom: 2px solid var(--line-strong);
+    padding-bottom: 8px;
+    margin-bottom: 4px;
+  }
+  .domain-head .code {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #fff;
+    background: var(--steel);
+    padding: 3px 9px;
+    border-radius: 3px;
+  }
+  .domain-head h2 { margin: 0; font-size: 22px; font-weight: 700; }
+  .domain-head .count {
+    margin-left: auto;
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    color: var(--muted);
+  }
+
+  /* ---- Control card ---- */
+  .req {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    margin-top: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .req-top { display: flex; gap: 14px; padding: 16px 18px 12px; align-items: flex-start; }
+  .req-id {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    font-weight: 700;
+    color: var(--navy);
+    background: var(--amber-soft);
+    border: 1px solid #e3cd92;
+    padding: 4px 8px;
+    border-radius: 3px;
+    white-space: nowrap;
+    margin-top: 2px;
+  }
+  .req-titles { flex: 1; min-width: 0; }
+  .req-name { font-size: 16px; font-weight: 600; margin: 0 0 5px; }
+  .req-statement { margin: 0; font-size:16px; color: #353c45; }
+  .req-score {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: right;
+    white-space: nowrap;
+    margin-top: 3px;
+  }
+  .req-score b { color: var(--steel-deep); font-size:16px; }
+  .req-score .tier1-flag { display: block; color: var(--red); font-size:16px; margin-top: 3px; letter-spacing: 0.06em; }
+
+  .findings { display: flex; gap: 8px; padding: 0 18px 14px; flex-wrap: wrap; }
+  .finding-btn {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 7px 16px;
+    border: 1.5px solid var(--line);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.12s ease;
+    font-weight: 600;
+  }
+  .finding-btn:hover { border-color: var(--line-strong); }
+  .finding-btn[data-f="yes"].active { background: var(--met-bg); border-color: var(--met); color: var(--met); }
+  .finding-btn[data-f="no"].active { background: var(--red-bg); border-color: var(--red); color: var(--red); }
+
+  .req-body {
+    border-top: 1px solid var(--line);
+    background: var(--white);
+    padding: 14px 18px 18px;
+    display: none;
+  }
+  .req-body.show { display: block; }
+  .obj-head {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 7px;
+  }
+  .risk-block { font-size:16px; color: #2a3038; margin: 0 0 14px; }
+
+  /* ---- Remediation-style reveal (shown when control is No) ---- */
+  .remediation {
+    margin-top: 4px;
+    border: 1px solid #e3cd92;
+    border-left: 4px solid var(--amber);
+    background: #fffaf0;
+    border-radius: 4px;
+    padding: 13px 15px;
+    display: none;
+  }
+  .remediation.show { display: block; }
+  .remediation .rem-head {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #8a6510;
+    margin: 0 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .remediation .rem-head::before {
+    content: "";
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--amber);
+    flex: none;
+  }
+  .remediation .rem-fix { font-size:16px; color: #3a3320; margin: 0; }
+  .remediation .rem-fix b { color: var(--navy); }
+
+  .req[data-status="yes"] { border-left: 5px solid var(--met); }
+  .req[data-status="no"] { border-left: 5px solid var(--red); }
+  .req[data-status="open"] { border-left: 5px solid var(--line); }
+  .req[data-status="no"][data-tier1="1"] { border-left-color: #7a1c26; }
+
+  /* ---- Action bar ---- */
+  .actions { margin-top: 40px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  button.act {
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.04em;
+    padding: 12px 20px;
+    border-radius: 4px;
+    border: 1.5px solid var(--navy);
+    cursor: pointer;
+    font-weight: 600;
+  }
+  button.act.primary { background: var(--navy); color: var(--white); }
+  button.act.primary:hover { background: #0a1024; }
+  button.act.ghost { background: #fff; color: var(--navy); }
+  button.act.ghost:hover { background: var(--ice); }
+  button.act.danger { border-color: var(--red); color: var(--red); background: #fff; }
+  button.act.danger:hover { background: var(--red-bg); }
+  .save-note { font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace; font-size:16px; color: var(--muted); }
+
+  /* ---- Results summary panel ---- */
+  .results-panel {
+    margin-top: 40px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-top: 5px solid var(--steel);
+    border-radius: 6px;
+    padding: 26px 28px;
+    box-shadow: var(--shadow);
+  }
+  .results-panel h3 { margin: 0 0 4px; font-size: 21px; font-weight: 700; }
+  .results-panel .score-big { font-size: 46px; font-weight: 700; color: var(--navy); line-height: 1; margin: 10px 0 2px; }
+  .results-panel .score-big span { font-size: 20px; color: var(--muted); font-weight: 600; }
+  .results-panel .score-cap-note { font-size:16px; color: var(--red); font-weight: 600; margin: 6px 0 0; }
+  .area-bars { display: grid; gap: 10px; margin-top: 22px; }
+  .area-bar-row { display: grid; grid-template-columns: 200px 1fr 56px; gap: 12px; align-items: center; }
+  .area-bar-row .name { font-size:16px; font-weight: 600; color: var(--ink); }
+  .area-bar-track { height: 12px; background: var(--line); border-radius: 6px; overflow: hidden; }
+  .area-bar-fill { height: 100%; background: linear-gradient(90deg, var(--steel), var(--amber)); border-radius: 6px; }
+  .area-bar-row .pct { font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace; font-size:16px; text-align: right; color: var(--muted); }
+
+  /* ---- CTA panel ---- */
+  .cta {
+    margin-top: 40px;
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 6px;
+    border-top: 4px solid var(--amber);
+    padding: 26px 28px;
+  }
+  .cta h3 { margin: 0 0 8px; font-size: 20px; font-weight: 700; }
+  .cta p { margin: 0 0 14px; max-width: 68ch; color: var(--ice); font-size:16px; }
+  .cta ul { margin: 0 0 16px; padding-left: 20px; color: var(--ice); font-size:16px; }
+  .cta ul li { margin-bottom: 5px; }
+  .cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .cta a.cta-btn {
+    display: inline-block;
+    background: var(--amber);
+    color: var(--navy);
+    font-weight: 700;
+    text-decoration: none;
+    font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace;
+    font-size:16px;
+    letter-spacing: 0.04em;
+    padding: 11px 20px;
+    border-radius: 4px;
+  }
+  .cta a.cta-btn:hover { background: #f0bd4a; }
+  .cta a.cta-btn.ghost { background: transparent; color: var(--white); border: 1.5px solid #4a5a78; }
+  .cta a.cta-btn.ghost:hover { background: #1a2440; }
+  .cta .contact { margin-top: 14px; font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace; font-size:16px; color: #9fb2c8; }
+  .cta .contact a { color: var(--ice); }
+
+  /* ---- Disclaimer ---- */
+  .disclaimer {
+    margin-top: 30px;
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+    font-size:16px;
+    color: var(--muted);
+    max-width: 84ch;
+  }
+  .disclaimer b { color: var(--gunmetal); }
+
+  @media (max-width: 680px) {
+    .field-grid { grid-template-columns: 1fr; }
+    .req-top { flex-wrap: wrap; }
+    .req-score { text-align: left; margin-top: 6px; }
+    .area-bar-row { grid-template-columns: 1fr; gap: 4px; }
+    .area-bar-row .pct { text-align: left; }
+  }
+  .print-head { display: none; }
+  @media print {
+    .masthead, .dashboard, .actions, .cta, .finding-btn:not(.active), .save-note { display: none !important; }
+    .print-head { display: block; border-bottom: 2px solid #101830; padding-bottom: 10px; margin-bottom: 18px; }
+    .print-head h1 { margin: 0; font-size: 22px; color: #101830; }
+    .print-head p { margin: 4px 0 0; font-size:16px; font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace; color: #6C757D; }
+    .req-body { display: block !important; }
+    body { background: #fff; }
+    .req { break-inside: avoid; }
+  }
+
+  /* ---- additions ---- */
+  .refs { margin: 12px 0 0; padding: 0; list-style: none; }
+  .refs li { margin: 0 0 6px; color: #3a4049; }
+  .refs b { color: var(--steel-deep); }
+  .qtech { margin: 6px 0 0; color: #3a4049; }
+  .proj-flag { display: inline-block; margin-top: 8px; padding: 3px 10px; border: 1px solid var(--steel); border-radius: 3px; background: var(--white); color: var(--steel-deep); font-weight: 600; }
+  .gap-panel { margin-top: 22px; }
+  .gap-panel h4 { margin: 0 0 6px; font-size: 18px; color: var(--navy); }
+  .gap-panel p.lead { margin: 0 0 10px; color: #3a4049; max-width: 74ch; }
+  .gap-row { display: grid; grid-template-columns: 64px 1fr auto; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); align-items: start; }
+  .gap-row .g-ref { font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace; font-weight: 700; color: var(--navy); }
+  .gap-row .g-main b { display: block; color: var(--ink); }
+  .gap-row .g-main span { color: var(--muted); }
+  .gap-row .g-wt { font-family: "JetBrains Mono Variable", "JetBrains Mono", Menlo, monospace; text-align: right; color: var(--steel); white-space: nowrap; }
+  .gap-row .g-wt em { display: block; font-style: normal; color: #8a6510; font-weight: 700; }
+  .lic { margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="print-head">
+  <h1>Common Sense Security Framework: Base Self-Assessment</h1>
+  <p>CSSF v2.0 &middot; 38 controls across 8 areas &middot; commonsenseframework.org</p>
+</div>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand-row">
+      <div class="brand-mark">
+        <svg class="brand-logo" width="30" height="30" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="32" cy="32" r="27" fill="none" stroke="currentColor" stroke-width="4"/>
+          <path d="M32 16 L20 48 M32 16 L44 48 M24.5 39 L39.5 39" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">AETOS ONE</span>
+      </div>
+    </div>
+    <p class="eyebrow">Common Sense Security Framework &nbsp;&middot;&nbsp; Base Self-Assessment</p>
+    <h1>CSSF Base Self-Assessment</h1>
+    <p class="sub">Answer Yes or No on 38 controls across 8 areas of your security program. Get a base readiness score built on the same framework Aetos One uses with clients. This is a starting point, not a full assessment.</p>
+    <p class="ref-note">Built on the Common Sense Security Framework (CSSF) v2.0. Learn more at <a href="https://commonsenseframework.org" target="_blank" rel="noopener">commonsenseframework.org</a>.</p>
+  </div>
+</header>
+
+<main>
+  <div class="dashboard">
+    <div class="status-banner" id="banner">
+      <div class="verdict">
+        <span class="label">Base readiness score</span>
+        <span class="value pending" id="verdict">Not started</span>
+      </div>
+      <div class="tallies">
+        <div class="tally yes"><div class="n" id="t-yes">0</div><div class="t">Yes</div></div>
+        <div class="tally no"><div class="n" id="t-no">0</div><div class="t">No</div></div>
+        <div class="tally open"><div class="n" id="t-open">38</div><div class="t">Open</div></div>
+        <div class="tally score"><div class="n" id="t-score">&mdash;</div><div class="t">Score</div></div>
+      </div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="progress"></div></div>
+    <div class="progress-caption" id="caption">0 of 38 controls answered</div>
+  </div>
+
+  <section class="scope-panel">
+    <p class="step-tag">Step 1 &middot; About your organization</p>
+    <h2>Organization details</h2>
+    <p>This information stays in your browser. It populates the header of your exported report only. Nothing is saved or transmitted anywhere.</p>
+    <div class="field-grid">
+      <div class="field">
+        <label for="org">Organization name</label>
+        <input id="org" type="text" data-scope placeholder="Company or legal entity name">
+      </div>
+      <div class="field">
+        <label for="poc">Completed by</label>
+        <input id="poc" type="text" data-scope placeholder="Name and title">
+      </div>
+      <div class="field">
+        <label for="date">Assessment date</label>
+        <input id="date" type="date" data-scope>
+      </div>
+      <div class="field">
+        <label for="industry">Industry (optional)</label>
+        <input id="industry" type="text" data-scope placeholder="e.g. manufacturing, healthcare, logistics">
+      </div>
+    </div>
+  </section>
+
+  <p class="step-tag" style="margin:28px 0 0 2px;">Step 2 &middot; Answer each control</p>
+
+  <div id="requirements"></div>
+
+  <div class="actions">
+    <button class="act primary" onclick="exportReport()">Export report (HTML)</button>
+    <button class="act ghost" onclick="exportGapsCsv()">Export gaps (CSV)</button>
+    <button class="act ghost" onclick="window.print()">Print / save as PDF</button>
+    <button class="act danger" onclick="resetAll()">Reset</button>
+  </div>
+
+  <section class="results-panel" id="results-panel" style="display:none;">
+    <h3>Your base readiness score</h3>
+    <p style="margin:0 0 6px; color:#3a4049; font-size:16px; max-width:70ch;">This score reflects Yes/No answers only, weighted by each control's risk contribution. The score does not measure coverage, verification, or maturity. Treat the score as a directional starting point.</p>
+    <div class="score-big" id="score-big">&mdash;<span>/ 100</span></div>
+    <div class="score-cap-note" id="score-cap-note" style="display:none;"></div>
+    <div class="area-bars" id="area-bars"></div>
+    <div class="gap-panel" id="gap-panel"></div>
+  </section>
+
+  <section class="cta">
+    <h3>Next step: score coverage, verify, and plan</h3>
+    <p>This tool only asks whether each control exists. It does not measure how much of your environment the control covers, how well you verified the control, or how the areas of your program interact when one control fails. The free CSSF workbook adds:</p>
+    <ul>
+      <li>Coverage percentage across your enterprise and your most critical assets, not only a Yes or No</li>
+      <li>A verification tier for every control, from asserted to independently validated</li>
+      <li>Weakest-link loss scenarios which show how one gap concentrates risk even when other scores look strong</li>
+      <li>A remediation plan which ranks headroom against cost</li>
+    </ul>
+    <p>Want a named security leader to own the roadmap? Aetos One runs the full CSSF assessment and turns the results into a funded plan.</p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://aetosone.com/pages/contact.html">Request a full CSSF assessment</a>
+      <a class="cta-btn ghost" href="__WORKBOOK_URL__">Get the free workbook</a>
+      <a class="cta-btn ghost" href="https://commonsenseframework.org" target="_blank" rel="noopener">Learn more about CSSF</a>
+    </div>
+    <p class="contact"><a href="mailto:info@aetosone.com">info@aetosone.com</a> &middot; <a href="https://aetosone.com" target="_blank" rel="noopener">aetosone.com</a></p>
+  </section>
+
+  <div class="disclaimer">
+    <p><b>How the score works.</b> Each control is answered Yes or No. Points equal the control's risk weight when the answer is Yes, and zero when No or unanswered. Your score is the sum of earned points divided by the sum of all possible points, shown as a percentage. Controls tagged Tier 1 are load-bearing: any Tier 1 control answered No caps your overall score at 60, regardless of how the other controls score. This mirrors the floor-cap logic in the full CSSF workbook, because a strong score built on a broken foundation is not a strong score.</p>
+    <p><b>This is a base assessment, not a full one.</b> A Yes or No answer does not capture coverage, verification, or maturity. Two organizations answering Yes to the same control carry different risk. The full CSSF assessment measures all of those factors, plus how your areas interact through weakest-link loss scenarios.</p>
+    <p><b>Nothing is saved or transmitted.</b> Every entry stays in memory in this browser tab only and is cleared when you refresh or close the page. Export or print your report before you leave. This tool is provided for informational purposes and does not constitute security, legal, or compliance advice.</p>
+    <p class="lic"><b>License.</b> Published by Aetos One Cyber Ltd under CC BY 4.0. The CSSF is maintained and provided courtesy of Aetos One. This page embeds the Inter and JetBrains Mono fonts under the SIL Open Font License.</p>
+  </div>
+</main>
+
+<script>
+const DATA = /*__DATA__*/;
+const CONTROLS = DATA.controls;
+const AREA_CODES = {};
+DATA.areas.forEach(a => { AREA_CODES[a.name] = a.code; });
+
+const state = { scope: {}, controls: {} };
+CONTROLS.forEach(c => state.controls[c.ref] = { answer: null });
+
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch])); }
+
+function refsHtml(c) {
+  const rows = [];
+  if (c.nist.length) rows.push("<li><b>NIST CSF 2.0:</b> " + esc(c.nist.join(", ")) + "</li>");
+  if (c.iso.length) rows.push("<li><b>ISO/IEC 27002:2022:</b> " + esc(c.iso.join(", ")) + "</li>");
+  if (c.cis.length) rows.push("<li><b>CIS Controls v8.1:</b> " + esc(c.cis.join(", ")) + "</li>");
+  return rows.length ? '<ul class="refs">' + rows.join("") + "</ul>" : "";
+}
+function projText(c) {
+  return c.projects.map(p => (p.n === -1 ? "Roadmap project " : (p.n === 0 ? "Prerequisite: " : "Project " + p.n + ": ")) + p.t).join(" | ");
+}
+
+function buildUI() {
+  const root = document.getElementById("requirements");
+  const areas = [];
+  CONTROLS.forEach(c => { if (!areas.includes(c.area)) areas.push(c.area); });
+  areas.forEach(area => {
+    const list = CONTROLS.filter(c => c.area === area);
+    const sec = document.createElement("section");
+    sec.className = "domain";
+    sec.innerHTML = `
+      <div class="domain-head">
+        <span class="code">${AREA_CODES[area] || ""}</span>
+        <h2>${esc(area)}</h2>
+        <span class="count">${list.length} control${list.length > 1 ? "s" : ""}</span>
+      </div>`;
+    list.forEach(c => sec.appendChild(buildCard(c)));
+    root.appendChild(sec);
+  });
+}
+
+function buildCard(c) {
+  const card = document.createElement("div");
+  card.className = "req";
+  card.id = "card-" + c.ref;
+  card.dataset.status = "open";
+  card.dataset.tier1 = c.tier1;
+  card.innerHTML = `
+    <div class="req-top">
+      <span class="req-id">${c.ref}</span>
+      <div class="req-titles">
+        <p class="req-name">${esc(c.question)}</p>
+        <p class="req-statement">${esc(c.scope)}</p>
+      </div>
+      <div class="req-score">Risk weight<br><b>${c.weight}</b>${c.tier1 ? '<span class="tier1-flag">Tier 1 &middot; load-bearing</span>' : ''}</div>
+    </div>
+    <div class="findings">
+      <button class="finding-btn" data-f="yes" data-req="${c.ref}">Yes</button>
+      <button class="finding-btn" data-f="no" data-req="${c.ref}">No</button>
+    </div>
+    <div class="req-body" id="body-${c.ref}">
+      <p class="obj-head">Business risk if absent</p>
+      <p class="risk-block">${esc(c.risk)}</p>
+      <div class="remediation" id="rem-${c.ref}">
+        <p class="rem-head">What to ask your IT team or vendor</p>
+        <p class="qtech">${esc(c.technical)}</p>
+        <p class="rem-fix"><b>Evidence to demand:</b> ${esc(c.evidence)}</p>
+        <span class="proj-flag">Plan the fix: ${esc(projText(c))}</span>
+        ${refsHtml(c)}
+      </div>
+    </div>`;
+  return card;
+}
+
+function setAnswer(ref, answer) {
+  const s = state.controls[ref];
+  s.answer = (s.answer === answer) ? null : answer;
+  renderCard(ref);
+  recalc();
+}
+
+function renderCard(ref) {
+  const s = state.controls[ref];
+  const card = document.getElementById("card-" + ref);
+  const body = document.getElementById("body-" + ref);
+  card.querySelectorAll(".finding-btn").forEach(b => { b.classList.toggle("active", b.dataset.f === s.answer); });
+  if (s.answer) { body.classList.add("show"); } else { body.classList.remove("show"); }
+  card.dataset.status = s.answer || "open";
+  const rem = document.getElementById("rem-" + ref);
+  if (s.answer === "no") { rem.classList.add("show"); } else { rem.classList.remove("show"); }
+}
+
+function tally() {
+  let yes = 0, no = 0, open = 0, earned = 0, possible = 0, tier1Failed = false;
+  const areaTotals = {};
+  CONTROLS.forEach(c => {
+    const s = state.controls[c.ref];
+    possible += c.weight;
+    if (!areaTotals[c.area]) areaTotals[c.area] = { earned: 0, possible: 0 };
+    areaTotals[c.area].possible += c.weight;
+    if (s.answer === "yes") { yes++; earned += c.weight; areaTotals[c.area].earned += c.weight; }
+    else if (s.answer === "no") { no++; if (c.tier1) tier1Failed = true; }
+    else { open++; }
+  });
+  const answered = yes + no;
+  const rawScore = possible ? Math.round((earned / possible) * 100) : 0;
+  const cappedScore = (tier1Failed && rawScore > 60) ? 60 : rawScore;
+  return { yes, no, open, answered, earned, possible, tier1Failed, areaTotals, rawScore, cappedScore };
+}
+
+function gapList() {
+  return CONTROLS.filter(c => state.controls[c.ref].answer === "no")
+    .sort((a, b) => (b.tier1 - a.tier1) || (b.weight - a.weight) || (CONTROLS.indexOf(a) - CONTROLS.indexOf(b)));
+}
+
+function recalc() {
+  const t = tally();
+  document.getElementById("t-yes").textContent = t.yes;
+  document.getElementById("t-no").textContent = t.no;
+  document.getElementById("t-open").textContent = t.open;
+  const pct = Math.round((t.answered / CONTROLS.length) * 100);
+  document.getElementById("progress").style.width = pct + "%";
+  document.getElementById("caption").textContent = `${t.answered} of ${CONTROLS.length} controls answered`;
+
+  const banner = document.getElementById("banner");
+  const verdict = document.getElementById("verdict");
+  const scoreEl = document.getElementById("t-score");
+  banner.className = "status-banner";
+  verdict.className = "value";
+
+  if (t.answered === 0) {
+    verdict.textContent = "Not started";
+    verdict.classList.add("pending");
+    scoreEl.textContent = "\u2014";
+    document.getElementById("results-panel").style.display = "none";
+    return;
+  }
+  scoreEl.textContent = t.cappedScore;
+  if (t.open > 0) {
+    verdict.textContent = "In progress: " + t.cappedScore + " of 100";
+    verdict.classList.add("pending");
+  } else if (t.cappedScore >= 75) {
+    verdict.textContent = "Strong: " + t.cappedScore + " of 100";
+    verdict.classList.add("strong"); banner.classList.add("strong");
+  } else if (t.cappedScore >= 50) {
+    verdict.textContent = "Developing: " + t.cappedScore + " of 100";
+    verdict.classList.add("watch"); banner.classList.add("watch");
+  } else {
+    verdict.textContent = "At risk: " + t.cappedScore + " of 100";
+    verdict.classList.add("weak"); banner.classList.add("weak");
+  }
+
+  document.getElementById("results-panel").style.display = "block";
+  document.getElementById("score-big").innerHTML = t.cappedScore + "<span>/ 100</span>";
+  const capNote = document.getElementById("score-cap-note");
+  if (t.tier1Failed && t.rawScore > 60) {
+    capNote.style.display = "block";
+    capNote.textContent = "Your uncapped score would be " + t.rawScore + ". At least one Tier 1 (load-bearing) control is answered No, which caps reported readiness at 60. A gap in a load-bearing control is not offset by strength elsewhere.";
+  } else { capNote.style.display = "none"; }
+
+  const barsRoot = document.getElementById("area-bars");
+  barsRoot.innerHTML = "";
+  Object.keys(t.areaTotals).forEach(area => {
+    const a = t.areaTotals[area];
+    const areaPct = a.possible ? Math.round((a.earned / a.possible) * 100) : 0;
+    const row = document.createElement("div");
+    row.className = "area-bar-row";
+    row.innerHTML = `<div class="name">${esc(area)}</div><div class="area-bar-track"><div class="area-bar-fill" style="width:${areaPct}%"></div></div><div class="pct">${areaPct}%</div>`;
+    barsRoot.appendChild(row);
+  });
+
+  const gaps = gapList();
+  const gp = document.getElementById("gap-panel");
+  if (!gaps.length) { gp.innerHTML = ""; return; }
+  gp.innerHTML = `<h4>Gaps to plan: ${gaps.length} control${gaps.length === 1 ? "" : "s"}</h4>
+    <p class="lead">Tier 1 gaps come first, then the highest risk weight. Each gap names the critical project closing the gap.</p>` +
+    gaps.map(c => `<div class="gap-row"><span class="g-ref">${c.ref}</span><div class="g-main"><b>${esc(c.scope)}</b><span>${esc(projText(c))}</span></div><div class="g-wt">${c.tier1 ? "<em>Tier 1</em>" : ""}weight ${c.weight}</div></div>`).join("");
+}
+
+document.addEventListener("click", e => {
+  const fb = e.target.closest(".finding-btn");
+  if (fb) { setAnswer(fb.dataset.req, fb.dataset.f); }
+});
+document.addEventListener("input", e => {
+  if (e.target.dataset.scope !== undefined) { state.scope[e.target.id] = e.target.value; }
+});
+
+function resetAll() {
+  if (!confirm("Clear all answers and organization details? This cannot be undone.")) return;
+  state.scope = {};
+  CONTROLS.forEach(c => state.controls[c.ref] = { answer: null });
+  document.querySelectorAll("[data-scope]").forEach(el => el.value = "");
+  CONTROLS.forEach(c => renderCard(c.ref));
+  recalc();
+}
+
+function download(name, mime, text) {
+  const blob = new Blob([text], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = name;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+function csvCell(v) { v = String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+function stamp() { return (state.scope.org || "cssf-base").replace(/[^a-z0-9]/gi, "-").toLowerCase(); }
+
+function exportGapsCsv() {
+  const rows = [["ref", "area", "what_the_control_covers", "weight", "tier_1", "critical_project", "evidence_to_demand"]];
+  gapList().forEach(c => rows.push([c.ref, c.area, c.scope, c.weight, c.tier1 ? "yes" : "no", projText(c), c.evidence]));
+  download(stamp() + "-cssf-gaps.csv", "text/csv", rows.map(r => r.map(csvCell).join(",")).join("\n") + "\n");
+}
+
+function exportReport() {
+  const sc = state.scope;
+  const t = tally();
+  const rowFor = c => {
+    const s = state.controls[c.ref];
+    const ans = s.answer === "yes" ? "YES" : (s.answer === "no" ? "NO" : "NOT ANSWERED");
+    return `<tr>
+      <td class="m">${c.ref}</td>
+      <td>${esc(c.question)}<div class="stmt">${esc(c.scope)}</div></td>
+      <td class="f f-${s.answer || "open"}">${ans}${c.tier1 ? ' <span class="t1">(Tier 1)</span>' : ""}</td>
+      <td class="wt">${c.weight}</td>
+      <td>${s.answer === "no" ? esc(c.risk) : ""}</td>
+    </tr>`;
+  };
+  const tableHead = `<thead><tr><th>Ref</th><th>Control</th><th>Answer</th><th>Weight</th><th>Business risk if absent</th></tr></thead>`;
+  const areas = [];
+  CONTROLS.forEach(c => { if (!areas.includes(c.area)) areas.push(c.area); });
+  let areaBlocks = "";
+  areas.forEach(area => {
+    const body = CONTROLS.filter(c => c.area === area).map(rowFor).join("");
+    const a = t.areaTotals[area];
+    const areaPct = a.possible ? Math.round((a.earned / a.possible) * 100) : 0;
+    areaBlocks += `<section class="family"><h3 class="fam">${esc(area)} <span class="fam-pct">${areaPct}%</span></h3><table>${tableHead}<tbody>${body}</tbody></table></section>`;
+  });
+  const gaps = gapList();
+  let gapBlock = "";
+  if (gaps.length) {
+    const gapRows = gaps.map(c => `<tr>
+        <td class="m">${c.ref}${c.tier1 ? ' <span class="t1">Tier 1</span>' : ""}</td>
+        <td><b>${esc(c.question)}</b><div class="remfix">${esc(c.risk)}</div><div class="remfix"><b>Ask IT:</b> ${esc(c.technical)}</div><div class="remfix"><b>Evidence to demand:</b> ${esc(c.evidence)}</div><div class="remfix"><b>Plan the fix:</b> ${esc(projText(c))}</div></td>
+        <td class="wt">${c.weight}</td>
+      </tr>`).join("");
+    gapBlock = `<h2 class="rem-h2">Gaps identified &middot; ${gaps.length} control${gaps.length === 1 ? "" : "s"}</h2>
+      <p class="rem-intro">These controls scored No. Tier 1 controls are load-bearing: a gap here caps overall readiness at 60 regardless of strength elsewhere. Tier 1 gaps and the highest risk weights come first.</p>
+      <table class="remtable"><thead><tr><th>Ref</th><th>Control, risk, and next step</th><th>Weight</th></tr></thead><tbody>${gapRows}</tbody></table>`;
+  }
+  const heading = esc(sc.org) || "CSSF Base Self-Assessment";
+  const resultClass = t.open > 0 ? "inc" : (t.cappedScore >= 75 ? "ok" : (t.cappedScore >= 50 ? "watch" : "bad"));
+  const resultText = t.open > 0
+    ? `IN PROGRESS: ${t.cappedScore} OF 100 (${t.answered} of ${CONTROLS.length} answered)`
+    : `${t.cappedScore} OF 100${t.tier1Failed && t.rawScore > 60 ? " (capped from " + t.rawScore + " by a Tier 1 gap)" : ""}`;
+
+  const doc = `<!DOCTYPE html><html><head><meta charset="UTF-8"><title>CSSF Base Self-Assessment Report</title>
+  <style>
+    body{font-family:'Inter Variable',Inter,Arial,sans-serif;font-size:16px;max-width:1000px;margin:30px auto;padding:0 24px;color:#2C363F;}
+    .top{border-bottom:3px solid #101830;padding-bottom:12px;margin-bottom:18px;}
+    .top .eyebrow{font-family:'JetBrains Mono Variable','JetBrains Mono',monospace;font-size:16px;color:#6C757D;}
+    h1{font-size:26px;margin:6px 0 4px;color:#101830;}
+    .sub{color:#6C757D;font-size:16px;margin:0 0 20px;}
+    .result{padding:14px 18px;border-radius:4px;font-weight:bold;font-size:20px;margin:18px 0;border-left:6px solid #6C757D;}
+    .result.ok{background:#e1efe7;border-color:#2f6b4f;color:#2f6b4f;}
+    .result.watch{background:#fdf3df;border-color:#b07f1f;color:#8a6510;}
+    .result.bad{background:#f6e1e3;border-color:#B02A37;color:#B02A37;}
+    .result.inc{background:#e8eaee;border-color:#6C757D;color:#3a4049;}
+    table{border-collapse:collapse;width:100%;font-size:16px;margin-top:10px;}
+    th,td{border:1px solid #d4dbe6;padding:8px 10px;text-align:left;vertical-align:top;}
+    th{background:#101830;color:#F8F9FC;font-size:16px;}
+    td.m{font-family:'JetBrains Mono Variable','JetBrains Mono',monospace;font-weight:bold;white-space:nowrap;}
+    td.wt{font-family:'JetBrains Mono Variable','JetBrains Mono',monospace;text-align:center;}
+    .stmt{color:#6C757D;font-size:16px;margin-top:3px;}
+    .f{font-weight:bold;white-space:nowrap;}
+    .f-yes{color:#2f6b4f;}.f-no{color:#B02A37;}.f-open{color:#8a6510;}
+    .t1{color:#8a6510;}
+    .meta{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;margin:16px 0;}
+    .meta b{color:#6C757D;display:block;}
+    .tallybar{margin:10px 0;}
+    .family{break-before:page;page-break-before:always;}
+    .fam{font-size:20px;margin:24px 0 2px;color:#375984;}
+    .fam-pct{color:#101830;background:#DCE8F5;padding:2px 8px;border-radius:3px;margin-left:8px;}
+    .rem-h2{margin:34px 0 4px;font-size:22px;border-top:2px solid #243a55;padding-top:18px;}
+    .rem-intro{color:#3a4049;max-width:80ch;margin:0 0 6px;}
+    .remtable td .remfix{margin-top:4px;color:#3a3320;}
+    footer{margin-top:30px;color:#6C757D;border-top:1px solid #d4dbe6;padding-top:14px;}
+    footer a{color:#375984;}
+    @media print { tr{break-inside:avoid;} thead{display:table-header-group;} }
+  </style></head><body>
+  <div class="top"><div class="eyebrow">Common Sense Security Framework &middot; Base Self-Assessment Report</div><h1>${heading}</h1></div>
+  <p class="sub">CSSF v${DATA.version} &middot; 38 controls across 8 areas &middot; commonsenseframework.org</p>
+  <div class="meta">
+    <div><b>Organization</b>${esc(sc.org) || "Not recorded"}</div>
+    <div><b>Completed by</b>${esc(sc.poc) || "Not recorded"}</div>
+    <div><b>Assessment date</b>${esc(sc.date) || "Not recorded"}</div>
+    <div><b>Industry</b>${esc(sc.industry) || "Not recorded"}</div>
+  </div>
+  <div class="result ${resultClass}">${resultText}</div>
+  <p class="tallybar">Yes: ${t.yes} &nbsp;|&nbsp; No: ${t.no} &nbsp;|&nbsp; Not answered: ${t.open}</p>
+  ${gapBlock}
+  ${areaBlocks}
+  <footer>
+    This base score reflects Yes or No answers weighted by each control's risk contribution. The score does not measure coverage, verification tier, or maturity, and the score does not model how gaps in one area interact with gaps in another. Any Tier 1 (load-bearing) control answered No caps reported readiness at 60 regardless of strength elsewhere. This report is a starting point for conversation, not a certification, audit finding, or guarantee of security. Score coverage and verification in the free CSSF workbook, or ask Aetos One to run the full assessment: <a href="https://aetosone.com">aetosone.com</a>. Learn about the framework at <a href="https://commonsenseframework.org">commonsenseframework.org</a>. CSSF v${DATA.version}, reviewed ${DATA.reviewed}. Published by Aetos One under CC BY 4.0. Generated ${new Date().toLocaleString()}.
+  </footer>
+  </body></html>`;
+  download(stamp() + "-cssf-base-self-assessment.html", "text/html", doc);
+}
+
+buildUI();
+recalc();
+window.CSSF = { state, CONTROLS, tally, gapList, DATA };
+</script>
+</body>
+</html>

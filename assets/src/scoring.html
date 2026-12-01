@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>scoring</title><style>
+@font-face{font-family:'Inter Variable';font-weight:100 900;src:url(../../scripts/fonts/inter-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono Variable';font-weight:100 900;src:url(../../scripts/fonts/jetbrains-mono-latin-wght-normal.woff2) format('woff2')}
+:root{--navy:#101830;--steel:#375984;--white:#F8F9FC;--amber:#E6AC2F;--red:#B02A37;--gun:#2C363F;--slate:#6C757D;--ice:#DCE8F5;--line:#d4dbe6}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:'Inter Variable',Inter,Arial,sans-serif;color:var(--gun);-webkit-font-smoothing:antialiased}
+.mono{font-family:'JetBrains Mono Variable','JetBrains Mono',monospace}
+.chip{display:inline-block;font-family:'JetBrains Mono Variable','JetBrains Mono',monospace;font-weight:700;font-size:20px;padding:5px 11px;border-radius:5px;margin:0 6px 8px 0}
+.chip.t1{background:var(--amber);color:var(--navy)}
+.chip.t2{background:var(--steel);color:#fff}
+.chip.t3{background:var(--ice);color:var(--navy)}
+.logo{display:flex;align-items:center;gap:14px;font-weight:700;letter-spacing:.18em;font-size:24px}
+
+body{width:1600px;height:860px;overflow:hidden;background:#F8F9FC}
+
+.pad{padding:52px 64px}h2{margin:0;font-size:54px;color:var(--navy)}
+.lead{margin:12px 0 34px;font-size:27px;color:#3a4049;max-width:1300px}
+.cols{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:34px}
+.col{background:#fff;border:1px solid var(--line);border-top:6px solid var(--amber);border-radius:6px;padding:26px 28px;min-height:540px}
+h3{margin:0 0 20px;font-size:32px;color:var(--navy)}
+.formula{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+.formula span{background:var(--navy);color:#fff;border-radius:6px;padding:14px 16px;font-weight:700;font-size:24px;text-align:center}
+.formula small{display:block;font-weight:400;color:var(--ice);font-size:18px;margin-top:4px}
+.formula b{font-size:34px;color:var(--steel)}
+.ex{background:var(--white);border-left:5px solid var(--steel);padding:16px 18px;font-size:23px;line-height:1.45}
+.calc{margin:12px 0;font-size:25px;font-weight:700;color:var(--navy)}
+.vrow{display:grid;grid-template-columns:230px 1fr 64px;gap:12px;align-items:center;margin:0 0 20px;font-size:22px}
+.vt{height:22px;background:var(--ice);border-radius:11px;overflow:hidden}.vf{height:22px;background:var(--steel)}
+.vm{font-weight:700;color:var(--navy);text-align:right;font-size:24px}
+.note{font-size:23px;line-height:1.45;color:#3a4049;margin-top:26px}
+.gauge{margin-top:10px}.raw,.rep{font-size:25px;margin:10px 0}.raw span,.rep b{font-size:40px;color:var(--navy)}
+.track{position:relative;height:40px;background:var(--ice);border-radius:8px;margin:16px 0}
+.fill{position:absolute;left:0;top:0;bottom:0;width:95%;background:rgba(55,89,132,.35);border-radius:8px}
+.cap{position:absolute;left:60%;top:-14px;bottom:-14px;border-left:5px solid var(--red);padding-left:10px;display:flex;align-items:center;color:var(--red);font-weight:700;font-size:26px}</style></head><body>
+<div class="pad"><h2>How a control scores</h2>
+<p class="lead">Coverage replaces maturity as the score driver. Verification scales the score. A load-bearing gap caps the total.</p>
+<div class="cols">
+<div class="col"><h3>Control score</h3>
+<div class="formula"><span>Risk weight<small>1 to 10</small></span><b>&times;</b><span>Coverage<small>0 to 100%</small></span><b>&times;</b><span>Verification<small>0.40 to 1.00</small></span></div>
+<div class="ex"><b>Worked example, DV1</b><br>EDR on 1,600 of 2,000 endpoints is 80 percent coverage. A console export shows the tool operating, so verification is Evidenced.<div class="calc mono">9 &times; 0.80 &times; 0.70 = 5.04 of 9</div>56 percent of the available points.</div></div>
+<div class="col"><h3>Verification tier</h3><div class="vrow"><span class="vn">Asserted</span><div class="vt"><div class="vf" style="width:40%"></div></div><span class="vm mono">0.40</span></div><div class="vrow"><span class="vn">Documented</span><div class="vt"><div class="vf" style="width:55%"></div></div><span class="vm mono">0.55</span></div><div class="vrow"><span class="vn">Evidenced</span><div class="vt"><div class="vf" style="width:70%"></div></div><span class="vm mono">0.70</span></div><div class="vrow"><span class="vn">Tested</span><div class="vt"><div class="vf" style="width:85%"></div></div><span class="vm mono">0.85</span></div><div class="vrow"><span class="vn">Independently validated</span><div class="vt"><div class="vf" style="width:100%"></div></div><span class="vm mono">1.00</span></div><p class="note">Unmeasured coverage scores zero on purpose.</p></div>
+<div class="col"><h3>Floor rule</h3>
+<div class="gauge"><div class="raw"><span class="mono">95%</span> raw readiness</div><div class="track"><div class="fill"></div><div class="cap"><span class="mono">60%</span></div></div><div class="rep"><b class="mono">60%</b> reported readiness</div></div>
+<p class="note">Any Tier 1 control marked No, below 50 percent coverage, or resting on assertion alone caps reported readiness at 60 percent. Controls do not substitute for one another.</p></div>
+</div></div></body></html>

@@ -1,0 +1,10 @@
+item,project,primary_cssf_controls,roadmap_project,owner_name,owner_role,start_date,due_date,budget_usd,status,percent_complete,evidence_location,notes
+Prerequisite,Name an executive owner,GV1,PRJ-11,,,,,,Not started,0,,
+1,Lock down every login,ID1 ID2,PRJ-01,,,,,,Not started,0,,
+2,Recover from ransomware,DA1 UP2,PRJ-04,,,,,,Not started,0,,
+3,Fix the flaws attackers use now,DV2 DV3,PRJ-03 PRJ-09,,,,,,Not started,0,,
+4,Know what the internet sees of your business,NW1 DV4,PRJ-03 PRJ-06,,,,,,Not started,0,,
+5,Stop payment fraud and executive impersonation,DA4 NW2 PE1,PRJ-08 PRJ-05,,,,,,Not started,0,,
+6,Watch for attacks around the clock,UP1 DV1 NW4,PRJ-05 PRJ-14,,,,,,Not started,0,,
+7,Control what your vendors reach,PA2 PA1,PRJ-02 PRJ-01,,,,,,Not started,0,,
+8,Rehearse your response before you need one,PE2 UP5,PRJ-13,,,,,,Not started,0,,

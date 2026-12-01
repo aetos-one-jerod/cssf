@@ -1,0 +1,471 @@
+cssf_ref,cssf_area,cssf_tier,cssf_weight,framework,framework_version,reference_id,reference_title,mapping_type
+GV1,Govern Your Risk,Tier 3,6,NIST CSF,2.0,GV.RR-01,"Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture which is risk-aware, ethical, and continually improving",Primary
+GV1,Govern Your Risk,Tier 3,6,NIST CSF,2.0,GV.RR-02,"Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",Primary
+GV1,Govern Your Risk,Tier 3,6,NIST CSF,2.0,GV.OC-02,"Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered",Primary
+GV1,Govern Your Risk,Tier 3,6,ISO/IEC 27002,2022,5.2,Information security roles and responsibilities,Primary
+GV1,Govern Your Risk,Tier 3,6,ISO/IEC 27002,2022,5.4,Management responsibilities,Primary
+GV1,Govern Your Risk,Tier 3,6,ISO/IEC 27002,2022,5.1,Policies for information security,Supporting
+GV1,Govern Your Risk,Tier 3,6,CIS CSC,8.1,17.1,Designate Personnel to Manage Incident Handling,Supporting
+GV1,Govern Your Risk,Tier 3,6,CIS CSC,8.1,17.5,Assign Key Roles and Responsibilities,Supporting
+GV2,Govern Your Risk,Tier 2,8,NIST CSF,2.0,GV.RM-01,Risk management objectives are established and agreed to by organizational stakeholders,Primary
+GV2,Govern Your Risk,Tier 2,8,NIST CSF,2.0,GV.RM-04,Strategic direction describing appropriate risk response options is established and communicated,Primary
+GV2,Govern Your Risk,Tier 2,8,NIST CSF,2.0,ID.AM-05,"Assets are prioritized based on classification, criticality, resources, and impact on the mission",Primary
+GV2,Govern Your Risk,Tier 2,8,ISO/IEC 27002,2022,5.30,ICT readiness for business continuity,Primary
+GV2,Govern Your Risk,Tier 2,8,ISO/IEC 27002,2022,5.29,Information security during disruption,Supporting
+GV2,Govern Your Risk,Tier 2,8,ISO/IEC 27002,2022,5.1,Policies for information security,Supporting
+GV2,Govern Your Risk,Tier 2,8,CIS CSC,8.1,3.7,Establish and Maintain a Data Classification Scheme,Supporting
+GV2,Govern Your Risk,Tier 2,8,CIS CSC,8.1,11.1,Establish and Maintain a Data Recovery Process,Supporting
+GV3,Govern Your Risk,Tier 1,9,NIST CSF,2.0,ID.AM-01,Inventories of hardware managed by the organization are maintained,Primary
+GV3,Govern Your Risk,Tier 1,9,NIST CSF,2.0,ID.AM-02,"Inventories of software, services, and systems managed by the organization are maintained",Primary
+GV3,Govern Your Risk,Tier 1,9,NIST CSF,2.0,ID.AM-03,Representations of the organization's authorized network communication and internal and external network data flows are maintained,Primary
+GV3,Govern Your Risk,Tier 1,9,NIST CSF,2.0,ID.AM-04,Inventories of services provided by suppliers are maintained,Primary
+GV3,Govern Your Risk,Tier 1,9,ISO/IEC 27002,2022,5.9,Inventory of information and other associated assets,Primary
+GV3,Govern Your Risk,Tier 1,9,ISO/IEC 27002,2022,8.9,Configuration management,Supporting
+GV3,Govern Your Risk,Tier 1,9,CIS CSC,8.1,1.1,Establish and Maintain Detailed Enterprise Asset Inventory,Primary
+GV3,Govern Your Risk,Tier 1,9,CIS CSC,8.1,2.1,Establish and Maintain a Software Inventory,Primary
+GV3,Govern Your Risk,Tier 1,9,CIS CSC,8.1,3.2,Establish and Maintain a Data Inventory,Primary
+GV3,Govern Your Risk,Tier 1,9,CIS CSC,8.1,5.1,Establish and Maintain an Inventory of Accounts,Primary
+GV3,Govern Your Risk,Tier 1,9,CIS CSC,8.1,1.2,Address Unauthorized Assets,Supporting
+GV3,Govern Your Risk,Tier 1,9,CIS CSC,8.1,1.3,Use an Active Discovery Tool,Supporting
+GV3,Govern Your Risk,Tier 1,9,CIS CSC,8.1,2.4,Use Automated Software Inventory Tools,Supporting
+GV3,Govern Your Risk,Tier 1,9,CIS CSC,8.1,5.5,Establish and Maintain an Inventory of Service Accounts,Supporting
+GV3,Govern Your Risk,Tier 1,9,CIS CSC,8.1,6.6,Establish and Maintain an Inventory of Authentication and Authorization Systems,Supporting
+GV3,Govern Your Risk,Tier 1,9,CIS CSC,8.1,15.1,Establish and Maintain an Inventory of Service Providers,Supporting
+GV4,Govern Your Risk,Tier 2,7,NIST CSF,2.0,GV.RM-06,"A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated",Primary
+GV4,Govern Your Risk,Tier 2,7,NIST CSF,2.0,GV.SC-01,"A cybersecurity supply chain risk management program, strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders",Workbook only
+GV4,Govern Your Risk,Tier 2,7,ISO/IEC 27002,2022,5.24,Information security incident management planning and preparation,Supporting
+GV4,Govern Your Risk,Tier 2,7,ISO/IEC 27002,2022,5.30,ICT readiness for business continuity,Supporting
+GV4,Govern Your Risk,Tier 2,7,ISO/IEC 27002,2022,5.31,"Legal, statutory, regulatory and contractual requirements",Supporting
+GV4,Govern Your Risk,Tier 2,7,CIS CSC,8.1,17.4,Establish and Maintain an Incident Response Process,Supporting
+ID1,Protect Your Identities,Tier 1,9,NIST CSF,2.0,PR.AA-01,"Identities and credentials for authorized users, services, and hardware are managed by the organization",Primary
+ID1,Protect Your Identities,Tier 1,9,NIST CSF,2.0,PR.AA-02,Identities are proofed and bound to credentials based on the context of interactions,Primary
+ID1,Protect Your Identities,Tier 1,9,NIST CSF,2.0,PR.AA-03,"Users, services, and hardware are authenticated",Primary
+ID1,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,8.5,Secure authentication,Primary
+ID1,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,5.16,Identity management,Supporting
+ID1,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,5.17,Authentication information,Supporting
+ID1,Protect Your Identities,Tier 1,9,CIS CSC,8.1,6.3,Require MFA for Externally-Exposed Applications,Primary
+ID1,Protect Your Identities,Tier 1,9,CIS CSC,8.1,6.4,Require MFA for Remote Network Access,Primary
+ID1,Protect Your Identities,Tier 1,9,CIS CSC,8.1,6.5,Require MFA for Administrative Access,Primary
+ID1,Protect Your Identities,Tier 1,9,CIS CSC,8.1,5.2,Use Unique Passwords,Supporting
+ID2,Protect Your Identities,Tier 1,9,NIST CSF,2.0,PR.AA-05,"Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",Primary
+ID2,Protect Your Identities,Tier 1,9,NIST CSF,2.0,PR.AA-01,"Identities and credentials for authorized users, services, and hardware are managed by the organization",Primary
+ID2,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,8.2,Privileged access rights,Primary
+ID2,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,5.15,Access control,Supporting
+ID2,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,5.18,Access rights,Supporting
+ID2,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,8.18,Use of privileged utility programs,Supporting
+ID2,Protect Your Identities,Tier 1,9,CIS CSC,8.1,5.4,Restrict Administrator Privileges to Dedicated Administrator Accounts,Primary
+ID2,Protect Your Identities,Tier 1,9,CIS CSC,8.1,6.5,Require MFA for Administrative Access,Supporting
+ID2,Protect Your Identities,Tier 1,9,CIS CSC,8.1,6.8,Define and Maintain Role-Based Access Control,Supporting
+ID2,Protect Your Identities,Tier 1,9,CIS CSC,8.1,12.8,Establish and Maintain Dedicated Computing Resources for All Administrative Work,Supporting
+ID3,Protect Your Identities,Tier 2,7,NIST CSF,2.0,PR.AA-05,"Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",Primary
+ID3,Protect Your Identities,Tier 2,7,NIST CSF,2.0,ID.AM-05,"Assets are prioritized based on classification, criticality, resources, and impact on the mission",Workbook only
+ID3,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,5.16,Identity management,Primary
+ID3,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,5.18,Access rights,Primary
+ID3,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,5.15,Access control,Supporting
+ID3,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,5.17,Authentication information,Supporting
+ID3,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,8.3,Information access restriction,Supporting
+ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,5.1,Establish and Maintain an Inventory of Accounts,Primary
+ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,5.3,Disable Dormant Accounts,Primary
+ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,5.5,Establish and Maintain an Inventory of Service Accounts,Primary
+ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,5.6,Centralize Account Management,Supporting
+ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,6.1,Establish an Access Granting Process,Supporting
+ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,6.2,Establish an Access Revoking Process,Supporting
+ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,6.8,Define and Maintain Role-Based Access Control,Supporting
+ID4,Protect Your Identities,Tier 2,7,NIST CSF,2.0,DE.CM-01,Networks and network services are monitored to find potentially adverse events,Supporting
+ID4,Protect Your Identities,Tier 2,7,NIST CSF,2.0,DE.CM-03,Personnel activity and technology usage are monitored to find potentially adverse events,Primary
+ID4,Protect Your Identities,Tier 2,7,NIST CSF,2.0,PR.PS-04,Log records are generated and made available for continuous monitoring,Primary
+ID4,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,8.15,Logging,Primary
+ID4,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,8.16,Monitoring activities,Primary
+ID4,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,8.17,Clock synchronization,Supporting
+ID4,Protect Your Identities,Tier 2,7,CIS CSC,8.1,8.2,Collect Audit Logs,Primary
+ID4,Protect Your Identities,Tier 2,7,CIS CSC,8.1,8.9,Centralize Audit Logs,Primary
+ID4,Protect Your Identities,Tier 2,7,CIS CSC,8.1,8.10,Retain Audit Logs,Primary
+ID4,Protect Your Identities,Tier 2,7,CIS CSC,8.1,8.4,Standardize Time Synchronization,Supporting
+ID4,Protect Your Identities,Tier 2,7,CIS CSC,8.1,8.5,Collect Detailed Audit Logs,Supporting
+ID4,Protect Your Identities,Tier 2,7,CIS CSC,8.1,8.11,Conduct Audit Log Reviews,Supporting
+ID4,Protect Your Identities,Tier 2,7,CIS CSC,8.1,13.1,Centralize Security Event Alerting,Supporting
+ID5,Protect Your Identities,Tier 3,6,NIST CSF,2.0,GV.SC-04,Suppliers are known and prioritized by criticality,Workbook only
+ID5,Protect Your Identities,Tier 3,6,NIST CSF,2.0,PR.AA-05,"Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",Primary
+ID5,Protect Your Identities,Tier 3,6,NIST CSF,2.0,ID.AM-02,"Inventories of software, services, and systems managed by the organization are maintained",Supporting
+ID5,Protect Your Identities,Tier 3,6,ISO/IEC 27002,2022,5.9,Inventory of information and other associated assets,Supporting
+ID5,Protect Your Identities,Tier 3,6,ISO/IEC 27002,2022,5.10,Acceptable use of information and other associated assets,Supporting
+ID5,Protect Your Identities,Tier 3,6,ISO/IEC 27002,2022,5.15,Access control,Supporting
+ID5,Protect Your Identities,Tier 3,6,ISO/IEC 27002,2022,5.23,Information security for use of cloud services,Supporting
+ID5,Protect Your Identities,Tier 3,6,ISO/IEC 27002,2022,8.3,Information access restriction,Supporting
+ID5,Protect Your Identities,Tier 3,6,CIS CSC,8.1,2.1,Establish and Maintain a Software Inventory,Supporting
+ID5,Protect Your Identities,Tier 3,6,CIS CSC,8.1,2.3,Address Unauthorized Software,Supporting
+ID5,Protect Your Identities,Tier 3,6,CIS CSC,8.1,3.3,Configure Data Access Control Lists,Supporting
+ID5,Protect Your Identities,Tier 3,6,CIS CSC,8.1,6.8,Define and Maintain Role-Based Access Control,Supporting
+DV1,Protect Your Devices,Tier 1,9,NIST CSF,2.0,DE.CM-01,Networks and network services are monitored to find potentially adverse events,Primary
+DV1,Protect Your Devices,Tier 1,9,NIST CSF,2.0,PR.PS-05,Installation and execution of unauthorized software are prevented,Supporting
+DV1,Protect Your Devices,Tier 1,9,NIST CSF,2.0,DE.AE-02,Potentially adverse events are analyzed to better understand associated activities,Primary
+DV1,Protect Your Devices,Tier 1,9,ISO/IEC 27002,2022,8.1,User endpoint devices,Primary
+DV1,Protect Your Devices,Tier 1,9,ISO/IEC 27002,2022,8.7,Protection against malware,Primary
+DV1,Protect Your Devices,Tier 1,9,ISO/IEC 27002,2022,8.16,Monitoring activities,Supporting
+DV1,Protect Your Devices,Tier 1,9,CIS CSC,8.1,10.1,Deploy and Maintain Anti-Malware Software,Primary
+DV1,Protect Your Devices,Tier 1,9,CIS CSC,8.1,10.6,Centrally Manage Anti-Malware Software,Primary
+DV1,Protect Your Devices,Tier 1,9,CIS CSC,8.1,10.7,Use Behavior-Based Anti-Malware Software,Primary
+DV1,Protect Your Devices,Tier 1,9,CIS CSC,8.1,10.2,Configure Automatic Anti-Malware Signature Updates,Supporting
+DV1,Protect Your Devices,Tier 1,9,CIS CSC,8.1,10.5,Enable Anti-Exploitation Features,Supporting
+DV1,Protect Your Devices,Tier 1,9,CIS CSC,8.1,13.2,Deploy a Host-Based Intrusion Detection Solution,Supporting
+DV1,Protect Your Devices,Tier 1,9,CIS CSC,8.1,13.7,Deploy a Host-Based Intrusion Prevention Solution,Supporting
+DV2,Protect Your Devices,Tier 1,9,NIST CSF,2.0,ID.RA-01,"Vulnerabilities in assets are identified, validated, and recorded",Primary
+DV2,Protect Your Devices,Tier 1,9,NIST CSF,2.0,ID.RA-06,"Risk responses are chosen, prioritized, planned, tracked, and communicated",Workbook only
+DV2,Protect Your Devices,Tier 1,9,NIST CSF,2.0,PR.PS-02,"Software is maintained, replaced, and removed commensurate with risk",Primary
+DV2,Protect Your Devices,Tier 1,9,ISO/IEC 27002,2022,8.8,Management of technical vulnerabilities,Primary
+DV2,Protect Your Devices,Tier 1,9,ISO/IEC 27002,2022,5.7,Threat intelligence,Supporting
+DV2,Protect Your Devices,Tier 1,9,ISO/IEC 27002,2022,8.19,Installation of software on operational systems,Supporting
+DV2,Protect Your Devices,Tier 1,9,ISO/IEC 27002,2022,8.32,Change management,Supporting
+DV2,Protect Your Devices,Tier 1,9,CIS CSC,8.1,7.1,Establish and Maintain a Vulnerability Management Process,Primary
+DV2,Protect Your Devices,Tier 1,9,CIS CSC,8.1,7.2,Establish and Maintain a Remediation Process,Primary
+DV2,Protect Your Devices,Tier 1,9,CIS CSC,8.1,7.3,Perform Automated Operating System Patch Management,Primary
+DV2,Protect Your Devices,Tier 1,9,CIS CSC,8.1,7.4,Perform Automated Application Patch Management,Primary
+DV2,Protect Your Devices,Tier 1,9,CIS CSC,8.1,7.7,Remediate Detected Vulnerabilities,Primary
+DV2,Protect Your Devices,Tier 1,9,CIS CSC,8.1,2.2,Ensure Authorized Software is Currently Supported,Supporting
+DV2,Protect Your Devices,Tier 1,9,CIS CSC,8.1,7.5,Perform Automated Vulnerability Scans of Internal Enterprise Assets,Supporting
+DV2,Protect Your Devices,Tier 1,9,CIS CSC,8.1,7.6,Perform Automated Vulnerability Scans of Externally-Exposed Enterprise Assets,Supporting
+DV3,Protect Your Devices,Tier 2,7,NIST CSF,2.0,PR.PS-01,Configuration management practices are established and applied,Primary
+DV3,Protect Your Devices,Tier 2,7,NIST CSF,2.0,PR.IR-01,Networks and environments are protected from unauthorized logical access and usage,Workbook only
+DV3,Protect Your Devices,Tier 2,7,ISO/IEC 27002,2022,8.9,Configuration management,Primary
+DV3,Protect Your Devices,Tier 2,7,ISO/IEC 27002,2022,8.1,User endpoint devices,Supporting
+DV3,Protect Your Devices,Tier 2,7,ISO/IEC 27002,2022,8.19,Installation of software on operational systems,Supporting
+DV3,Protect Your Devices,Tier 2,7,CIS CSC,8.1,4.1,Establish and Maintain a Secure Configuration Process,Primary
+DV3,Protect Your Devices,Tier 2,7,CIS CSC,8.1,4.2,Establish and Maintain a Secure Configuration Process for Network Infrastructure,Primary
+DV3,Protect Your Devices,Tier 2,7,CIS CSC,8.1,4.6,Securely Manage Enterprise Assets and Software,Supporting
+DV3,Protect Your Devices,Tier 2,7,CIS CSC,8.1,4.7,Manage Default Accounts on Enterprise Assets and Software,Supporting
+DV3,Protect Your Devices,Tier 2,7,CIS CSC,8.1,4.8,Uninstall or Disable Unnecessary Services on Enterprise Assets and Software,Supporting
+DV4,Protect Your Devices,Tier 2,7,NIST CSF,2.0,ID.AM-08,"Systems, hardware, software, services, and data are managed throughout their life cycles",Supporting
+DV4,Protect Your Devices,Tier 2,7,NIST CSF,2.0,PR.PS-02,"Software is maintained, replaced, and removed commensurate with risk",Primary
+DV4,Protect Your Devices,Tier 2,7,ISO/IEC 27002,2022,5.9,Inventory of information and other associated assets,Supporting
+DV4,Protect Your Devices,Tier 2,7,ISO/IEC 27002,2022,8.8,Management of technical vulnerabilities,Supporting
+DV4,Protect Your Devices,Tier 2,7,ISO/IEC 27002,2022,8.9,Configuration management,Supporting
+DV4,Protect Your Devices,Tier 2,7,CIS CSC,8.1,2.2,Ensure Authorized Software is Currently Supported,Primary
+DV4,Protect Your Devices,Tier 2,7,CIS CSC,8.1,12.1,Ensure Network Infrastructure is Up-to-Date,Primary
+DV4,Protect Your Devices,Tier 2,7,CIS CSC,8.1,1.1,Establish and Maintain Detailed Enterprise Asset Inventory,Supporting
+DV4,Protect Your Devices,Tier 2,7,CIS CSC,8.1,2.1,Establish and Maintain a Software Inventory,Supporting
+DV4,Protect Your Devices,Tier 2,7,CIS CSC,8.1,9.1,Ensure Use of Only Fully Supported Browsers and Email Clients,Supporting
+DV5,Protect Your Devices,Tier 3,6,NIST CSF,2.0,PR.PS-01,Configuration management practices are established and applied,Primary
+DV5,Protect Your Devices,Tier 3,6,NIST CSF,2.0,ID.RA-07,"Changes and exceptions are managed, assessed for risk impact, recorded, and tracked",Primary
+DV5,Protect Your Devices,Tier 3,6,NIST CSF,2.0,GV.SC-07,"The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship",Supporting
+DV5,Protect Your Devices,Tier 3,6,ISO/IEC 27002,2022,8.32,Change management,Primary
+DV5,Protect Your Devices,Tier 3,6,ISO/IEC 27002,2022,5.22,"Monitoring, review and change management of supplier services",Supporting
+DV5,Protect Your Devices,Tier 3,6,ISO/IEC 27002,2022,8.19,Installation of software on operational systems,Supporting
+DV5,Protect Your Devices,Tier 3,6,ISO/IEC 27002,2022,8.31,"Separation of development, test and production environments",Supporting
+DV5,Protect Your Devices,Tier 3,6,CIS CSC,8.1,7.4,Perform Automated Application Patch Management,Supporting
+DV5,Protect Your Devices,Tier 3,6,CIS CSC,8.1,15.6,Monitor Service Providers,Supporting
+DV5,Protect Your Devices,Tier 3,6,CIS CSC,8.1,16.8,Separate Production and Non-Production Systems,Supporting
+NW1,Protect Your Networks,Tier 1,9,NIST CSF,2.0,ID.AM-01,Inventories of hardware managed by the organization are maintained,Supporting
+NW1,Protect Your Networks,Tier 1,9,NIST CSF,2.0,PR.IR-01,Networks and environments are protected from unauthorized logical access and usage,Supporting
+NW1,Protect Your Networks,Tier 1,9,NIST CSF,2.0,DE.CM-02,The physical environment is monitored to find potentially adverse events,Workbook only
+NW1,Protect Your Networks,Tier 1,9,ISO/IEC 27002,2022,8.20,Networks security,Primary
+NW1,Protect Your Networks,Tier 1,9,ISO/IEC 27002,2022,8.8,Management of technical vulnerabilities,Supporting
+NW1,Protect Your Networks,Tier 1,9,ISO/IEC 27002,2022,8.21,Security of network services,Supporting
+NW1,Protect Your Networks,Tier 1,9,ISO/IEC 27002,2022,8.22,Segregation of networks,Supporting
+NW1,Protect Your Networks,Tier 1,9,CIS CSC,8.1,7.6,Perform Automated Vulnerability Scans of Externally-Exposed Enterprise Assets,Primary
+NW1,Protect Your Networks,Tier 1,9,CIS CSC,8.1,4.8,Uninstall or Disable Unnecessary Services on Enterprise Assets and Software,Supporting
+NW1,Protect Your Networks,Tier 1,9,CIS CSC,8.1,12.3,Securely Manage Network Infrastructure,Supporting
+NW1,Protect Your Networks,Tier 1,9,CIS CSC,8.1,13.5,Manage Access Control for Remote Assets,Supporting
+NW2,Protect Your Networks,Tier 3,6,NIST CSF,2.0,PR.DS-02,"The confidentiality, integrity, and availability of data-in-transit are protected",Supporting
+NW2,Protect Your Networks,Tier 3,6,NIST CSF,2.0,DE.CM-01,Networks and network services are monitored to find potentially adverse events,Primary
+NW2,Protect Your Networks,Tier 3,6,NIST CSF,2.0,PR.AT-01,Personnel are provided with awareness and training so they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind,Supporting
+NW2,Protect Your Networks,Tier 3,6,ISO/IEC 27002,2022,5.14,Information transfer,Primary
+NW2,Protect Your Networks,Tier 3,6,ISO/IEC 27002,2022,6.3,"Information security awareness, education and training",Supporting
+NW2,Protect Your Networks,Tier 3,6,ISO/IEC 27002,2022,8.7,Protection against malware,Supporting
+NW2,Protect Your Networks,Tier 3,6,ISO/IEC 27002,2022,8.23,Web filtering,Supporting
+NW2,Protect Your Networks,Tier 3,6,CIS CSC,8.1,9.5,Implement DMARC,Primary
+NW2,Protect Your Networks,Tier 3,6,CIS CSC,8.1,9.6,Block Unnecessary File Types,Primary
+NW2,Protect Your Networks,Tier 3,6,CIS CSC,8.1,9.7,Deploy and Maintain Email Server Anti-Malware Protections,Primary
+NW2,Protect Your Networks,Tier 3,6,CIS CSC,8.1,9.2,Use DNS Filtering Services,Supporting
+NW2,Protect Your Networks,Tier 3,6,CIS CSC,8.1,9.3,Maintain and Enforce Network-Based URL Filters,Supporting
+NW2,Protect Your Networks,Tier 3,6,CIS CSC,8.1,14.2,Train Workforce Members to Recognize Social Engineering Attacks,Supporting
+NW3,Protect Your Networks,Tier 2,7,NIST CSF,2.0,PR.IR-01,Networks and environments are protected from unauthorized logical access and usage,Primary
+NW3,Protect Your Networks,Tier 2,7,NIST CSF,2.0,PR.AA-05,"Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",Workbook only
+NW3,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.22,Segregation of networks,Primary
+NW3,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.20,Networks security,Supporting
+NW3,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.21,Security of network services,Supporting
+NW3,Protect Your Networks,Tier 2,7,CIS CSC,8.1,12.2,Establish and Maintain a Secure Network Architecture,Primary
+NW3,Protect Your Networks,Tier 2,7,CIS CSC,8.1,13.4,Perform Traffic Filtering Between Network Segments,Primary
+NW3,Protect Your Networks,Tier 2,7,CIS CSC,8.1,3.12,Segment Data Processing and Storage Based on Sensitivity,Supporting
+NW3,Protect Your Networks,Tier 2,7,CIS CSC,8.1,12.4,Establish and Maintain Architecture Diagram(s),Supporting
+NW3,Protect Your Networks,Tier 2,7,CIS CSC,8.1,13.9,Deploy Port-Level Access Control,Supporting
+NW4,Protect Your Networks,Tier 2,8,NIST CSF,2.0,DE.CM-01,Networks and network services are monitored to find potentially adverse events,Supporting
+NW4,Protect Your Networks,Tier 2,8,NIST CSF,2.0,DE.AE-03,Information is correlated from multiple sources,Primary
+NW4,Protect Your Networks,Tier 2,8,NIST CSF,2.0,PR.PS-04,Log records are generated and made available for continuous monitoring,Primary
+NW4,Protect Your Networks,Tier 2,8,ISO/IEC 27002,2022,8.15,Logging,Primary
+NW4,Protect Your Networks,Tier 2,8,ISO/IEC 27002,2022,5.28,Collection of evidence,Supporting
+NW4,Protect Your Networks,Tier 2,8,ISO/IEC 27002,2022,8.16,Monitoring activities,Supporting
+NW4,Protect Your Networks,Tier 2,8,ISO/IEC 27002,2022,8.17,Clock synchronization,Supporting
+NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.1,Establish and Maintain an Audit Log Management Process,Primary
+NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.2,Collect Audit Logs,Primary
+NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.3,Ensure Adequate Audit Log Storage,Primary
+NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.9,Centralize Audit Logs,Primary
+NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.10,Retain Audit Logs,Primary
+NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.4,Standardize Time Synchronization,Supporting
+NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.6,Collect DNS Query Audit Logs,Supporting
+NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.11,Conduct Audit Log Reviews,Supporting
+NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.12,Collect Service Provider Logs,Supporting
+NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,13.6,Collect Network Traffic Flow Logs,Supporting
+NW5,Protect Your Networks,Tier 2,7,NIST CSF,2.0,ID.RA-01,"Vulnerabilities in assets are identified, validated, and recorded",Primary
+NW5,Protect Your Networks,Tier 2,7,NIST CSF,2.0,PR.PS-06,"Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",Primary
+NW5,Protect Your Networks,Tier 2,7,NIST CSF,2.0,DE.CM-09,"Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",Supporting
+NW5,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.8,Management of technical vulnerabilities,Primary
+NW5,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.25,Secure development life cycle,Supporting
+NW5,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.26,Application security requirements,Supporting
+NW5,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.28,Secure coding,Supporting
+NW5,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.29,Security testing in development and acceptance,Supporting
+NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.2,Establish and Maintain a Process to Accept and Address Software Vulnerabilities,Primary
+NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.6,Establish and Maintain a Severity Rating System and Process for Application Vulnerabilities,Primary
+NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,13.10,Perform Application Layer Filtering,Supporting
+NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.1,Establish and Maintain a Secure Application Development Process,Supporting
+NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.4,Establish and Manage an Inventory of Third-Party Software Components,Supporting
+NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.5,Use Up-to-Date and Trusted Third-Party Software Components,Supporting
+NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.12,Implement Code-Level Security Checks,Supporting
+NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.13,Conduct Application Penetration Testing,Supporting
+NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,18.2,Perform Periodic External Penetration Tests,Supporting
+DA1,Protect Your Data,Tier 1,10,NIST CSF,2.0,PR.DS-11,"Backups of data are created, protected, maintained, and tested",Primary
+DA1,Protect Your Data,Tier 1,10,NIST CSF,2.0,RC.RP-01,The recovery portion of the incident response plan is executed once initiated from the incident response process,Supporting
+DA1,Protect Your Data,Tier 1,10,NIST CSF,2.0,RC.RP-04,Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms,Workbook only
+DA1,Protect Your Data,Tier 1,10,ISO/IEC 27002,2022,8.13,Information backup,Primary
+DA1,Protect Your Data,Tier 1,10,ISO/IEC 27002,2022,5.29,Information security during disruption,Supporting
+DA1,Protect Your Data,Tier 1,10,ISO/IEC 27002,2022,5.30,ICT readiness for business continuity,Supporting
+DA1,Protect Your Data,Tier 1,10,ISO/IEC 27002,2022,8.14,Redundancy of information processing facilities,Supporting
+DA1,Protect Your Data,Tier 1,10,CIS CSC,8.1,11.1,Establish and Maintain a Data Recovery Process,Primary
+DA1,Protect Your Data,Tier 1,10,CIS CSC,8.1,11.2,Perform Automated Backups,Primary
+DA1,Protect Your Data,Tier 1,10,CIS CSC,8.1,11.3,Protect Recovery Data,Primary
+DA1,Protect Your Data,Tier 1,10,CIS CSC,8.1,11.4,Establish and Maintain an Isolated Instance of Recovery Data,Primary
+DA1,Protect Your Data,Tier 1,10,CIS CSC,8.1,11.5,Test Data Recovery,Primary
+DA2,Protect Your Data,Tier 3,5,NIST CSF,2.0,PR.DS-01,"The confidentiality, integrity, and availability of data-at-rest are protected",Primary
+DA2,Protect Your Data,Tier 3,5,NIST CSF,2.0,PR.DS-02,"The confidentiality, integrity, and availability of data-in-transit are protected",Primary
+DA2,Protect Your Data,Tier 3,5,ISO/IEC 27002,2022,8.24,Use of cryptography,Primary
+DA2,Protect Your Data,Tier 3,5,ISO/IEC 27002,2022,5.14,Information transfer,Supporting
+DA2,Protect Your Data,Tier 3,5,ISO/IEC 27002,2022,5.23,Information security for use of cloud services,Supporting
+DA2,Protect Your Data,Tier 3,5,CIS CSC,8.1,3.6,Encrypt Data on End-User Devices,Primary
+DA2,Protect Your Data,Tier 3,5,CIS CSC,8.1,3.10,Encrypt Sensitive Data in Transit,Primary
+DA2,Protect Your Data,Tier 3,5,CIS CSC,8.1,3.11,Encrypt Sensitive Data at Rest,Primary
+DA2,Protect Your Data,Tier 3,5,CIS CSC,8.1,3.9,Encrypt Data on Removable Media,Supporting
+DA3,Protect Your Data,Tier 2,8,NIST CSF,2.0,ID.AM-07,Inventories of data and corresponding metadata for designated data types are maintained,Primary
+DA3,Protect Your Data,Tier 2,8,NIST CSF,2.0,PR.AA-05,"Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",Supporting
+DA3,Protect Your Data,Tier 2,8,NIST CSF,2.0,PR.DS-01,"The confidentiality, integrity, and availability of data-at-rest are protected",Primary
+DA3,Protect Your Data,Tier 2,8,ISO/IEC 27002,2022,5.12,Classification of information,Primary
+DA3,Protect Your Data,Tier 2,8,ISO/IEC 27002,2022,5.15,Access control,Primary
+DA3,Protect Your Data,Tier 2,8,ISO/IEC 27002,2022,8.3,Information access restriction,Primary
+DA3,Protect Your Data,Tier 2,8,ISO/IEC 27002,2022,5.9,Inventory of information and other associated assets,Supporting
+DA3,Protect Your Data,Tier 2,8,ISO/IEC 27002,2022,5.13,Labelling of information,Supporting
+DA3,Protect Your Data,Tier 2,8,ISO/IEC 27002,2022,8.11,Data masking,Supporting
+DA3,Protect Your Data,Tier 2,8,ISO/IEC 27002,2022,8.12,Data leakage prevention,Supporting
+DA3,Protect Your Data,Tier 2,8,CIS CSC,8.1,3.2,Establish and Maintain a Data Inventory,Primary
+DA3,Protect Your Data,Tier 2,8,CIS CSC,8.1,3.3,Configure Data Access Control Lists,Primary
+DA3,Protect Your Data,Tier 2,8,CIS CSC,8.1,3.7,Establish and Maintain a Data Classification Scheme,Primary
+DA3,Protect Your Data,Tier 2,8,CIS CSC,8.1,3.1,Establish and Maintain a Data Management Process,Supporting
+DA3,Protect Your Data,Tier 2,8,CIS CSC,8.1,3.8,Document Data Flows,Supporting
+DA3,Protect Your Data,Tier 2,8,CIS CSC,8.1,3.12,Segment Data Processing and Storage Based on Sensitivity,Supporting
+DA3,Protect Your Data,Tier 2,8,CIS CSC,8.1,3.13,Deploy a Data Loss Prevention Solution,Supporting
+DA3,Protect Your Data,Tier 2,8,CIS CSC,8.1,3.14,Log Sensitive Data Access,Supporting
+DA3,Protect Your Data,Tier 2,8,CIS CSC,8.1,6.8,Define and Maintain Role-Based Access Control,Supporting
+DA4,Protect Your Data,Tier 3,6,NIST CSF,2.0,PR.AT-01,Personnel are provided with awareness and training so they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind,Primary
+DA4,Protect Your Data,Tier 3,6,NIST CSF,2.0,GV.PO-01,"Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",Workbook only
+DA4,Protect Your Data,Tier 3,6,NIST CSF,2.0,DE.CM-09,"Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",Workbook only
+DA4,Protect Your Data,Tier 3,6,ISO/IEC 27002,2022,5.3,Segregation of duties,Primary
+DA4,Protect Your Data,Tier 3,6,ISO/IEC 27002,2022,5.14,Information transfer,Supporting
+DA4,Protect Your Data,Tier 3,6,ISO/IEC 27002,2022,6.3,"Information security awareness, education and training",Supporting
+DA4,Protect Your Data,Tier 3,6,ISO/IEC 27002,2022,6.8,Information security event reporting,Supporting
+DA4,Protect Your Data,Tier 3,6,CIS CSC,8.1,9.5,Implement DMARC,Supporting
+DA4,Protect Your Data,Tier 3,6,CIS CSC,8.1,14.2,Train Workforce Members to Recognize Social Engineering Attacks,Supporting
+DA4,Protect Your Data,Tier 3,6,CIS CSC,8.1,14.6,Train Workforce Members on Recognizing and Reporting Security Incidents,Supporting
+DA5,Protect Your Data,Tier 3,5,NIST CSF,2.0,GV.OC-03,"Legal, regulatory, and contractual requirements regarding cybersecurity, including privacy and civil liberties obligations, are understood and managed",Supporting
+DA5,Protect Your Data,Tier 3,5,NIST CSF,2.0,ID.IM-04,"Incident response plans and other cybersecurity plans affecting operations are established, communicated, maintained, and improved",Primary
+DA5,Protect Your Data,Tier 3,5,NIST CSF,2.0,RS.CO-02,Internal and external stakeholders are notified of incidents,Primary
+DA5,Protect Your Data,Tier 3,5,ISO/IEC 27002,2022,5.5,Contact with authorities,Primary
+DA5,Protect Your Data,Tier 3,5,ISO/IEC 27002,2022,5.31,"Legal, statutory, regulatory and contractual requirements",Primary
+DA5,Protect Your Data,Tier 3,5,ISO/IEC 27002,2022,5.34,Privacy and protection of PII,Primary
+DA5,Protect Your Data,Tier 3,5,ISO/IEC 27002,2022,5.24,Information security incident management planning and preparation,Supporting
+DA5,Protect Your Data,Tier 3,5,ISO/IEC 27002,2022,5.26,Response to information security incidents,Supporting
+DA5,Protect Your Data,Tier 3,5,ISO/IEC 27002,2022,5.33,Protection of records,Supporting
+DA5,Protect Your Data,Tier 3,5,CIS CSC,8.1,17.2,Establish and Maintain Contact Information for Reporting Security Incidents,Primary
+DA5,Protect Your Data,Tier 3,5,CIS CSC,8.1,3.1,Establish and Maintain a Data Management Process,Supporting
+DA5,Protect Your Data,Tier 3,5,CIS CSC,8.1,3.2,Establish and Maintain a Data Inventory,Supporting
+DA5,Protect Your Data,Tier 3,5,CIS CSC,8.1,3.4,Enforce Data Retention,Supporting
+DA5,Protect Your Data,Tier 3,5,CIS CSC,8.1,17.4,Establish and Maintain an Incident Response Process,Supporting
+PE1,Protect Your People,Tier 2,8,NIST CSF,2.0,PR.AT-01,Personnel are provided with awareness and training so they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind,Primary
+PE1,Protect Your People,Tier 2,8,NIST CSF,2.0,PR.AT-02,Individuals in specialized roles are provided with awareness and training so they possess the knowledge and skills to perform relevant tasks with cybersecurity risks in mind,Primary
+PE1,Protect Your People,Tier 2,8,NIST CSF,2.0,PR.AA-03,"Users, services, and hardware are authenticated",Workbook only
+PE1,Protect Your People,Tier 2,8,ISO/IEC 27002,2022,6.3,"Information security awareness, education and training",Primary
+PE1,Protect Your People,Tier 2,8,ISO/IEC 27002,2022,6.8,Information security event reporting,Primary
+PE1,Protect Your People,Tier 2,8,CIS CSC,8.1,14.1,Establish and Maintain a Security Awareness Program,Primary
+PE1,Protect Your People,Tier 2,8,CIS CSC,8.1,14.2,Train Workforce Members to Recognize Social Engineering Attacks,Primary
+PE1,Protect Your People,Tier 2,8,CIS CSC,8.1,14.6,Train Workforce Members on Recognizing and Reporting Security Incidents,Primary
+PE1,Protect Your People,Tier 2,8,CIS CSC,8.1,14.9,Conduct Role-Specific Security Awareness and Skills Training,Primary
+PE1,Protect Your People,Tier 2,8,CIS CSC,8.1,14.3,Train Workforce Members on Authentication Best Practices,Supporting
+PE1,Protect Your People,Tier 2,8,CIS CSC,8.1,14.4,Train Workforce on Data Handling Best Practices,Supporting
+PE1,Protect Your People,Tier 2,8,CIS CSC,8.1,14.5,Train Workforce Members on Causes of Unintentional Data Exposure,Supporting
+PE1,Protect Your People,Tier 2,8,CIS CSC,8.1,14.7,Train Workforce on How to Identify and Report if Their Enterprise Assets are Missing Security Updates,Supporting
+PE1,Protect Your People,Tier 2,8,CIS CSC,8.1,14.8,Train Workforce on the Dangers of Connecting to and Transmitting Enterprise Data Over Insecure Networks,Supporting
+PE1,Protect Your People,Tier 2,8,CIS CSC,8.1,17.3,Establish and Maintain an Enterprise Process for Reporting Incidents,Supporting
+PE2,Protect Your People,Tier 2,8,NIST CSF,2.0,RS.MA-01,The incident response plan is executed in coordination with relevant third parties once an incident is declared,Primary
+PE2,Protect Your People,Tier 2,8,NIST CSF,2.0,ID.IM-02,"Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",Primary
+PE2,Protect Your People,Tier 2,8,NIST CSF,2.0,RC.RP-01,The recovery portion of the incident response plan is executed once initiated from the incident response process,Primary
+PE2,Protect Your People,Tier 2,8,ISO/IEC 27002,2022,5.24,Information security incident management planning and preparation,Primary
+PE2,Protect Your People,Tier 2,8,ISO/IEC 27002,2022,5.26,Response to information security incidents,Supporting
+PE2,Protect Your People,Tier 2,8,ISO/IEC 27002,2022,5.27,Learning from information security incidents,Supporting
+PE2,Protect Your People,Tier 2,8,ISO/IEC 27002,2022,5.29,Information security during disruption,Supporting
+PE2,Protect Your People,Tier 2,8,ISO/IEC 27002,2022,5.30,ICT readiness for business continuity,Supporting
+PE2,Protect Your People,Tier 2,8,CIS CSC,8.1,17.4,Establish and Maintain an Incident Response Process,Primary
+PE2,Protect Your People,Tier 2,8,CIS CSC,8.1,17.7,Conduct Routine Incident Response Exercises,Primary
+PE2,Protect Your People,Tier 2,8,CIS CSC,8.1,17.5,Assign Key Roles and Responsibilities,Supporting
+PE2,Protect Your People,Tier 2,8,CIS CSC,8.1,17.6,Define Mechanisms for Communicating During Incident Response,Supporting
+PE2,Protect Your People,Tier 2,8,CIS CSC,8.1,17.8,Conduct Post-Incident Reviews,Supporting
+PE2,Protect Your People,Tier 2,8,CIS CSC,8.1,17.9,Establish and Maintain Security Incident Thresholds,Supporting
+PE3,Protect Your People,Tier 3,6,NIST CSF,2.0,PR.AA-01,"Identities and credentials for authorized users, services, and hardware are managed by the organization",Supporting
+PE3,Protect Your People,Tier 3,6,NIST CSF,2.0,GV.RR-04,Cybersecurity is included in human resources practices,Primary
+PE3,Protect Your People,Tier 3,6,NIST CSF,2.0,ID.AM-05,"Assets are prioritized based on classification, criticality, resources, and impact on the mission",Workbook only
+PE3,Protect Your People,Tier 3,6,ISO/IEC 27002,2022,5.11,Return of assets,Primary
+PE3,Protect Your People,Tier 3,6,ISO/IEC 27002,2022,6.1,Screening,Primary
+PE3,Protect Your People,Tier 3,6,ISO/IEC 27002,2022,6.5,Responsibilities after termination or change of employment,Primary
+PE3,Protect Your People,Tier 3,6,ISO/IEC 27002,2022,5.18,Access rights,Supporting
+PE3,Protect Your People,Tier 3,6,ISO/IEC 27002,2022,6.2,Terms and conditions of employment,Supporting
+PE3,Protect Your People,Tier 3,6,ISO/IEC 27002,2022,6.4,Disciplinary process,Supporting
+PE3,Protect Your People,Tier 3,6,ISO/IEC 27002,2022,6.6,Confidentiality or non-disclosure agreements,Supporting
+PE3,Protect Your People,Tier 3,6,CIS CSC,8.1,6.1,Establish an Access Granting Process,Primary
+PE3,Protect Your People,Tier 3,6,CIS CSC,8.1,6.2,Establish an Access Revoking Process,Primary
+PE3,Protect Your People,Tier 3,6,CIS CSC,8.1,5.1,Establish and Maintain an Inventory of Accounts,Supporting
+PE3,Protect Your People,Tier 3,6,CIS CSC,8.1,5.3,Disable Dormant Accounts,Supporting
+PE3,Protect Your People,Tier 3,6,CIS CSC,8.1,14.1,Establish and Maintain a Security Awareness Program,Supporting
+PE4,Protect Your People,Tier 3,5,NIST CSF,2.0,PR.PS-01,Configuration management practices are established and applied,Primary
+PE4,Protect Your People,Tier 3,5,NIST CSF,2.0,PR.DS-01,"The confidentiality, integrity, and availability of data-at-rest are protected",Supporting
+PE4,Protect Your People,Tier 3,5,NIST CSF,2.0,PR.AA-05,"Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",Supporting
+PE4,Protect Your People,Tier 3,5,ISO/IEC 27002,2022,6.7,Remote working,Primary
+PE4,Protect Your People,Tier 3,5,ISO/IEC 27002,2022,7.9,Security of assets off-premises,Primary
+PE4,Protect Your People,Tier 3,5,ISO/IEC 27002,2022,8.1,User endpoint devices,Primary
+PE4,Protect Your People,Tier 3,5,ISO/IEC 27002,2022,7.7,Clear desk and clear screen,Supporting
+PE4,Protect Your People,Tier 3,5,CIS CSC,8.1,3.6,Encrypt Data on End-User Devices,Primary
+PE4,Protect Your People,Tier 3,5,CIS CSC,8.1,4.11,Enforce Remote Wipe Capability on Portable End-User Devices,Primary
+PE4,Protect Your People,Tier 3,5,CIS CSC,8.1,4.1,Establish and Maintain a Secure Configuration Process,Supporting
+PE4,Protect Your People,Tier 3,5,CIS CSC,8.1,4.3,Configure Automatic Session Locking on Enterprise Assets,Supporting
+PE4,Protect Your People,Tier 3,5,CIS CSC,8.1,4.5,Implement and Manage a Firewall on End-User Devices,Supporting
+PE4,Protect Your People,Tier 3,5,CIS CSC,8.1,4.10,Enforce Automatic Device Lockout on Portable End-User Devices,Supporting
+PE4,Protect Your People,Tier 3,5,CIS CSC,8.1,4.12,Separate Enterprise Workspaces on Mobile End-User Devices,Supporting
+PE4,Protect Your People,Tier 3,5,CIS CSC,8.1,12.7,Ensure Remote Devices Use a VPN and are Connecting to an Enterprise's AAA Infrastructure,Supporting
+PE4,Protect Your People,Tier 3,5,CIS CSC,8.1,14.8,Train Workforce on the Dangers of Connecting to and Transmitting Enterprise Data Over Insecure Networks,Supporting
+PA1,Protect Your Partnerships,Tier 1,9,NIST CSF,2.0,GV.SC-01,"A cybersecurity supply chain risk management program, strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders",Primary
+PA1,Protect Your Partnerships,Tier 1,9,NIST CSF,2.0,GV.SC-04,Suppliers are known and prioritized by criticality,Primary
+PA1,Protect Your Partnerships,Tier 1,9,NIST CSF,2.0,GV.SC-07,"The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship",Primary
+PA1,Protect Your Partnerships,Tier 1,9,ISO/IEC 27002,2022,5.19,Information security in supplier relationships,Primary
+PA1,Protect Your Partnerships,Tier 1,9,ISO/IEC 27002,2022,5.21,Managing information security in the ICT supply chain,Primary
+PA1,Protect Your Partnerships,Tier 1,9,ISO/IEC 27002,2022,5.22,"Monitoring, review and change management of supplier services",Primary
+PA1,Protect Your Partnerships,Tier 1,9,ISO/IEC 27002,2022,5.20,Addressing information security within supplier agreements,Supporting
+PA1,Protect Your Partnerships,Tier 1,9,ISO/IEC 27002,2022,5.23,Information security for use of cloud services,Supporting
+PA1,Protect Your Partnerships,Tier 1,9,CIS CSC,8.1,15.1,Establish and Maintain an Inventory of Service Providers,Primary
+PA1,Protect Your Partnerships,Tier 1,9,CIS CSC,8.1,15.2,Establish and Maintain a Service Provider Management Policy,Primary
+PA1,Protect Your Partnerships,Tier 1,9,CIS CSC,8.1,15.3,Classify Service Providers,Primary
+PA1,Protect Your Partnerships,Tier 1,9,CIS CSC,8.1,15.5,Assess Service Providers,Primary
+PA1,Protect Your Partnerships,Tier 1,9,CIS CSC,8.1,15.6,Monitor Service Providers,Primary
+PA1,Protect Your Partnerships,Tier 1,9,CIS CSC,8.1,15.4,Ensure Service Provider Contracts Include Security Requirements,Supporting
+PA1,Protect Your Partnerships,Tier 1,9,CIS CSC,8.1,15.7,Securely Decommission Service Providers,Supporting
+PA2,Protect Your Partnerships,Tier 2,8,NIST CSF,2.0,GV.SC-04,Suppliers are known and prioritized by criticality,Supporting
+PA2,Protect Your Partnerships,Tier 2,8,NIST CSF,2.0,PR.AA-05,"Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",Primary
+PA2,Protect Your Partnerships,Tier 2,8,NIST CSF,2.0,PR.AA-01,"Identities and credentials for authorized users, services, and hardware are managed by the organization",Primary
+PA2,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,5.15,Access control,Primary
+PA2,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,5.18,Access rights,Primary
+PA2,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,5.19,Information security in supplier relationships,Supporting
+PA2,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,5.20,Addressing information security within supplier agreements,Supporting
+PA2,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,8.2,Privileged access rights,Supporting
+PA2,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,8.5,Secure authentication,Supporting
+PA2,Protect Your Partnerships,Tier 2,8,CIS CSC,8.1,6.1,Establish an Access Granting Process,Primary
+PA2,Protect Your Partnerships,Tier 2,8,CIS CSC,8.1,6.2,Establish an Access Revoking Process,Primary
+PA2,Protect Your Partnerships,Tier 2,8,CIS CSC,8.1,6.8,Define and Maintain Role-Based Access Control,Primary
+PA2,Protect Your Partnerships,Tier 2,8,CIS CSC,8.1,5.3,Disable Dormant Accounts,Supporting
+PA2,Protect Your Partnerships,Tier 2,8,CIS CSC,8.1,6.3,Require MFA for Externally-Exposed Applications,Supporting
+PA2,Protect Your Partnerships,Tier 2,8,CIS CSC,8.1,6.4,Require MFA for Remote Network Access,Supporting
+PA2,Protect Your Partnerships,Tier 2,8,CIS CSC,8.1,15.6,Monitor Service Providers,Supporting
+PA3,Protect Your Partnerships,Tier 3,4,NIST CSF,2.0,PR.AA-06,"Physical access to assets is managed, monitored, and enforced commensurate with risk",Primary
+PA3,Protect Your Partnerships,Tier 3,4,NIST CSF,2.0,ID.AM-01,Inventories of hardware managed by the organization are maintained,Supporting
+PA3,Protect Your Partnerships,Tier 3,4,ISO/IEC 27002,2022,7.1,Physical security perimeters,Primary
+PA3,Protect Your Partnerships,Tier 3,4,ISO/IEC 27002,2022,7.2,Physical entry,Primary
+PA3,Protect Your Partnerships,Tier 3,4,ISO/IEC 27002,2022,7.3,"Securing offices, rooms and facilities",Primary
+PA3,Protect Your Partnerships,Tier 3,4,ISO/IEC 27002,2022,5.19,Information security in supplier relationships,Supporting
+PA3,Protect Your Partnerships,Tier 3,4,ISO/IEC 27002,2022,7.4,Physical security monitoring,Supporting
+PA3,Protect Your Partnerships,Tier 3,4,ISO/IEC 27002,2022,7.6,Working in secure areas,Supporting
+PA3,Protect Your Partnerships,Tier 3,4,CIS CSC,8.1,13.9,Deploy Port-Level Access Control,Supporting
+PA4,Protect Your Partnerships,Tier 2,8,NIST CSF,2.0,GV.SC-02,"Cybersecurity roles and responsibilities for suppliers, customers, and partners are established, communicated, and coordinated internally and externally",Primary
+PA4,Protect Your Partnerships,Tier 2,8,NIST CSF,2.0,GV.SC-08,"Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",Primary
+PA4,Protect Your Partnerships,Tier 2,8,NIST CSF,2.0,ID.AM-04,Inventories of services provided by suppliers are maintained,Supporting
+PA4,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,5.30,ICT readiness for business continuity,Primary
+PA4,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,8.14,Redundancy of information processing facilities,Primary
+PA4,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,5.21,Managing information security in the ICT supply chain,Supporting
+PA4,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,5.22,"Monitoring, review and change management of supplier services",Supporting
+PA4,Protect Your Partnerships,Tier 2,8,ISO/IEC 27002,2022,5.29,Information security during disruption,Supporting
+PA4,Protect Your Partnerships,Tier 2,8,CIS CSC,8.1,15.3,Classify Service Providers,Supporting
+PA4,Protect Your Partnerships,Tier 2,8,CIS CSC,8.1,15.5,Assess Service Providers,Supporting
+PA4,Protect Your Partnerships,Tier 2,8,CIS CSC,8.1,15.7,Securely Decommission Service Providers,Supporting
+PA5,Protect Your Partnerships,Tier 2,7,NIST CSF,2.0,GV.SC-05,"Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties",Primary
+PA5,Protect Your Partnerships,Tier 2,7,NIST CSF,2.0,GV.SC-06,Planning and due diligence are performed to reduce risks before entering into formal supplier or other third-party relationships,Primary
+PA5,Protect Your Partnerships,Tier 2,7,NIST CSF,2.0,GV.SC-08,"Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",Primary
+PA5,Protect Your Partnerships,Tier 2,7,ISO/IEC 27002,2022,5.20,Addressing information security within supplier agreements,Primary
+PA5,Protect Your Partnerships,Tier 2,7,ISO/IEC 27002,2022,5.19,Information security in supplier relationships,Supporting
+PA5,Protect Your Partnerships,Tier 2,7,ISO/IEC 27002,2022,5.21,Managing information security in the ICT supply chain,Supporting
+PA5,Protect Your Partnerships,Tier 2,7,ISO/IEC 27002,2022,5.22,"Monitoring, review and change management of supplier services",Supporting
+PA5,Protect Your Partnerships,Tier 2,7,CIS CSC,8.1,15.4,Ensure Service Provider Contracts Include Security Requirements,Primary
+PA5,Protect Your Partnerships,Tier 2,7,CIS CSC,8.1,15.2,Establish and Maintain a Service Provider Management Policy,Supporting
+PA5,Protect Your Partnerships,Tier 2,7,CIS CSC,8.1,15.5,Assess Service Providers,Supporting
+PA5,Protect Your Partnerships,Tier 2,7,CIS CSC,8.1,15.7,Securely Decommission Service Providers,Supporting
+UP1,Protect Your Uptime,Tier 1,10,NIST CSF,2.0,DE.CM-01,Networks and network services are monitored to find potentially adverse events,Primary
+UP1,Protect Your Uptime,Tier 1,10,NIST CSF,2.0,DE.AE-06,Information on adverse events is provided to authorized staff and tools,Primary
+UP1,Protect Your Uptime,Tier 1,10,NIST CSF,2.0,RS.MA-02,Incident reports are triaged and validated,Primary
+UP1,Protect Your Uptime,Tier 1,10,NIST CSF,2.0,RS.MI-01,Incidents are contained,Primary
+UP1,Protect Your Uptime,Tier 1,10,ISO/IEC 27002,2022,5.25,Assessment and decision on information security events,Primary
+UP1,Protect Your Uptime,Tier 1,10,ISO/IEC 27002,2022,5.26,Response to information security incidents,Primary
+UP1,Protect Your Uptime,Tier 1,10,ISO/IEC 27002,2022,8.16,Monitoring activities,Primary
+UP1,Protect Your Uptime,Tier 1,10,ISO/IEC 27002,2022,5.24,Information security incident management planning and preparation,Supporting
+UP1,Protect Your Uptime,Tier 1,10,ISO/IEC 27002,2022,6.8,Information security event reporting,Supporting
+UP1,Protect Your Uptime,Tier 1,10,ISO/IEC 27002,2022,8.15,Logging,Supporting
+UP1,Protect Your Uptime,Tier 1,10,CIS CSC,8.1,13.1,Centralize Security Event Alerting,Primary
+UP1,Protect Your Uptime,Tier 1,10,CIS CSC,8.1,17.1,Designate Personnel to Manage Incident Handling,Primary
+UP1,Protect Your Uptime,Tier 1,10,CIS CSC,8.1,17.5,Assign Key Roles and Responsibilities,Primary
+UP1,Protect Your Uptime,Tier 1,10,CIS CSC,8.1,8.11,Conduct Audit Log Reviews,Supporting
+UP1,Protect Your Uptime,Tier 1,10,CIS CSC,8.1,10.7,Use Behavior-Based Anti-Malware Software,Supporting
+UP1,Protect Your Uptime,Tier 1,10,CIS CSC,8.1,13.2,Deploy a Host-Based Intrusion Detection Solution,Supporting
+UP1,Protect Your Uptime,Tier 1,10,CIS CSC,8.1,13.11,Tune Security Event Alerting Thresholds,Supporting
+UP1,Protect Your Uptime,Tier 1,10,CIS CSC,8.1,17.3,Establish and Maintain an Enterprise Process for Reporting Incidents,Supporting
+UP2,Protect Your Uptime,Tier 1,9,NIST CSF,2.0,RC.RP-01,The recovery portion of the incident response plan is executed once initiated from the incident response process,Supporting
+UP2,Protect Your Uptime,Tier 1,9,NIST CSF,2.0,RC.RP-02,"Recovery actions are selected, scoped, prioritized, and performed",Primary
+UP2,Protect Your Uptime,Tier 1,9,NIST CSF,2.0,RC.RP-04,Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms,Workbook only
+UP2,Protect Your Uptime,Tier 1,9,NIST CSF,2.0,RC.RP-05,"The integrity of restored assets is verified, systems and services are restored, and normal operating status is confirmed",Primary
+UP2,Protect Your Uptime,Tier 1,9,ISO/IEC 27002,2022,5.30,ICT readiness for business continuity,Primary
+UP2,Protect Your Uptime,Tier 1,9,ISO/IEC 27002,2022,8.13,Information backup,Primary
+UP2,Protect Your Uptime,Tier 1,9,ISO/IEC 27002,2022,5.29,Information security during disruption,Supporting
+UP2,Protect Your Uptime,Tier 1,9,ISO/IEC 27002,2022,8.14,Redundancy of information processing facilities,Supporting
+UP2,Protect Your Uptime,Tier 1,9,CIS CSC,8.1,11.1,Establish and Maintain a Data Recovery Process,Primary
+UP2,Protect Your Uptime,Tier 1,9,CIS CSC,8.1,11.5,Test Data Recovery,Primary
+UP2,Protect Your Uptime,Tier 1,9,CIS CSC,8.1,11.2,Perform Automated Backups,Supporting
+UP2,Protect Your Uptime,Tier 1,9,CIS CSC,8.1,11.4,Establish and Maintain an Isolated Instance of Recovery Data,Supporting
+UP3,Protect Your Uptime,Tier 2,7,NIST CSF,2.0,RC.RP-03,The integrity of backups and other restoration assets is verified before using them for restoration,Workbook only
+UP3,Protect Your Uptime,Tier 2,7,NIST CSF,2.0,ID.IM-01,Improvements are identified from evaluations,Workbook only
+UP3,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.29,Information security during disruption,Primary
+UP3,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.30,ICT readiness for business continuity,Primary
+UP4,Protect Your Uptime,Tier 2,7,NIST CSF,2.0,ID.AM-04,Inventories of services provided by suppliers are maintained,Supporting
+UP4,Protect Your Uptime,Tier 2,7,NIST CSF,2.0,ID.AM-05,"Assets are prioritized based on classification, criticality, resources, and impact on the mission",Primary
+UP4,Protect Your Uptime,Tier 2,7,NIST CSF,2.0,RC.RP-03,The integrity of backups and other restoration assets is verified before using them for restoration,Workbook only
+UP4,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.9,Inventory of information and other associated assets,Primary
+UP4,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.30,ICT readiness for business continuity,Primary
+UP4,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.19,Information security in supplier relationships,Supporting
+UP4,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.21,Managing information security in the ICT supply chain,Supporting
+UP4,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,1.1,Establish and Maintain Detailed Enterprise Asset Inventory,Supporting
+UP4,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,2.1,Establish and Maintain a Software Inventory,Supporting
+UP4,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,3.8,Document Data Flows,Supporting
+UP4,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,12.4,Establish and Maintain Architecture Diagram(s),Supporting
+UP4,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,15.1,Establish and Maintain an Inventory of Service Providers,Supporting
+UP4,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,15.3,Classify Service Providers,Supporting
+UP5,Protect Your Uptime,Tier 2,7,NIST CSF,2.0,RS.MA-01,The incident response plan is executed in coordination with relevant third parties once an incident is declared,Primary
+UP5,Protect Your Uptime,Tier 2,7,NIST CSF,2.0,RS.CO-02,Internal and external stakeholders are notified of incidents,Primary
+UP5,Protect Your Uptime,Tier 2,7,NIST CSF,2.0,RS.CO-03,Information is shared with designated internal and external stakeholders,Primary
+UP5,Protect Your Uptime,Tier 2,7,NIST CSF,2.0,RC.CO-03,Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders,Primary
+UP5,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.24,Information security incident management planning and preparation,Primary
+UP5,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.26,Response to information security incidents,Primary
+UP5,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.5,Contact with authorities,Supporting
+UP5,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.6,Contact with special interest groups,Supporting
+UP5,Protect Your Uptime,Tier 2,7,ISO/IEC 27002,2022,5.28,Collection of evidence,Supporting
+UP5,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,17.4,Establish and Maintain an Incident Response Process,Primary
+UP5,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,17.5,Assign Key Roles and Responsibilities,Primary
+UP5,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,17.6,Define Mechanisms for Communicating During Incident Response,Primary
+UP5,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,17.2,Establish and Maintain Contact Information for Reporting Security Incidents,Supporting
+UP5,Protect Your Uptime,Tier 2,7,CIS CSC,8.1,17.8,Conduct Post-Incident Reviews,Supporting

@@ -1,0 +1,1386 @@
+{
+ "projects": [
+  {
+   "id": "PRJ-01",
+   "name": "Identity Security: Phishing-Resistant MFA, Privileged Access, and Access Reviews",
+   "rank": 1,
+   "priority": "P1 Tier 1 floor rule",
+   "objective": "Enforce phishing-resistant authentication everywhere and remove standing privileged access.",
+   "scope": "FIDO2 or certificate authentication for remote, admin, and all cloud and SaaS access. Legacy authentication disabled. Just-in-time privilege elevation and removal of standing local admin. Quarterly access reviews for users, service accounts, machine identities, vendors, and AI agents. API key and OAuth token rotation and expiry.",
+   "deliverables": [
+    "Phishing-resistant MFA rollout",
+    "Legacy auth disabled",
+    "PAM with just-in-time elevation",
+    "Quarterly access review cycle",
+    "Vendor account governance",
+    "Token and key rotation standard"
+   ],
+   "success_metrics": "Phishing-resistant enrollment at 100 percent of admins. Standing privileged accounts trending to zero.",
+   "owner_role": "Identity owner",
+   "dependencies": [
+    "PRJ-06"
+   ],
+   "phase": "Phase 1",
+   "start_month": 2,
+   "end_month": 10,
+   "duration_months": 9,
+   "cost_band": "100K to 500K",
+   "impl_cost": 121800,
+   "run_cost": 21700,
+   "three_year_cost": 186900,
+   "three_year_250": 135100,
+   "three_year_1000": 282300,
+   "effort_hours": 260,
+   "cost_confidence": "High",
+   "cost_basis": "Native Entra build on an existing Microsoft 365 E3 baseline. Entra ID P2 at $10 per user per month for 10 percent of users who hold privilege or vendor access. Hardware keys at $50 for admins and exception users. Labor at 260 hours plus 0.4 per employee.",
+   "cost_levers": "Use Entra native features and Windows Hello passkeys. Skip a third-party PAM vault until service accounts justify one.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "ID1",
+    "ID2",
+    "ID3",
+    "ID5",
+    "PA2"
+   ],
+   "supporting_controls": [
+    "PE3",
+    "DA3"
+   ],
+   "areas": [
+    "Protect Your Identities",
+    "Protect Your Partnerships"
+   ],
+   "highest_tier": "Tier 1",
+   "tier1_count": 2,
+   "floor_rule_impact": "Yes",
+   "verification_target": "Tested",
+   "scenarios": "S1 Ransomware with data theft, S2 BEC and funds transfer fraud, S3 Critical vendor or SaaS outage, S4 Cloud and SaaS tenancy compromise, S5 Insider and offboarding exfiltration",
+   "subcategories": [
+    {
+     "id": "PR.AA-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.AA-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.AA-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.AA-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.AA-05",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.CM-03",
+     "mapping": "Supporting"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-02",
+   "name": "Third-Party Risk Management, Concentration, and Contract Terms",
+   "rank": 2,
+   "priority": "P1 Tier 1 floor rule",
+   "objective": "Tier vendors, monitor critical ones continuously, plan for vendor failure, and fix contract terms.",
+   "scope": "Tiered vendor inventory. Continuous external monitoring and evidence review for Tier 1 vendors. Pre-contract due diligence. Single point of failure analysis with fallback or exit plans. Contract terms for breach notification SLA in hours, restoration, subcontractor disclosure, audit rights, and incident channel. Offboarding provisions.",
+   "deliverables": [
+    "Tiered vendor register",
+    "Continuous monitoring for Tier 1 vendors",
+    "Due diligence standard",
+    "Fallback and exit plans",
+    "Contract security addendum",
+    "Vendor offboarding checklist"
+   ],
+   "success_metrics": "Tier 1 vendors under continuous monitoring at 100 percent. Vendor single points of failure without a fallback trending to zero.",
+   "owner_role": "Vendor risk owner",
+   "dependencies": [
+    "PRJ-07",
+    "PRJ-06"
+   ],
+   "phase": "Phase 1",
+   "start_month": 2,
+   "end_month": 7,
+   "duration_months": 6,
+   "cost_band": "25K to 100K",
+   "impl_cost": 57000,
+   "run_cost": 48000,
+   "three_year_cost": 201000,
+   "three_year_250": 158300,
+   "three_year_1000": 278600,
+   "effort_hours": 160,
+   "cost_confidence": "Medium",
+   "cost_basis": "Vendor risk platform at $20,000 plus $130 per monitored vendor per year (100 vendors). Labor at 100 hours plus 3.2 per critical vendor, 8 hours of counsel for the contract addendum, and platform onboarding.",
+   "cost_levers": "Monitor only Tier 1 and Tier 2 vendors. Reuse the platform external scores for the attack surface project.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "PA1",
+    "PA4",
+    "PA5"
+   ],
+   "supporting_controls": [
+    "PA2",
+    "DV5"
+   ],
+   "areas": [
+    "Protect Your Partnerships"
+   ],
+   "highest_tier": "Tier 1",
+   "tier1_count": 1,
+   "floor_rule_impact": "Yes",
+   "verification_target": "Tested",
+   "scenarios": "S3 Critical vendor or SaaS outage",
+   "subcategories": [
+    {
+     "id": "GV.SC-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.SC-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.SC-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.SC-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.SC-05",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.SC-06",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.SC-07",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.SC-08",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.SC-09",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.SC-10",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.AM-04",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "ID.RA-09",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.RA-10",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.CM-06",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-03",
+   "name": "Exposure, Vulnerability, and Application Security Management",
+   "rank": 3,
+   "priority": "P1 Tier 1 floor rule",
+   "objective": "Find and close exploitable exposure fast, starting with internet-facing systems and CISA KEV items.",
+   "scope": "Quarterly external attack surface scan. Removal of exposed RDP and management interfaces. Risk-based patching with KEV SLA. Full remediation measurement. Application, SaaS, and API vulnerability management. Secure development requirements for built software. Vulnerability disclosure process. Retirement or isolation of end-of-life systems.",
+   "deliverables": [
+    "External attack surface baseline and quarterly delta",
+    "Exposed services closed",
+    "Patch SLA with KEV tier",
+    "Scanner coverage of all assets",
+    "Secure SDLC standard",
+    "Vulnerability disclosure policy",
+    "End-of-life retirement plan"
+   ],
+   "success_metrics": "KEV full remediation above 90 percent within SLA. Median days to KEV remediation under 14 for internet facing.",
+   "owner_role": "IT operations lead",
+   "dependencies": [
+    "PRJ-06"
+   ],
+   "phase": "Phase 1",
+   "start_month": 2,
+   "end_month": 10,
+   "duration_months": 9,
+   "cost_band": "100K to 500K",
+   "impl_cost": 110000,
+   "run_cost": 61500,
+   "three_year_cost": 294500,
+   "three_year_250": 201700,
+   "three_year_1000": 456100,
+   "effort_hours": 240,
+   "cost_confidence": "Medium",
+   "cost_basis": "Scanner at $25 per asset per year, external attack surface monitoring, web app scanner, and annual penetration test. Year one adds a baseline penetration test and an end-of-life replacement allowance of $60 per employee.",
+   "cost_levers": "Bundle external attack surface monitoring with the vendor risk platform. Time the penetration test to meet the insurer requirement in the same cycle.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "DV2",
+    "NW1",
+    "NW5",
+    "DV4"
+   ],
+   "supporting_controls": [],
+   "areas": [
+    "Protect Your Devices",
+    "Protect Your Networks"
+   ],
+   "highest_tier": "Tier 1",
+   "tier1_count": 2,
+   "floor_rule_impact": "Yes",
+   "verification_target": "Tested",
+   "scenarios": "S1 Ransomware with data theft",
+   "subcategories": [
+    {
+     "id": "ID.AM-01",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "ID.RA-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.RA-08",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.PS-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.PS-06",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.CM-09",
+     "mapping": "Supporting"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-04",
+   "name": "Immutable Backup and Proven Recovery Time",
+   "rank": 4,
+   "priority": "P1 Tier 1 floor rule",
+   "objective": "Keep backups attackers cannot reach and prove recovery inside stated RTO.",
+   "scope": "Offline or immutable backups for critical data, systems, identity services, and virtualization management. Separate backup credentials. Backup integrity checks before restore. Full-scope restore tests per critical process with measured RTO recorded.",
+   "deliverables": [
+    "Immutable backup architecture",
+    "Separate backup admin identities",
+    "Backup integrity verification",
+    "Full-scope restore test report with measured RTO"
+   ],
+   "success_metrics": "Days since full-scope restore test under 180. Measured RTO against target at or under 1.0.",
+   "owner_role": "IT operations lead",
+   "dependencies": [
+    "PRJ-07"
+   ],
+   "phase": "Phase 1",
+   "start_month": 3,
+   "end_month": 8,
+   "duration_months": 6,
+   "cost_band": "100K to 500K",
+   "impl_cost": 122500,
+   "run_cost": 57000,
+   "three_year_cost": 293500,
+   "three_year_250": 188200,
+   "three_year_1000": 472500,
+   "effort_hours": 220,
+   "cost_confidence": "Medium",
+   "cost_basis": "Labor at 100 hours plus 0.42 per employee. Hardened immutable repository at $45,000 one time. Run covers backup software uplift, cloud vault copy at about $14 per TB per month for 40 TB, and an annual full-scope restore test.",
+   "cost_levers": "Keep the existing backup software and add immutability. Test restores for the top critical processes first.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "DA1",
+    "UP2"
+   ],
+   "supporting_controls": [],
+   "areas": [
+    "Protect Your Data",
+    "Protect Your Uptime"
+   ],
+   "highest_tier": "Tier 1",
+   "tier1_count": 2,
+   "floor_rule_impact": "Yes",
+   "verification_target": "Tested",
+   "scenarios": "S1 Ransomware with data theft",
+   "subcategories": [
+    {
+     "id": "PR.DS-11",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RC.RP-01",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "RC.RP-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RC.RP-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RC.RP-05",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-05",
+   "name": "24x7 Managed Detection and Response with Full EDR and Email Threat Protection",
+   "rank": 5,
+   "priority": "P1 Tier 1 floor rule",
+   "objective": "Detect and contain attacks around the clock with EDR on every device and a contracted response time.",
+   "scope": "EDR on every workstation, laptop, server, and mobile device including BYOD used for work. 24x7 MDR with named responder and pre-delegated isolation authority. Contractual response SLA. Threat intelligence feed. Email authentication with SPF, DKIM, and DMARC at enforcement plus link and attachment sandboxing across email and collaboration tools.",
+   "deliverables": [
+    "EDR at full coverage",
+    "MDR contract with response SLA",
+    "Pre-delegated isolation authority",
+    "Incident declaration criteria",
+    "DMARC at p=reject",
+    "Email and collaboration sandboxing"
+   ],
+   "success_metrics": "EDR coverage at 100 percent. Mean time to detect under 24 hours. Mean time to contain under 4 hours. Quarterly out-of-hours escalation test inside SLA.",
+   "owner_role": "Security operations lead",
+   "dependencies": [],
+   "phase": "Phase 1",
+   "start_month": 1,
+   "end_month": 4,
+   "duration_months": 4,
+   "cost_band": "25K to 100K",
+   "impl_cost": 37000,
+   "run_cost": 118800,
+   "three_year_cost": 393400,
+   "three_year_250": 230800,
+   "three_year_1000": 653800,
+   "effort_hours": 120,
+   "cost_confidence": "High",
+   "cost_basis": "Managed detection with bundled EDR at $14 per endpoint per month for 600 endpoints ($16 under 400, $11.50 over 800). Email protection at $3 per user per month. Onboarding at 40 hours plus 0.08 per endpoint, plus DMARC enforcement.",
+   "cost_levers": "Pick an MDR provider with a bundled agent, 90-day log retention, and a tabletop. Bundle email protection with the Microsoft license where available.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "DV1",
+    "UP1",
+    "NW2"
+   ],
+   "supporting_controls": [
+    "ID4"
+   ],
+   "areas": [
+    "Protect Your Devices",
+    "Protect Your Networks",
+    "Protect Your Uptime"
+   ],
+   "highest_tier": "Tier 1",
+   "tier1_count": 2,
+   "floor_rule_impact": "Yes",
+   "verification_target": "Tested",
+   "scenarios": "S1 Ransomware with data theft, S2 BEC and funds transfer fraud, S4 Cloud and SaaS tenancy compromise, S5 Insider and offboarding exfiltration",
+   "subcategories": [
+    {
+     "id": "ID.RA-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.DS-02",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "PR.PS-05",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "DE.CM-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.CM-09",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.AE-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.AE-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.AE-06",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.AE-07",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.AE-08",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.MA-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.MA-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.MI-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.MI-02",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-06",
+   "name": "Authoritative Asset, Data Flow, and Lifecycle Inventory",
+   "rank": 6,
+   "priority": "P1 Tier 1 floor rule",
+   "objective": "Build one authoritative inventory of hardware, software, cloud, SaaS, data stores, identities, and AI tools with owner and criticality.",
+   "scope": "Discovery across on-premises, cloud, and SaaS. Single system of record with named owner and criticality tier per asset. Network data flow diagrams. Supplier service inventory. End-of-life tracking for operating systems, applications, and edge devices. Unmanaged AI tool discovery.",
+   "deliverables": [
+    "Asset system of record",
+    "Owner and criticality per asset",
+    "Data flow diagrams",
+    "Supplier service inventory",
+    "End-of-life register with retirement dates",
+    "AI tool inventory"
+   ],
+   "success_metrics": "Percent of assets with named owner and tier at 100. Inventory count reconciles with EDR and scanner counts.",
+   "owner_role": "IT operations lead",
+   "dependencies": [
+    "PRJ-07"
+   ],
+   "phase": "Phase 1",
+   "start_month": 1,
+   "end_month": 6,
+   "duration_months": 6,
+   "cost_band": "25K to 100K",
+   "impl_cost": 65000,
+   "run_cost": 31000,
+   "three_year_cost": 158000,
+   "three_year_250": 106600,
+   "three_year_1000": 255800,
+   "effort_hours": 200,
+   "cost_confidence": "Low",
+   "cost_basis": "Discovery configuration, data flow diagrams, and tiering at 150 hours plus 0.18 per employee. Run is $30 per asset per year for discovery tooling plus upkeep. Tooling price is an analyst estimate.",
+   "cost_levers": "Reuse EDR, Intune, and Entra inventories as sources. Buy discovery tooling only for gaps.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "GV3"
+   ],
+   "supporting_controls": [
+    "DV4",
+    "ID5",
+    "UP4",
+    "PA3"
+   ],
+   "areas": [
+    "Govern Your Risk"
+   ],
+   "highest_tier": "Tier 1",
+   "tier1_count": 1,
+   "floor_rule_impact": "Yes",
+   "verification_target": "Tested",
+   "scenarios": "Not in a CSSF scenario chain",
+   "subcategories": [
+    {
+     "id": "ID.AM-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.AM-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.AM-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.AM-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.AM-08",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.PS-03",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-07",
+   "name": "Business Impact Analysis, Risk Appetite, and Risk Register",
+   "rank": 7,
+   "priority": "P2 High value",
+   "objective": "Tier business processes by downtime tolerance and cost per day so security spend follows business impact.",
+   "scope": "Critical Processes inventory per CSSF. Business impact analysis with RTO and RPO per process. Risk appetite and tolerance statements. Standard risk scoring method. Risk register tied to ERM. Process to system, data, identity, and vendor dependency map. Insurance limits and BI waiting period checked against modelled loss.",
+   "deliverables": [
+    "Critical Processes tab completed",
+    "BIA with RTO and RPO per process",
+    "Board-approved risk appetite statement",
+    "Risk scoring method",
+    "Risk register with treatment plans",
+    "Dependency map",
+    "Insurance adequacy memo"
+   ],
+   "success_metrics": "Critical asset gap under 5 points. Dependency map refreshed annually.",
+   "owner_role": "COO with named cyber executive",
+   "dependencies": [
+    "PRJ-11"
+   ],
+   "phase": "Phase 1",
+   "start_month": 1,
+   "end_month": 4,
+   "duration_months": 4,
+   "cost_band": "25K to 100K",
+   "impl_cost": 61500,
+   "run_cost": 15400,
+   "three_year_cost": 107700,
+   "three_year_250": 90200,
+   "three_year_1000": 142700,
+   "effort_hours": 150,
+   "cost_confidence": "Low",
+   "cost_basis": "Ten consultant hours per critical process workshop plus 126 hours for risk method, register, dependency map, and insurance memo. Run is a 25 percent annual refresh.",
+   "cost_levers": "Run the revenue-impact calculation once and reuse the result for BIA, risk register, and insurance sizing.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "GV2",
+    "GV4",
+    "UP4"
+   ],
+   "supporting_controls": [],
+   "areas": [
+    "Govern Your Risk",
+    "Protect Your Uptime"
+   ],
+   "highest_tier": "Tier 2",
+   "tier1_count": 0,
+   "floor_rule_impact": "No",
+   "verification_target": "Evidenced",
+   "scenarios": "S2 BEC and funds transfer fraud, S3 Critical vendor or SaaS outage, S5 Insider and offboarding exfiltration",
+   "subcategories": [
+    {
+     "id": "GV.OC-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.OC-05",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.RM-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.RM-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.RM-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.RM-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.RM-06",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.RM-07",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.SC-03",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "ID.AM-04",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "ID.AM-05",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.RA-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.RA-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.RA-05",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.RA-06",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-08",
+   "name": "Workforce Security, Social Engineering Defense, and Payment Fraud Controls",
+   "rank": 8,
+   "priority": "P2 High value",
+   "objective": "Cut the human and payment fraud attack path from hire to offboarding.",
+   "scope": "Role-based training across email, voice, and messaging including deepfake impersonation. Phishing and vishing simulations. Help desk identity verification. Hiring identity verification for remote roles. Joiner, mover, leaver controls. Out-of-band verification and dual authorization for payments and vendor bank changes.",
+   "deliverables": [
+    "Training program with role tracks",
+    "Simulation program",
+    "Help desk verification script",
+    "Hiring verification standard",
+    "Leaver deprovisioning SLA",
+    "Payment verification procedure"
+   ],
+   "success_metrics": "Phishing and vishing report rate above 40 percent. Leaver access removed within SLA.",
+   "owner_role": "HR lead with CFO",
+   "dependencies": [
+    "PRJ-11"
+   ],
+   "phase": "Phase 1",
+   "start_month": 3,
+   "end_month": 8,
+   "duration_months": 6,
+   "cost_band": "25K to 100K",
+   "impl_cost": 35000,
+   "run_cost": 23000,
+   "three_year_cost": 104000,
+   "three_year_250": 76500,
+   "three_year_1000": 156300,
+   "effort_hours": 120,
+   "cost_confidence": "Low",
+   "cost_basis": "Awareness platform with phishing and vishing simulation at $24 per user per year plus a $5,000 impersonation module. Procedures at 100 hours plus 0.08 per employee. Background check fees sit in HR operations and are excluded.",
+   "cost_levers": "Run phishing and vishing simulations from the same platform. Use the HR system for leaver triggers.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "PE1",
+    "PE3",
+    "DA4"
+   ],
+   "supporting_controls": [
+    "NW2"
+   ],
+   "areas": [
+    "Protect Your Data",
+    "Protect Your People"
+   ],
+   "highest_tier": "Tier 2",
+   "tier1_count": 0,
+   "floor_rule_impact": "No",
+   "verification_target": "Evidenced",
+   "scenarios": "S1 Ransomware with data theft, S2 BEC and funds transfer fraud, S5 Insider and offboarding exfiltration",
+   "subcategories": [
+    {
+     "id": "GV.RR-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.AA-02",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "PR.AT-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.AT-02",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-09",
+   "name": "Secure Configuration, Change Control, and Remote Device Hardening",
+   "rank": 9,
+   "priority": "P2 High value",
+   "objective": "Apply hardening baselines, control change, and secure remote devices.",
+   "scope": "CIS Benchmark baselines for devices, servers, cloud workloads, and identity systems. Drift detection. Change and exception management. Staged rollout with rollback for vendor agent, firmware, and application updates, including MSP pushes. Application allowlisting. Remote device enrollment, full disk encryption, and secure media disposal.",
+   "deliverables": [
+    "Approved baselines",
+    "Drift reports",
+    "Change and exception register",
+    "Staged update ring standard",
+    "Allowlisting policy",
+    "Remote device standard with MDM and FDE"
+   ],
+   "success_metrics": "Unplanned outages caused by change trending to zero. Baseline compliance tracked monthly.",
+   "owner_role": "IT operations lead",
+   "dependencies": [
+    "PRJ-06",
+    "PRJ-03"
+   ],
+   "phase": "Phase 3",
+   "start_month": 7,
+   "end_month": 12,
+   "duration_months": 6,
+   "cost_band": "25K to 100K",
+   "impl_cost": 70000,
+   "run_cost": 15000,
+   "three_year_cost": 115000,
+   "three_year_250": 91800,
+   "three_year_1000": 153600,
+   "effort_hours": 220,
+   "cost_confidence": "Low",
+   "cost_basis": "Baselines delivered through Intune and group policy already licensed in Microsoft 365 E3. Labor at 200 hours plus 0.16 per employee. Run is 60 hours of drift and change review.",
+   "cost_levers": "Stage CIS Level 1 baselines first. Audit-mode allowlisting avoids a separate tool.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "DV3",
+    "DV5",
+    "PE4"
+   ],
+   "supporting_controls": [],
+   "areas": [
+    "Protect Your Devices",
+    "Protect Your People"
+   ],
+   "highest_tier": "Tier 2",
+   "tier1_count": 0,
+   "floor_rule_impact": "No",
+   "verification_target": "Evidenced",
+   "scenarios": "S3 Critical vendor or SaaS outage, S4 Cloud and SaaS tenancy compromise",
+   "subcategories": [
+    {
+     "id": "ID.RA-07",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.DS-01",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "PR.PS-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.PS-05",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-10",
+   "name": "Physical and On-Site Access Security",
+   "rank": 10,
+   "priority": "P2 High value",
+   "objective": "Govern physical and on-site access for visitors, vendors, contractors, and building systems.",
+   "scope": "Visitor and contractor access process. Badge and key controls. Physical monitoring of sites. Protection of building and OT systems on site.",
+   "deliverables": [
+    "Physical access policy",
+    "Visitor and contractor log",
+    "Badge access review",
+    "Site monitoring coverage"
+   ],
+   "success_metrics": "Quarterly badge access review completed.",
+   "owner_role": "Facilities lead",
+   "dependencies": [
+    "PRJ-11"
+   ],
+   "phase": "Phase 3",
+   "start_month": 10,
+   "end_month": 12,
+   "duration_months": 3,
+   "cost_band": "Process only (under 25K)",
+   "impl_cost": 15000,
+   "run_cost": 5000,
+   "three_year_cost": 30000,
+   "three_year_250": 27500,
+   "three_year_1000": 35000,
+   "effort_hours": 60,
+   "cost_confidence": "Low",
+   "cost_basis": "Policy and review work at 40 hours plus 0.04 per employee. Badge reader and camera hardware upgrades are excluded.",
+   "cost_levers": "Fold reviews into the quarterly facilities check.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "PA3"
+   ],
+   "supporting_controls": [],
+   "areas": [
+    "Protect Your Partnerships"
+   ],
+   "highest_tier": "Tier 3",
+   "tier1_count": 0,
+   "floor_rule_impact": "No",
+   "verification_target": "Evidenced",
+   "scenarios": "Not in a CSSF scenario chain",
+   "subcategories": [
+    {
+     "id": "PR.AA-06",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.IR-02",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "DE.CM-02",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-11",
+   "name": "Cyber Governance, Accountability, and Policy Program",
+   "rank": 11,
+   "priority": "P2 High value",
+   "objective": "Name one accountable cyber executive, set decision rights, and stand up policy and board oversight.",
+   "scope": "Cyber governance charter. Decision rights including authority to isolate systems. Policy set mapped to CSF 2.0. Legal and regulatory obligations register. Quarterly board or sponsor reporting. Improvement log fed by assessments and operations.",
+   "deliverables": [
+    "Governance charter",
+    "RACI for cyber roles",
+    "Approved policy set with annual review cycle",
+    "Obligations register",
+    "Quarterly board report template",
+    "Improvement tracker"
+   ],
+   "success_metrics": "Days since executive tabletop under 180. Quarterly board report delivered on schedule.",
+   "owner_role": "Named cyber executive (CSSF GV1)",
+   "dependencies": [],
+   "phase": "Phase 1",
+   "start_month": 1,
+   "end_month": 3,
+   "duration_months": 3,
+   "cost_band": "25K to 100K",
+   "impl_cost": 26100,
+   "run_cost": 10000,
+   "three_year_cost": 56100,
+   "three_year_250": 42600,
+   "three_year_1000": 78200,
+   "effort_hours": 80,
+   "cost_confidence": "Low",
+   "cost_basis": "Template-led policy set and charter at 40 hours plus 0.1 hours per employee, 8 hours of counsel for the obligations register. Run is an annual policy and board cycle refresh. Consulting at $250 per hour.",
+   "cost_levers": "Start from the Aetos policy templates. Avoid a separate GRC license by tracking in the roadmap module.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "GV1"
+   ],
+   "supporting_controls": [
+    "DA5"
+   ],
+   "areas": [
+    "Govern Your Risk"
+   ],
+   "highest_tier": "Tier 3",
+   "tier1_count": 0,
+   "floor_rule_impact": "No",
+   "verification_target": "Evidenced",
+   "scenarios": "Not in a CSSF scenario chain",
+   "subcategories": [
+    {
+     "id": "GV.OC-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.OC-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.OC-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.RM-05",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.RR-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.RR-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.RR-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.PO-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.PO-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.OV-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.OV-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "GV.OV-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.IM-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.IM-03",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-12",
+   "name": "Business Continuity, Degraded-Mode Operations, and Resilience",
+   "rank": 12,
+   "priority": "P2 High value",
+   "objective": "Keep critical processes running without IT and meet resilience requirements.",
+   "scope": "Manual and degraded-mode procedures for top critical processes. Staff exercises of those procedures. Resilience and capacity requirements per critical system. Environmental protection for technology assets. Post-incident operating norms.",
+   "deliverables": [
+    "Degraded-mode procedures for top critical processes",
+    "Annual staff exercise record",
+    "Resilience requirements",
+    "Capacity plan",
+    "Environmental protection review"
+   ],
+   "success_metrics": "Percent of top critical processes with exercised manual procedures at 100.",
+   "owner_role": "COO",
+   "dependencies": [
+    "PRJ-07"
+   ],
+   "phase": "Phase 2",
+   "start_month": 5,
+   "end_month": 10,
+   "duration_months": 6,
+   "cost_band": "25K to 100K",
+   "impl_cost": 39000,
+   "run_cost": 10000,
+   "three_year_cost": 69000,
+   "three_year_250": 52300,
+   "three_year_1000": 97300,
+   "effort_hours": 160,
+   "cost_confidence": "Low",
+   "cost_basis": "Procedures at 60 hours plus 8 hours per critical process. Run is one annual staff exercise. Facilities capital for backup power or site changes is excluded.",
+   "cost_levers": "Write degraded-mode procedures for the top critical processes only. Reuse the BIA workshop output.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "UP3"
+   ],
+   "supporting_controls": [
+    "UP4"
+   ],
+   "areas": [
+    "Protect Your Uptime"
+   ],
+   "highest_tier": "Tier 2",
+   "tier1_count": 0,
+   "floor_rule_impact": "No",
+   "verification_target": "Evidenced",
+   "scenarios": "S3 Critical vendor or SaaS outage",
+   "subcategories": [
+    {
+     "id": "GV.OC-04",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "ID.IM-04",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "PR.IR-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.IR-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.IR-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RC.RP-04",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-13",
+   "name": "Incident Response Plan, Retainers, Notification Readiness, and Exercises",
+   "rank": 13,
+   "priority": "P2 High value",
+   "objective": "Execute incident response and recovery fast with pre-arranged help and tested plans.",
+   "scope": "Incident response and recovery plans with playbooks for ransomware with data theft, funds transfer fraud, and vendor outage. Retainers for IR, forensics, breach counsel, and communications. Ransom payment position decided in advance. Notification obligations and timelines. Executive and stakeholder tabletop exercises with vendors. Lessons learned into remediation.",
+   "deliverables": [
+    "IR plan and playbooks",
+    "Recovery plan",
+    "IR, forensics, counsel, and PR retainers",
+    "Ransom position memo",
+    "Notification matrix",
+    "Tabletop report with remediation items"
+   ],
+   "success_metrics": "Days since executive tabletop under 180. Exercise findings closed on schedule.",
+   "owner_role": "Named cyber executive (CSSF GV1)",
+   "dependencies": [
+    "PRJ-11",
+    "PRJ-05"
+   ],
+   "phase": "Phase 2",
+   "start_month": 4,
+   "end_month": 7,
+   "duration_months": 4,
+   "cost_band": "25K to 100K",
+   "impl_cost": 44000,
+   "run_cost": 55000,
+   "three_year_cost": 209000,
+   "three_year_250": 144200,
+   "three_year_1000": 318500,
+   "effort_hours": 100,
+   "cost_confidence": "Medium",
+   "cost_basis": "Plan, three playbooks, and recovery plan at 140 hours plus 20 hours of counsel. Retainer at $45,000 per year for a 4-hour SLA with tabletop and plan review included. Breach counsel and communications firms on panel at no standing fee.",
+   "cost_levers": "Choose a retainer with the annual tabletop and plan review included. Confirm the retainer carrier panel matches the cyber insurance policy.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "PE2",
+    "UP5",
+    "DA5"
+   ],
+   "supporting_controls": [
+    "GV4"
+   ],
+   "areas": [
+    "Protect Your Data",
+    "Protect Your People",
+    "Protect Your Uptime"
+   ],
+   "highest_tier": "Tier 2",
+   "tier1_count": 0,
+   "floor_rule_impact": "No",
+   "verification_target": "Evidenced",
+   "scenarios": "S1 Ransomware with data theft, S2 BEC and funds transfer fraud, S5 Insider and offboarding exfiltration",
+   "subcategories": [
+    {
+     "id": "GV.OC-03",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "GV.SC-08",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "ID.IM-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "ID.IM-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.AE-08",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "RS.MA-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.MA-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.MA-05",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.AN-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.AN-06",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.AN-08",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.CO-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.CO-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RC.RP-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RC.RP-06",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RC.CO-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RC.CO-04",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-14",
+   "name": "Centralized Security Logging, Retention, and Identity Telemetry",
+   "rank": 14,
+   "priority": "P2 High value",
+   "objective": "Collect and retain security and identity logs long enough to investigate and prove a claim.",
+   "scope": "Central log platform for network, edge, server, cloud, SaaS, and identity sources. Retention set by investigation and insurance needs. Edge and firewall retention defaults raised. Alerts on anomalous sign-in and privilege change. Evidence integrity for incident data.",
+   "deliverables": [
+    "Log source coverage map",
+    "Central log platform",
+    "Retention standard",
+    "Identity anomaly alerts",
+    "Evidence integrity procedure"
+   ],
+   "success_metrics": "Percent of critical log sources onboarded at 100. Retention meets standard on every edge device.",
+   "owner_role": "Security operations lead",
+   "dependencies": [
+    "PRJ-05"
+   ],
+   "phase": "Phase 2",
+   "start_month": 5,
+   "end_month": 10,
+   "duration_months": 6,
+   "cost_band": "25K to 100K",
+   "impl_cost": 77500,
+   "run_cost": 55000,
+   "three_year_cost": 242500,
+   "three_year_250": 145600,
+   "three_year_1000": 428600,
+   "effort_hours": 160,
+   "cost_confidence": "Medium",
+   "cost_basis": "Cloud SIEM at $80 per employee per year with free Microsoft sources and tiered retention. Onboarding at 120 hours plus 0.38 per employee. Run adds detection tuning.",
+   "cost_levers": "Ingest only security-relevant sources and use the low-cost tier for retention. Ask the MDR provider to supply log retention to cut licensing.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "ID4",
+    "NW4"
+   ],
+   "supporting_controls": [
+    "UP1"
+   ],
+   "areas": [
+    "Protect Your Identities",
+    "Protect Your Networks"
+   ],
+   "highest_tier": "Tier 2",
+   "tier1_count": 0,
+   "floor_rule_impact": "No",
+   "verification_target": "Evidenced",
+   "scenarios": "S1 Ransomware with data theft, S2 BEC and funds transfer fraud, S4 Cloud and SaaS tenancy compromise, S5 Insider and offboarding exfiltration",
+   "subcategories": [
+    {
+     "id": "PR.PS-04",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.CM-01",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "DE.CM-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "DE.CM-06",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "DE.AE-03",
+     "mapping": "Primary"
+    },
+    {
+     "id": "RS.AN-07",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-15",
+   "name": "Data Discovery, Classification, Encryption, and Loss Prevention",
+   "rank": 15,
+   "priority": "P3 Planned",
+   "objective": "Know where sensitive data lives, then restrict and encrypt sensitive data by classification.",
+   "scope": "Data discovery tooling across on-premises, cloud, and SaaS. Classification scheme. Least-privilege remediation of overexposed data. Encryption at rest and in transit with managed keys. Data loss prevention for data in use.",
+   "deliverables": [
+    "Data inventory with classification",
+    "Overexposure remediation report",
+    "Encryption standard with key management",
+    "DLP policies"
+   ],
+   "success_metrics": "Sensitive files exposed to all employees trending to zero. Encryption coverage of sensitive stores at 100 percent.",
+   "owner_role": "Data owner with security operations lead",
+   "dependencies": [
+    "PRJ-07",
+    "PRJ-06"
+   ],
+   "phase": "Phase 3",
+   "start_month": 8,
+   "end_month": 16,
+   "duration_months": 9,
+   "cost_band": "25K to 100K",
+   "impl_cost": 90000,
+   "run_cost": 53800,
+   "three_year_cost": 251400,
+   "three_year_250": 163000,
+   "three_year_1000": 417700,
+   "effort_hours": 200,
+   "cost_confidence": "Medium",
+   "cost_basis": "Labor at 140 hours plus 0.44 per employee. Purview Suite at $12 per user per month for 40 percent of users who handle sensitive data. Cloud-native scanning at $10,000 and key management at $5,000 per year.",
+   "cost_levers": "License Purview for sensitive-data users only. Use cloud-native scanners before a standalone data security platform.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "DA2",
+    "DA3"
+   ],
+   "supporting_controls": [
+    "PE4",
+    "DA5"
+   ],
+   "areas": [
+    "Protect Your Data"
+   ],
+   "highest_tier": "Tier 2",
+   "tier1_count": 0,
+   "floor_rule_impact": "No",
+   "verification_target": "Evidenced",
+   "scenarios": "S1 Ransomware with data theft, S4 Cloud and SaaS tenancy compromise, S5 Insider and offboarding exfiltration",
+   "subcategories": [
+    {
+     "id": "ID.AM-07",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.AA-05",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "PR.DS-01",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.DS-02",
+     "mapping": "Primary"
+    },
+    {
+     "id": "PR.DS-10",
+     "mapping": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "PRJ-16",
+   "name": "Network Segmentation and Remote Access Isolation",
+   "rank": 16,
+   "priority": "P3 Planned",
+   "objective": "Segment networks so remote, guest, vendor, and OT traffic stays isolated from core systems.",
+   "scope": "Segmentation design from data flow diagrams. Isolation of guest, third-party, remote access, and OT zones. Protected management plane. Segmentation testing, not diagrams alone.",
+   "deliverables": [
+    "Segmentation design",
+    "Implemented zones and rules",
+    "Management network isolation",
+    "Segmentation test report"
+   ],
+   "success_metrics": "Segmentation test pass rate at 100 percent for critical zones.",
+   "owner_role": "Network lead",
+   "dependencies": [
+    "PRJ-06"
+   ],
+   "phase": "Phase 3",
+   "start_month": 10,
+   "end_month": 18,
+   "duration_months": 9,
+   "cost_band": "100K to 500K",
+   "impl_cost": 122000,
+   "run_cost": 28000,
+   "three_year_cost": 206000,
+   "three_year_250": 143000,
+   "three_year_1000": 311000,
+   "effort_hours": 200,
+   "cost_confidence": "Low",
+   "cost_basis": "Segmentation design and build at 120 hours plus 0.4 per employee, a $30,000 hardware and license allowance, and a third-party segmentation test. Run covers subscriptions, an annual test, and 40 hours of rule review.",
+   "cost_levers": "Segment the critical process zones and the vendor zone first. Defer full east-west design.",
+   "reference_profile": "500 employees, 600 endpoints, 700 scanned assets, 100 monitored vendors, Microsoft 365 E3 baseline",
+   "pricing_date": "2026-11-19",
+   "primary_controls": [
+    "NW3"
+   ],
+   "supporting_controls": [
+    "PA3",
+    "NW1"
+   ],
+   "areas": [
+    "Protect Your Networks"
+   ],
+   "highest_tier": "Tier 2",
+   "tier1_count": 0,
+   "floor_rule_impact": "No",
+   "verification_target": "Evidenced",
+   "scenarios": "S1 Ransomware with data theft",
+   "subcategories": [
+    {
+     "id": "ID.AM-03",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "PR.DS-02",
+     "mapping": "Supporting"
+    },
+    {
+     "id": "PR.IR-01",
+     "mapping": "Primary"
+    }
+   ]
+  }
+ ]
+}

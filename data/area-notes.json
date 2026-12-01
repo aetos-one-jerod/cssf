@@ -1,0 +1,10 @@
+{
+ "govern": "Own the risk, rank the business, and know what you have. These four controls set the owner, the priorities, the inventory every coverage number divides by, and the insurance terms.",
+ "identities": "Attackers sign in rather than break in. These five controls cover how people and machines authenticate, what each identity is able to do, and who watches sign-in activity.",
+ "devices": "Know every device and workload, build each one to a standard, keep each one updated, and retire what the vendor no longer supports.",
+ "networks": "Validate the internet-facing footprint by scan, filter email, separate traffic, keep logs long enough to investigate, and test the applications the business depends on.",
+ "data": "Keep backups attackers cannot reach, encrypt data, know where sensitive data lives, verify every payment instruction, and know the legal duties after a breach.",
+ "people": "Train people to spot impersonation, exercise the response plan, control access from hire to exit, and secure remote work.",
+ "partnerships": "Vendors hold your data and your uptime. These five controls tier vendors, govern their access, cover on-site access, find single points of failure, and fix contract terms.",
+ "uptime": "New in v2.0. Business disruption is the target. These five controls cover around-the-clock response, recovery proven by test, manual workarounds, dependency maps, and crisis capability."
+}

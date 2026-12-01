@@ -1,0 +1,11 @@
+ref,scope,implemented_yes_no,coverage_enterprise_pct,verification_tier,floor_rule_status_pass_fail,date_checked,owner
+GV3,"Single authoritative inventory of hardware, software, cloud, SaaS, data stores, and identities",,,,,,
+ID1,"Remote, administrative, cloud, and SaaS sign in for every workforce identity",,,,,,
+ID2,"Standing privileges, local admin rights, and privileged accounts across endpoints and cloud",,,,,,
+DV1,"Laptops, workstations, servers, mobile, remote, and BYOD devices",,,,,,
+DV2,"Operating systems, applications, and server and cloud workloads",,,,,,
+NW1,"Internet facing systems, edge devices, and remote management interfaces",,,,,,
+DA1,"Backups of critical data, systems, identity services, and virtualization management",,,,,,
+PA1,"Vendors, SaaS platforms, managed providers, and development partners",,,,,,
+UP1,"Around the clock detection, triage, and containment authority",,,,,,
+UP2,"Recovery time and recovery point objectives, proven by test",,,,,,
