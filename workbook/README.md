@@ -1,15 +1,15 @@
-# CSSF v2.0 workbook
+# CSSF v2.1 workbook
 
-`CSSF-v2_0.xlsx` is the free CSSF v2.0 workbook. The workbook holds 14 tabs.
+`CSSF-v2_1.xlsx` is the free CSSF v2.1 workbook. The workbook holds 14 tabs.
 
 | Tab | Use |
 | --- | --- |
 | Instructions | How the framework works and how to score |
 | Scoring Keys | Verification multipliers, control tiers, floor rules, cost bands |
-| CSSF v2.0 Core | One priority control per area for a fast first conversation |
+| CSSF v2.1 Core | One priority control per area for a fast first conversation |
 | Scorecard | Reported readiness, critical asset gap, weakest scenario, readiness by area |
-| CSSF v2.0 Full | All 38 controls. Enter data here in the amber columns |
-| Loss Scenarios | Five weakest-link chains |
+| CSSF v2.1 Full | All 38 controls. Enter data here in the amber columns |
+| Loss Scenarios | Six weakest-link chains |
 | Critical Processes | Ten processes with downtime, recovery, and outage cost |
 | Remediation Plan | Headroom ranked against cost |
 | Crosswalk | NIST CSF 2.0, CISA CPG 2.0, insurance controls, and 10-K risk categories |

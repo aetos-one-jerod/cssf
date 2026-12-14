@@ -1,5 +1,5 @@
 ---
-title: "CSSF v2.0 area: Protect Your Identities"
+title: "CSSF v2.1 area: Protect Your Identities"
 slug: identities
 category: learn/areas
 tags:
@@ -7,7 +7,7 @@ tags:
   - cybersecurity
   - security-controls
   - identities
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -19,29 +19,29 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Ref | What the control covers | Weight | Tier | Loss scenarios |
 | --- | --- | --- | --- | --- |
-| [ID1](#id1) | Remote, administrative, cloud, and SaaS sign in for every workforce identity | 9 | Tier 1 | S1, S2, S4 |
+| [ID1](#id1) | Remote, administrative, cloud, and SaaS sign in for every workforce identity, plus customer, partner, and broker logins | 9 | Tier 1 | S1, S2, S4, S6 |
 | [ID2](#id2) | Standing privileges, local admin rights, and privileged accounts across endpoints and cloud | 9 | Tier 1 | S1, S4 |
-| [ID3](#id3) | User, service, and machine accounts, API keys, and OAuth tokens | 7 | Tier 2 | S4, S5 |
+| [ID3](#id3) | User, service, and machine accounts, API keys, app secrets, and OAuth tokens | 9 | Tier 1 | S4, S5, S6 |
 | [ID4](#id4) | Identity provider, directory, and authentication logs | 7 | Tier 2 | S2, S4 |
 | [ID5](#id5) | AI tools, agents, copilots, and model integrations, including unmanaged AI | 6 | Tier 3 | S4 |
 
 ## ID1
 
-**Remote, administrative, cloud, and SaaS sign in for every workforce identity**
+**Remote, administrative, cloud, and SaaS sign in for every workforce identity, plus customer, partner, and broker logins**
 
-**Business control question.** Does every remote, admin, and cloud login require strong verification resistant to phishing, with old, weak login methods turned off?
+**Business control question.** Does every employee remote, admin, and cloud login require strong verification resistant to phishing, and do the logins you offer customers, partners, and brokers block password guessing and automated attacks?
 
-**Technical control question.** Do you require phishing-resistant authentication (FIDO2, hardware keys, or certificate based) for remote access, administrative access, and all cloud and SaaS applications, with legacy authentication disabled?
+**Technical control question.** Do you require phishing-resistant authentication (FIDO2, hardware keys, or certificate based) for remote access, administrative access, and all cloud and SaaS applications, with legacy authentication disabled, and do customer, partner, and broker logins enforce MFA, lockout, and bot defense?
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 9 | Tier 1 | 100K to 500K | S1, S2, S4 | [Project 1](../../projects/01-lock-down-every-login.md) (primary), [Project 7](../../projects/07-control-what-vendors-reach.md) (supporting) |
+| 9 | Tier 1 | 100K to 500K | S1, S2, S4, S6 | [Project 1](../../projects/01-lock-down-every-login.md) (primary), [Project 7](../../projects/07-control-what-vendors-reach.md) (supporting) |
 
-**Business risk if absent.** Standard MFA is bypassed by modern phishing and token theft. Attackers sign in rather than break in. Drives cybersecurity, financial, and legal risk.
+**Business risk if absent.** Standard MFA is bypassed by modern phishing and token theft. Attackers sign in rather than break in, and AI agents test customer and partner logins at machine speed. Drives cybersecurity, financial, and legal risk.
 
-**Evidence to demand from IT or a vendor.** Authentication method inventory, percent of admins and remote users on phishing-resistant methods, confirmation legacy authentication is disabled, count of exception accounts.
+**Evidence to demand from IT or a vendor.** Authentication method inventory, percent of admins and remote users on phishing-resistant methods, confirmation legacy authentication is disabled, count of exception accounts. Inventory of customer, partner, and broker login surfaces with MFA, lockout, and bot defense status, and the count of external login surfaces without them.
 
-**Weight basis.** CrowdStrike 2026 reports 82 percent of detections were malware free. Microsoft Digital Defense Report 2025 states phishing-resistant MFA blocks over 99 percent of identity based attacks. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, found MFA deployments resistant to phishing correlated with 9 percent lower breach likelihood than MFA without phishing resistance, noting positive MFA adoption had by then reached 90 to 100 percent across most organizations, so the remaining differentiator is phishing resistance specifically. KnowBe4 2026 records a 31.4 percent rise in phishing evading secure email gateways, which moves the burden to authentication.
+**Weight basis.** CrowdStrike 2026 reports 82 percent of detections were malware free. Microsoft Digital Defense Report 2025 states phishing-resistant MFA blocks over 99 percent of identity based attacks. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, found MFA deployments resistant to phishing correlated with 9 percent lower breach likelihood than MFA without phishing resistance, noting positive MFA adoption had by then reached 90 to 100 percent across most organizations, so the remaining differentiator is phishing resistance specifically. KnowBe4 2026 records a 31.4 percent rise in phishing evading secure email gateways, which moves the burden to authentication. Added in v2.1: Shinhan Bank's 2026 breach of 25,729 people's records entered through a loan-broker login outside workforce scope (Herald Business, October 2026). Microsoft recorded more than 151,000 failed ARTEX-driven sign-ins against 327 accounts with no successful sign-in (Microsoft, November 25, 2026).
 
 **Crosswalk**
 
@@ -93,21 +93,21 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 ## ID3
 
-**User, service, and machine accounts, API keys, and OAuth tokens**
+**User, service, and machine accounts, API keys, app secrets, and OAuth tokens**
 
-**Business control question.** Do you regularly check who and what reaches your systems, remove access nobody needs, and refresh the digital keys linking your systems together?
+**Business control question.** Do you regularly check who and what reaches your systems, remove access nobody needs, and keep the digital keys linking your systems short-lived, out of your code, and usable only from expected places?
 
-**Technical control question.** Do you periodically review user, privileged, service, and machine access to enforce least privilege and individual accounts, and rotate and expire API keys and OAuth tokens?
+**Technical control question.** Do you periodically review user, privileged, service, and machine access to enforce least privilege and individual accounts, replace static API keys and app secrets with short-lived credentials where supported, scan code, images, and pipelines for exposed secrets, restrict service principals and app credentials to expected networks, and alert on credential additions to apps?
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 7 | Tier 2 | 25K to 100K | S4, S5 | [Project 1](../../projects/01-lock-down-every-login.md) (supporting), [Project 7](../../projects/07-control-what-vendors-reach.md) (supporting) |
+| 9 | Tier 1 | 25K to 100K | S4, S5, S6 | [Project 1](../../projects/01-lock-down-every-login.md) (supporting), [Project 7](../../projects/07-control-what-vendors-reach.md) (supporting) |
 
-**Business risk if absent.** Stale and excess access is the quiet path to insider and post departure breach, and non human identities usually sit outside the review cycle entirely. Drives cybersecurity, legal, and operational risk.
+**Business risk if absent.** Stale and excess access is the quiet path to insider and post departure breach, and non human identities usually sit outside the review cycle entirely. Drives cybersecurity, legal, and operational risk. An exposed secret turns into data access in minutes once an AI agent finds the secret.
 
-**Evidence to demand from IT or a vendor.** Access review cadence and records, shared account elimination, service and machine account inventory with rotation and expiry, OAuth grant review.
+**Evidence to demand from IT or a vendor.** Access review cadence and records, shared account elimination, service and machine account inventory with owners, rotation, and expiry, percent of workloads on short-lived credentials, secret scanning coverage across repositories, images, and pipelines, network or location restrictions on service principals, alerts on app credential additions, OAuth grant review.
 
-**Weight basis.** Varonis 2025 reports 88 percent of organizations hold stale but enabled ghost user accounts and 52 percent of employees use high risk OAuth applications. DBIR 2026 places credential abuse at 13 percent of initial access, and stolen credentials at 39 percent within the System Intrusion pattern.
+**Weight basis.** Varonis 2025 reports 88 percent of organizations hold stale but enabled ghost user accounts and 52 percent of employees use high risk OAuth applications. DBIR 2026 places credential abuse at 13 percent of initial access, and stolen credentials at 39 percent within the System Intrusion pattern. Promoted to Tier 1 in v2.1. Microsoft observed an AI agent move from a client secret on GitHub to Azure Key Vault data in five minutes (Microsoft, November 25, 2026). One stolen app secret gave unauthorized sign-ins in 173 Microsoft 365 tenants in the ConnectWise Cloud Backup compromise (Huntress, October 2026). Vectra reports VAPOR PANDA agents forging admin access with keys from a 2022 mail server export and reaching an internal network with a VPN key from a 2024 leak (Vectra, December 2, 2026).
 
 **Crosswalk**
 

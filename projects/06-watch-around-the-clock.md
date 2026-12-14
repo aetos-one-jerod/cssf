@@ -6,7 +6,7 @@ tags:
   - cssf
   - security-roadmap
   - critical-projects
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -14,19 +14,19 @@ last_reviewed: 2026-12-01
 
 | Primary CSSF controls | Supporting controls | Loss scenarios | Roadmap project |
 | --- | --- | --- | --- |
-| UP1, DV1, NW4 | ID4, DA1, PE2 | S1, S2, S4, S5 | PRJ-05, PRJ-14 |
+| UP1, DV1, NW4 | ID4, DA1, PE2 | S1, S2, S4, S5, S6 | PRJ-05, PRJ-14 |
 
 ## What you do
 
-Install protection software on every laptop, server, and phone used for work, set to stop threats, not only report them. Have a person or provider watch alerts 24 hours a day, with pre-approved authority to disconnect a compromised machine. Keep security records for at least 90 days so investigators see what happened.
+Install protection software on every laptop, server, and phone used for work, set to stop threats, not only report them. Have a person or provider watch alerts 24 hours a day, with pre-approved authority to disconnect a compromised machine. Keep security records for at least 90 days so investigators see what happened. Automate containment for high-confidence alerts so a compromised machine or account gets cut off in minutes, plant decoy accounts and keys wired to the responder, and stop servers from sending data to places they have no reason to reach.
 
 ## Why
 
-Sophos found 88% of ransomware launched outside business hours. Cases with around-the-clock monitoring found attackers in a median of 2 days, against 5 days for firms calling for help after the fact. Many firewalls keep records for only seven days by default. Marsh McLennan found the benefit of this software rises with coverage, so partial rollout leaves gaps attackers find.
+Sophos found 88% of ransomware launched outside business hours. Cases with around-the-clock monitoring found attackers in a median of 2 days, against 5 days for firms calling for help after the fact. Many firewalls keep records for only seven days by default. Marsh McLennan found the benefit of this software rises with coverage, so partial rollout leaves gaps attackers find. In 2026, AI-driven intrusions reached privileged cloud access in under three hours, and ReliaQuest measured a 6.3-hour mean time to contain without automation against as little as 3 minutes with automation.
 
 ## What your IT team calls this
 
-Endpoint detection and response (EDR) in blocking mode, managed detection and response, and log retention. The 90-day figure is a planning assumption, not a sourced standard.
+Endpoint detection and response (EDR) in blocking mode, managed detection and response, log retention, automated response playbooks, deception, and egress filtering. The 90-day figure is a planning assumption, not a sourced standard.
 
 ## CSSF controls this project closes
 
@@ -34,16 +34,16 @@ Endpoint detection and response (EDR) in blocking mode, managed detection and re
 | --- | --- | --- | --- | --- |
 | [UP1](../learn/areas/uptime.md#up1) | Primary | Around the clock detection, triage, and containment authority | 10 | Tier 1 |
 | [DV1](../learn/areas/devices.md#dv1) | Primary | Laptops, workstations, servers, mobile, remote, and BYOD devices | 9 | Tier 1 |
-| [NW4](../learn/areas/networks.md#nw4) | Primary | Security logs from network, edge, server, and cloud systems | 8 | Tier 2 |
+| [NW4](../learn/areas/networks.md#nw4) | Primary | Security logs from network, edge, server, and cloud systems, and outbound traffic from servers | 8 | Tier 2 |
 | [ID4](../learn/areas/identities.md#id4) | Supporting | Identity provider, directory, and authentication logs | 7 | Tier 2 |
 | [DA1](../learn/areas/data.md#da1) | Supporting | Backups of critical data, systems, identity services, and virtualization management | 10 | Tier 1 |
 | [PE2](../learn/areas/people.md#pe2) | Supporting | Executives, legal, communications, IT, finance, and key vendors | 8 | Tier 2 |
 
 ## Evidence to demand
 
-- **UP1.** Hours of monitoring coverage, named provider or internal rota with contractual response time, pre-delegated containment authority in writing, mean time to detect and mean time to contain over the last four incidents, out of hours escalation test result.
-- **DV1.** EDR coverage as agents deployed divided by GV3 inventory count, by device class, including contractor and BYOD devices, plus agent health and tamper protection status.
-- **NW4.** Central log platform, source coverage against GV3 inventory, retention period per source in days, firewall and edge retention setting, two sample investigations end to end.
+- **UP1.** Hours of monitoring coverage, named provider or internal rota with contractual response time, pre-delegated containment authority in writing, automated containment playbooks and the detections they act on, decoy accounts and honeytokens deployed, mean time to detect and mean time to contain in minutes over the last four incidents, quarterly out of hours escalation test result against the target.
+- **DV1.** EDR coverage as agents deployed divided by GV3 inventory count, by device class, including contractor and BYOD devices, plus agent health and tamper protection status. EDR count reconciled against network discovery, including VPN gateways, appliances, container hosts, and older Linux servers.
+- **NW4.** Central log platform, source coverage against GV3 inventory, retention period per source in days, firewall and edge retention setting, two sample investigations end to end. Outbound allow-list for production servers covering webhook, tunneling, file transfer, and unapproved AI services, and alert rules for bursts of cloud control-plane and permission-testing calls. Log storage tamper-protected and separate from the administrator accounts it records.
 
 ## Questions to ask your IT team or vendor
 
@@ -51,6 +51,7 @@ Endpoint detection and response (EDR) in blocking mode, managed detection and re
 - What percent of the inventory runs protection in blocking mode?
 - How long do firewall and identity logs stay available?
 - Which log sources are missing?
+- Which alerts isolate a machine or account automatically, and how many minutes does containment take?
 
 ## 30, 60, and 90 day plan
 
@@ -67,18 +68,21 @@ Endpoint detection and response (EDR) in blocking mode, managed detection and re
 - [ ] Set retention to at least 90 days. Treat 90 days as a planning assumption.
 - [ ] Route alerts to the around-the-clock responder.
 - [ ] Run the first unannounced out-of-hours call test.
+- [ ] Block production servers from webhook, tunneling, and file-sharing services they have no reason to reach.
 
 **Days 61 to 90**
 
 - [ ] Measure coverage, time to detect, and time to contain.
 - [ ] Tune alerts with the responder.
 - [ ] Schedule the call test every quarter.
+- [ ] Automate isolation for the highest-confidence alerts and measure time to contain in minutes.
+- [ ] Plant decoy accounts and keys, and route any use straight to the responder.
 
 ## Done when
 
 - Protection covers 100 percent of the inventory.
 - The responder meets the contracted time on every call test.
-- Mean time to contain stays under 4 hours.
+- Mean time to contain stays under 4 hours overall, and automated containment acts in minutes on high-confidence alerts.
 
 ## Common pitfalls
 

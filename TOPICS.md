@@ -4,7 +4,7 @@ Set these after you publish the repository.
 
 ## Description
 
-> The Common Sense Security Framework v2.0: 8 areas, 38 controls, a free workbook, an offline self-assessment, eight critical projects, and crosswalks to NIST CSF 2.0, ISO 27002, and CIS Controls. By Aetos One.
+> The Common Sense Security Framework v2.1: 8 areas, 38 controls, a free workbook, an offline self-assessment, eight critical projects, and crosswalks to NIST CSF 2.0, ISO 27002, and CIS Controls. By Aetos One.
 
 Website field: `https://aetosone.com`
 
@@ -46,4 +46,4 @@ Open Settings, then General, then Social preview. Upload `assets/social-preview.
 
 ## Release
 
-Create a release named `v2.0.0` from the CHANGELOG entry. Attach `tools/cssf-base-self-assessment.html` and `workbook/CSSF-v2_0.xlsx`.
+Create a release named `v2.1.0` from the CHANGELOG entry. Attach `tools/cssf-base-self-assessment.html` and `workbook/CSSF-v2_1.xlsx`.

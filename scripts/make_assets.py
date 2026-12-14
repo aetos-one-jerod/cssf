@@ -166,7 +166,7 @@ def scenarios():
             chips.append(f'<div class="link"><span class="chip {TIERCLASS[c["tier"]]}">{st["ref"]}</span><small>{kind}</small></div>')
         rows.append(f'<div class="row"><div class="lab"><b class="mono">{s["id"]}</b><span>{s["name"]}</span></div><div class="chain">{"".join(chips)}</div></div>')
     page("scenarios", 1600, 1000, f"""
-<div class="pad"><h2>Five loss scenarios, scored at the weakest link</h2>
+<div class="pad"><h2>{["Zero","One","Two","Three","Four","Five","Six","Seven","Eight"][len(D["scenarios"])]} loss scenarios, scored at the weakest link</h2>
 <p class="lead">A chain is only as closed as its worst control. Each scenario takes the minimum score of its controls, never the average.</p>
 {''.join(rows)}
 <div class="legend"><span class="chip t1">Tier 1</span><span class="chip t2">Tier 2</span><span class="chip t3">Tier 3</span><span>Reading order: weakest scenario, critical asset gap, then reported readiness.</span></div></div>""",

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Import the CSSF workbook into data/cssf-v2.json.
 
-Usage: python3 scripts/import_workbook.py workbook/CSSF-v2_0.xlsx
+Usage: python3 scripts/import_workbook.py workbook/CSSF-v2_1.xlsx
 Needs Python 3.8 or later and openpyxl (pip install openpyxl).
 
 The workbook is the source of truth for controls, weights, tiers, evidence,
@@ -13,7 +13,7 @@ import openpyxl
 
 warnings.filterwarnings("ignore")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-src = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "workbook" / "CSSF-v2_0.xlsx"
+src = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "workbook" / "CSSF-v2_1.xlsx"
 wb = openpyxl.load_workbook(src)
 extra = json.loads((ROOT / "data" / "crosswalk-iso-cis.json").read_text(encoding="utf-8"))
 
@@ -33,7 +33,7 @@ AREA_META = {
 }
 
 # controls
-full = wb["CSSF v2.0 Full"]
+full = wb["CSSF v2.1 Full"]
 cw = wb["Crosswalk"]
 rem = wb["Remediation Plan"]
 bands = {val(rem, f"A{r}"): val(rem, f"F{r}") for r in range(5, 43) if val(rem, f"A{r}")}
@@ -68,10 +68,12 @@ for c in controls:
 # scenarios
 ls = wb["Loss Scenarios"]
 scenarios, cur = [], None
-for r in range(5, 10):
+for r in range(5, 12):
+    if not (val(ls, f"A{r}")[:1] == "S" and val(ls, f"A{r}")[1:].isdigit()):
+        continue
     scenarios.append(dict(id=val(ls, f"A{r}"), name=val(ls, f"B{r}").split(". ", 1)[1], note=val(ls, f"F{r}"), chain=[]))
 by_id = {s["id"]: s for s in scenarios}
-for r in range(12, 80):
+for r in range(12, 93):
     a, b = val(ls, f"A{r}"), val(ls, f"B{r}")
     if len(a) > 3 and a[0] == "S" and a[1].isdigit() and a[2] == ".":
         cur = by_id[a[:2]]
@@ -101,7 +103,7 @@ ot_controls = [dict(ref=val(ot, f"A{r}"), weight=int(ot[f"B{r}"].value), tier=va
 
 # sources, validation, weight notes
 so = wb["Sources & Methodology"]
-sources = [dict(source=val(so, f"A{r}"), findings=val(so, f"B{r}")) for r in range(5, 29) if val(so, f"A{r}")]
+sources = [dict(source=val(so, f"A{r}"), findings=val(so, f"B{r}")) for r in range(5, 38) if val(so, f"A{r}")]
 vm = wb["Validation Method"]
 validation = [dict(test=val(vm, f"A{r}"), method=val(vm, f"B{r}"), metric=val(vm, f"C{r}"), reporting_rule=val(vm, f"D{r}")) for r in range(5, 8)]
 wd = wb["Weight Derivation"]
@@ -116,9 +118,9 @@ def first_text(ws, r):
 weight_notes = [dict(topic=val(wd, f"A{r}"), text=first_text(wd, r)) for r in range(44, 51) if val(wd, f"A{r}")]
 
 data = dict(
-    meta=dict(name="Common Sense Security Framework", abbreviation="CSSF", version="2.0",
-              release="Revised release of v2.0, reconciled with the Govern area", site="https://commonsenseframework.org/",
-              maintainer="Aetos One", maintainer_url="https://aetosone.com/", last_reviewed="2026-12-01",
+    meta=dict(name="Common Sense Security Framework", abbreviation="CSSF", version="2.1",
+              release="Version 2.1, reconciled with the Govern area and tested against ARTEX agentic attacks", site="https://commonsenseframework.org/",
+              maintainer="Aetos One", maintainer_url="https://aetosone.com/", last_reviewed="2026-12-14",
               control_count=len(controls), area_count=len(areas)),
     areas=areas, controls=controls, scenarios=scenarios,
     scoring=dict(verification=verification, control_tiers=control_tiers, floor_rules=floor_rules, floor_cap=0.6),

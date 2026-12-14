@@ -212,7 +212,7 @@
     "Vulnerability disclosure policy",
     "End-of-life retirement plan"
    ],
-   "success_metrics": "KEV full remediation above 90 percent within SLA. Median days to KEV remediation under 14 for internet facing.",
+   "success_metrics": "KEV full remediation above 90 percent within SLA. Internet-facing KEV or public-exploit flaws fixed or virtually patched within 48 hours. Median days to KEV remediation under 14 elsewhere. Authorization test of every public application and API inside 12 months.",
    "owner_role": "IT operations lead",
    "dependencies": [
     "PRJ-06"

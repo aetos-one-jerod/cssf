@@ -6,7 +6,7 @@ tags:
   - cssf
   - metrics
   - governance
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -20,7 +20,7 @@ A static annual questionnaire is a lagging indicator by design. The indicators b
 | --- | --- | --- |
 | Full assessment | Annual | All 38 controls, with evidence review. Sets the baseline. |
 | Leading indicator refresh | Quarterly | The indicator table below. Trend matters more than level. |
-| Tier 1 control check | Monthly | Ten controls only. Coverage and verification status. |
+| Tier 1 control check | Monthly | Twelve controls only. Coverage and verification status. |
 | External attack surface scan | Quarterly | Feeds NW1. Report the delta against the prior scan, not the total. |
 | Board or sponsor reporting | Quarterly | Reported readiness, critical asset gap, weakest scenario, and the Tier 1 failing count. |
 | Scenario re-scoring | Semi-annual | Or immediately after any material change to vendors, architecture, or the critical process list. |
@@ -31,7 +31,7 @@ A static annual questionnaire is a lagging indicator by design. The indicators b
 | --- | --- | --- | --- | --- | --- |
 | EDR coverage | DV1 | Agents deployed divided by GV3 inventory count | Monthly | 100 percent | Security operations |
 | KEV full remediation rate | DV2 | Percent of CISA KEV items fully remediated | Monthly | Above 90 percent within SLA | IT operations |
-| Median days to full KEV remediation | DV2 | Scanner survival curve | Monthly | Under 14 days for internet facing | IT operations |
+| Median days to full KEV remediation | DV2 | Scanner survival curve | Monthly | 48 hours for internet facing KEV or public exploit, under 14 days median otherwise | IT operations |
 | Phishing-resistant enrollment | ID1 | Percent of admins and remote users on FIDO2 or certificate auth | Monthly | 100 percent of admins | Identity owner |
 | Standing privileged accounts | ID2 | Count of accounts with standing admin | Monthly | Trending to zero | Identity owner |
 | Mean time to detect | UP1 | Detection timestamp minus first attacker action | Per incident | Under 24 hours | Detection provider |

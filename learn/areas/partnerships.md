@@ -1,5 +1,5 @@
 ---
-title: "CSSF v2.0 area: Protect Your Partnerships"
+title: "CSSF v2.1 area: Protect Your Partnerships"
 slug: partnerships
 category: learn/areas
 tags:
@@ -7,7 +7,7 @@ tags:
   - cybersecurity
   - security-controls
   - partnerships
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -20,7 +20,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 | Ref | What the control covers | Weight | Tier | Loss scenarios |
 | --- | --- | --- | --- | --- |
 | [PA1](#pa1) | Vendors, SaaS platforms, managed providers, and development partners | 9 | Tier 1 | S3 |
-| [PA2](#pa2) | Vendor access to your systems, data, and accounts | 8 | Tier 2 | S3 |
+| [PA2](#pa2) | Vendor access to your systems, data, and accounts, including backup and management apps | 8 | Tier 2 | S3 |
 | [PA3](#pa3) | On-site vendors, contractors, building systems, and OT | 4 | Tier 3 | None |
 | [PA4](#pa4) | Vendor concentration and single points of failure | 8 | Tier 2 | S3 |
 | [PA5](#pa5) | Contractual notification, restoration, and audit terms | 7 | Tier 2 | S3 |
@@ -65,11 +65,11 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 ## PA2
 
-**Vendor access to your systems, data, and accounts**
+**Vendor access to your systems, data, and accounts, including backup and management apps**
 
-**Business control question.** Do vendors get only the access they need to your systems, with strong login security, and is the access removed the moment the engagement ends?
+**Business control question.** Do vendors and the apps they run get only the access they need to your systems, with strong login security, and is the access removed the moment the engagement ends?
 
-**Technical control question.** Do you govern and least-privilege the access vendors and providers hold to your systems, data, and cloud accounts, require phishing-resistant authentication on those accounts, and remove access promptly when an engagement ends?
+**Technical control question.** Do you govern and least-privilege the access vendors and providers hold to your systems, data, and cloud accounts, require phishing-resistant authentication on those accounts, remove access promptly when an engagement ends, and treat backup, remote management, and other SaaS apps holding tenant-wide permissions as privileged identities, removing dormant consents?
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
@@ -77,9 +77,9 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 **Business risk if absent.** Vendor accounts and integrations are a standing path in, and lingering access after an engagement ends is a breach waiting for a schedule. Drives operational, cybersecurity, and legal risk.
 
-**Evidence to demand from IT or a vendor.** Vendor access inventory, least privilege scoping per vendor, authentication method on vendor accounts, access expiry dates, offboarding records with dates, OAuth and SaaS-to-SaaS integration review.
+**Evidence to demand from IT or a vendor.** Vendor access inventory, least privilege scoping per vendor, authentication method on vendor accounts, access expiry dates, offboarding records with dates, OAuth and SaaS-to-SaaS integration review. Consent scopes for every backup and management app, dormant consent removal records, and sign-in alerts for vendor apps from unexpected networks.
 
-**Weight basis.** CrowdStrike 2026 attributes 35 percent of cloud incidents to valid account abuse. Varonis 2025 reports 52 percent of employees use high risk OAuth applications, the same integration path vendors use.
+**Weight basis.** CrowdStrike 2026 attributes 35 percent of cloud incidents to valid account abuse. Varonis 2025 reports 52 percent of employees use high risk OAuth applications, the same integration path vendors use. Added in v2.1: the ConnectWise Cloud Backup compromise used the backup app's own pre-granted Microsoft 365 access, and ConnectWise told partners to check tenants with old or dormant connections (eSecurity Planet, October 19, 2026).
 
 **Crosswalk**
 

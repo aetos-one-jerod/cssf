@@ -1,5 +1,5 @@
 ---
-title: "CSSF v2.0 area: Govern Your Risk"
+title: "CSSF v2.1 area: Govern Your Risk"
 slug: govern
 category: learn/areas
 tags:
@@ -7,7 +7,7 @@ tags:
   - cybersecurity
   - security-controls
   - govern
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -21,7 +21,7 @@ This area holds 4 controls. Each control pairs a business question for executive
 | --- | --- | --- | --- | --- |
 | [GV1](#gv1) | Executive accountability, decision rights, and reporting cadence for cyber risk | 6 | Tier 3 | None |
 | [GV2](#gv2) | Risk appetite, business impact tiering, and downtime tolerance | 8 | Tier 2 | S5 |
-| [GV3](#gv3) | Single authoritative inventory of hardware, software, cloud, SaaS, data stores, and identities | 9 | Tier 1 | None |
+| [GV3](#gv3) | Single authoritative inventory of hardware, software, cloud, SaaS, data stores, and identities | 9 | Tier 1 | S6 |
 | [GV4](#gv4) | Cyber insurance, sublimits, waiting periods, contingent business interruption, and retainers | 7 | Tier 2 | S2, S3 |
 
 ## GV1
@@ -100,7 +100,7 @@ Mapping notes: CIS Controls v8.1 has no business impact analysis safeguard. Mapp
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 9 | Tier 1 | 100K to 500K | None | [Project 4](../../projects/04-know-what-the-internet-sees.md) (supporting) |
+| 9 | Tier 1 | 100K to 500K | S6 | [Project 4](../../projects/04-know-what-the-internet-sees.md) (supporting) |
 
 **Business risk if absent.** Every other control scores against a denominator. Without an inventory, coverage percentages are guesses. Drives cybersecurity and operational risk.
 

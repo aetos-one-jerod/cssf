@@ -54,9 +54,9 @@
    "number": 1,
    "title": "Lock down every login",
    "full_title": "1. Lock down every login",
-   "what_you_do": "Require a sign-in method fake websites fail to steal, such as a physical security key or a passkey on a company phone. Remove permanent administrator rights from everyday accounts, and grant elevated access only for the task at hand. Require your help desk or IT provider to verify a caller's identity before resetting a password.",
-   "why": "Most attacks today start with a stolen login, not broken software. Sophos found compromised logins behind 67% of the incidents investigated in 2025. Once inside, attackers took control of the system governing every account in a median of 3.4 hours.",
-   "it_calls_this": "Phishing-resistant MFA (FIDO2 or passkeys) and privileged access management.",
+   "what_you_do": "Require a sign-in method fake websites fail to steal, such as a physical security key or a passkey on a company phone. Remove permanent administrator rights from everyday accounts, and grant elevated access only for the task at hand. Require your help desk or IT provider to verify a caller's identity before resetting a password. Give the logins you offer customers, partners, and brokers MFA, lockout, and protection against automated guessing. Keep the digital keys linking your systems out of your code, short-lived, and usable only from expected places.",
+   "why": "Most attacks today start with a stolen login, not broken software. Sophos found compromised logins behind 67% of the incidents investigated in 2025. Once inside, attackers took control of the system governing every account in a median of 3.4 hours. In 2026, an AI-driven attack on Shinhan Bank entered through a loan-broker login and exposed 25,729 people's records, and one stolen app key opened 173 Microsoft 365 tenants in the ConnectWise Cloud Backup compromise.",
+   "it_calls_this": "Phishing-resistant MFA (FIDO2 or passkeys) and privileged access management. Also customer identity protection and secrets management.",
    "slug": "01-lock-down-every-login",
    "short": "Lock down every login",
    "controls_primary": [
@@ -81,32 +81,38 @@
    "plan_60": [
     "Extend phishing-resistant sign-in to remote access, email, finance, and HR applications.",
     "Remove standing admin rights from everyday accounts.",
-    "Start just-in-time elevation for server and cloud administrators."
+    "Start just-in-time elevation for server and cloud administrators.",
+    "List every customer, partner, and broker login. Add MFA, lockout, and bot defense to each."
    ],
    "plan_90": [
     "Move the remaining cloud and SaaS applications to phishing-resistant sign-in.",
     "Disable legacy authentication.",
     "Run the first quarterly access review. Cover service accounts, machine identities, vendors, and AI agents.",
-    "Record every exception with an owner and an end date."
+    "Record every exception with an owner and an end date.",
+    "Scan code, images, and pipelines for exposed keys. Move high-value app keys to short-lived credentials limited to expected networks."
    ],
    "ask": [
     "What percent of administrators and remote users sign in with a phishing-resistant method today?",
     "How many accounts hold standing administrator rights?",
     "Is legacy authentication off for every application?",
     "Who approves a help desk password or MFA reset, and how does the help desk verify the caller?",
-    "How many exception accounts exist, and who owns each?"
+    "How many exception accounts exist, and who owns each?",
+    "Which logins do we offer customers, partners, or brokers, and which lack MFA or lockout?",
+    "Where do app keys and secrets live, and would we know if one leaked to a public code site?"
    ],
    "pitfalls": [
     "Counting any MFA as done. Text messages and push approvals fail against modern phishing.",
     "Leaving a weak fallback method for administrators.",
     "Exempting executives.",
-    "Letting the help desk reset process bypass the strong sign-in."
+    "Letting the help desk reset process bypass the strong sign-in.",
+    "Protecting employee logins and forgetting the portals built for partners and customers."
    ],
    "done": [
     "100 percent of administrators use phishing-resistant sign-in.",
     "Standing privileged accounts trend to zero.",
     "Legacy authentication is off.",
-    "The help desk verifies every caller before a reset."
+    "The help desk verifies every caller before a reset.",
+    "Every customer, partner, and broker login has MFA, lockout, and bot defense."
    ]
   },
   {
@@ -169,8 +175,8 @@
    "number": 3,
    "title": "Fix the flaws attackers use right now",
    "full_title": "3. Fix the flaws attackers use right now",
-   "what_you_do": "Install security updates on a fixed schedule, starting with flaws criminals already use in active attacks. Set every computer and server to a published secure configuration, and check for changes from the standard.",
-   "why": "Exploiting known software flaws is now the top way attackers break in, at 31% of breaches in the 2026 Verizon Data Breach Investigations Report. The same report found only 26% of actively exploited flaws on the federal government's watch list were fully fixed in 2025.",
+   "what_you_do": "Install security updates on a fixed schedule, starting with flaws criminals already use in active attacks. Set every computer and server to a published secure configuration, and check for changes from the standard. Fix or shield internet-facing flaws attackers already exploit within 48 hours.",
+   "why": "Exploiting known software flaws is now the top way attackers break in, at 31% of breaches in the 2026 Verizon Data Breach Investigations Report. The same report found only 26% of actively exploited flaws on the federal government's watch list were fully fixed in 2025. CrowdStrike found 88% of exploitation of flaws with public attack code came within 48 hours of the code's release in the first half of 2026.",
    "it_calls_this": "Patching against the CISA Known Exploited Vulnerabilities catalog, a free federal list, and hardening to CIS Benchmarks, a free set of configuration standards.",
    "slug": "03-fix-the-flaws-attackers-use",
    "short": "Fix the flaws attackers use now",
@@ -192,7 +198,7 @@
    ],
    "first_30": [
     "Match the CISA Known Exploited Vulnerabilities catalog against your asset list.",
-    "Set a written patch window. Put the shortest window on internet-facing systems with KEV matches.",
+    "Set a written patch window. Internet-facing systems with a KEV match or public attack code get 48 hours to a fix or a virtual patch.",
     "Name one owner for each platform: endpoints, servers, network gear, cloud, applications.",
     "Pick the CIS Benchmark for each platform."
    ],
@@ -209,7 +215,7 @@
    "ask": [
     "What is the written window for KEV items?",
     "What percent of KEV items did we fully remediate last quarter?",
-    "How many days does a fix take at the median for internet-facing systems?",
+    "What percent of internet-facing KEV or public-exploit flaws got a fix or virtual patch inside 48 hours?",
     "Which systems have no hardening baseline?",
     "Who reviews drift, and how often?"
    ],
@@ -221,7 +227,7 @@
    ],
    "done": [
     "KEV items reach full remediation above 90 percent inside the window.",
-    "Median fix time on internet-facing systems stays under 14 days.",
+    "Internet-facing KEV or public-exploit flaws get a fix or virtual patch inside 48 hours, and median fix time elsewhere stays under 14 days.",
     "Every platform has a baseline and a drift report."
    ]
   },
@@ -229,13 +235,14 @@
    "number": 4,
    "title": "Know what the internet sees of your business",
    "full_title": "4. Know what the internet sees of your business",
-   "what_you_do": "Run a scan from outside your network to list every system reachable from the internet. Close anything without a business reason to be exposed. Replace firewalls, remote access gear, and routers no longer supported by the maker.",
-   "why": "VulnCheck attributes 42.5% of flaws exploited in 2025 to network equipment past or near the end of manufacturer support. GreyNoise measures the gap between public disclosure of a flaw and attacks on internet-facing equipment in hours, not weeks.",
-   "it_calls_this": "External attack surface scanning and retirement of end-of-life edge devices.",
+   "what_you_do": "Run a scan from outside your network to list every system reachable from the internet. Close anything without a business reason to be exposed. Replace firewalls, remote access gear, and routers no longer supported by the maker. Test every public application and API, including partner, broker, employee, and test systems, for flaws letting outsiders read other people's records, and limit how fast and how much data anyone pulls out.",
+   "why": "VulnCheck attributes 42.5% of flaws exploited in 2025 to network equipment past or near the end of manufacturer support. GreyNoise measures the gap between public disclosure of a flaw and attacks on internet-facing equipment in hours, not weeks. In 2026, AI agents took personal data on about 67,000 people from Korean financial firms through loan-broker, employee, and sales-support portals, while core banking held.",
+   "it_calls_this": "External attack surface scanning and retirement of end-of-life edge devices, plus application authorization testing and API abuse controls.",
    "slug": "04-know-what-the-internet-sees",
    "short": "Know what the internet sees of your business",
    "controls_primary": [
     "NW1",
+    "NW5",
     "DV4"
    ],
    "controls_supporting": [
@@ -253,11 +260,14 @@
    "first_30": [
     "Run an external scan of every public address and domain you own.",
     "Reconcile the scan against your inventory. Name an owner and a reason for every exposed system.",
-    "Close remote desktop and management interfaces open to the internet."
+    "Close remote desktop and management interfaces open to the internet.",
+    "List every public application and API, including partner, broker, employee mobile, and test systems."
    ],
    "plan_60": [
     "Replace or isolate firewalls, remote access gear, and routers past manufacturer support.",
-    "Schedule replacement for gear near end of support."
+    "Schedule replacement for gear near end of support.",
+    "Test each public application for authorization flaws: one user reading another user's records, logins bypassed, APIs answering with no login.",
+    "Put rate limits and records-per-session alerts on login, search, and record pages."
    ],
    "plan_90": [
     "Repeat the scan. Report the change against the prior scan.",
@@ -268,18 +278,22 @@
     "When was the last external scan, and who ran the scan?",
     "How many exposed services have no owner?",
     "Which firewalls, VPN appliances, and routers are past or near end of support?",
-    "Does any management interface answer on the public internet?"
+    "Does any management interface answer on the public internet?",
+    "Which public applications had an authorization test in the last 12 months?",
+    "How many records does one session pull before anyone gets an alert?"
    ],
    "pitfalls": [
     "Scanning only the address ranges you remember.",
     "Skipping cloud and SaaS subdomains.",
     "Reporting the total instead of the change.",
-    "Leaving an unsupported device in place because the device still works."
+    "Leaving an unsupported device in place because the device still works.",
+    "Treating a clean vulnerability scan as proof an application checks who sees what."
    ],
    "done": [
     "Every exposed system has an owner and a reason.",
     "No unsupported edge device faces the internet.",
-    "A quarterly scan reports the delta."
+    "A quarterly scan reports the delta.",
+    "Every public application and API passed an authorization test inside 12 months and carries rate limits."
    ]
   },
   {
@@ -345,9 +359,9 @@
    "number": 6,
    "title": "Watch for attacks around the clock",
    "full_title": "6. Watch for attacks around the clock",
-   "what_you_do": "Install protection software on every laptop, server, and phone used for work, set to stop threats, not only report them. Have a person or provider watch alerts 24 hours a day, with pre-approved authority to disconnect a compromised machine. Keep security records for at least 90 days so investigators see what happened.",
-   "why": "Sophos found 88% of ransomware launched outside business hours. Cases with around-the-clock monitoring found attackers in a median of 2 days, against 5 days for firms calling for help after the fact. Many firewalls keep records for only seven days by default. Marsh McLennan found the benefit of this software rises with coverage, so partial rollout leaves gaps attackers find.",
-   "it_calls_this": "Endpoint detection and response (EDR) in blocking mode, managed detection and response, and log retention. The 90-day figure is a planning assumption, not a sourced standard.",
+   "what_you_do": "Install protection software on every laptop, server, and phone used for work, set to stop threats, not only report them. Have a person or provider watch alerts 24 hours a day, with pre-approved authority to disconnect a compromised machine. Keep security records for at least 90 days so investigators see what happened. Automate containment for high-confidence alerts so a compromised machine or account gets cut off in minutes, plant decoy accounts and keys wired to the responder, and stop servers from sending data to places they have no reason to reach.",
+   "why": "Sophos found 88% of ransomware launched outside business hours. Cases with around-the-clock monitoring found attackers in a median of 2 days, against 5 days for firms calling for help after the fact. Many firewalls keep records for only seven days by default. Marsh McLennan found the benefit of this software rises with coverage, so partial rollout leaves gaps attackers find. In 2026, AI-driven intrusions reached privileged cloud access in under three hours, and ReliaQuest measured a 6.3-hour mean time to contain without automation against as little as 3 minutes with automation.",
+   "it_calls_this": "Endpoint detection and response (EDR) in blocking mode, managed detection and response, log retention, automated response playbooks, deception, and egress filtering. The 90-day figure is a planning assumption, not a sourced standard.",
    "slug": "06-watch-around-the-clock",
    "short": "Watch for attacks around the clock",
    "controls_primary": [
@@ -377,18 +391,22 @@
     "Send logs from identity, firewall, servers, and cloud to one place.",
     "Set retention to at least 90 days. Treat 90 days as a planning assumption.",
     "Route alerts to the around-the-clock responder.",
-    "Run the first unannounced out-of-hours call test."
+    "Run the first unannounced out-of-hours call test.",
+    "Block production servers from webhook, tunneling, and file-sharing services they have no reason to reach."
    ],
    "plan_90": [
     "Measure coverage, time to detect, and time to contain.",
     "Tune alerts with the responder.",
-    "Schedule the call test every quarter."
+    "Schedule the call test every quarter.",
+    "Automate isolation for the highest-confidence alerts and measure time to contain in minutes.",
+    "Plant decoy accounts and keys, and route any use straight to the responder."
    ],
    "ask": [
     "Who answers an alert at 2 a.m. on a Sunday, and does the responder hold authority to isolate a host alone?",
     "What percent of the inventory runs protection in blocking mode?",
     "How long do firewall and identity logs stay available?",
-    "Which log sources are missing?"
+    "Which log sources are missing?",
+    "Which alerts isolate a machine or account automatically, and how many minutes does containment take?"
    ],
    "pitfalls": [
     "Running protection in detect-only mode.",
@@ -399,15 +417,15 @@
    "done": [
     "Protection covers 100 percent of the inventory.",
     "The responder meets the contracted time on every call test.",
-    "Mean time to contain stays under 4 hours."
+    "Mean time to contain stays under 4 hours overall, and automated containment acts in minutes on high-confidence alerts."
    ]
   },
   {
    "number": 7,
    "title": "Control what your vendors reach",
    "full_title": "7. Control what your vendors reach",
-   "what_you_do": "List every outside company with access to your systems, including your IT provider, software vendors, and consultants. Give each one access only to what the job requires. Require the same strong sign-in as Project 1. Remove access the day the work ends, and review the list on a set schedule.",
-   "why": "The 2026 Verizon report found an outside company involved in 55% of breaches at organizations under 1,000 employees. The same report found only 23% of those outside companies fully fixed weak or missing MFA on their cloud accounts. Your vendors' security gaps become your gaps.",
+   "what_you_do": "List every outside company with access to your systems, including your IT provider, software vendors, and consultants. Give each one access only to what the job requires. Require the same strong sign-in as Project 1. Remove access the day the work ends, and review the list on a set schedule. Treat backup and management apps holding company-wide access to email and files as privileged accounts, and remove old app connections nobody uses.",
+   "why": "The 2026 Verizon report found an outside company involved in 55% of breaches at organizations under 1,000 employees. The same report found only 23% of those outside companies fully fixed weak or missing MFA on their cloud accounts. Your vendors' security gaps become your gaps. In October 2026, attackers used the ConnectWise Cloud Backup app's own access to sign in to 173 Microsoft 365 tenants, and the backup service went offline for days.",
    "it_calls_this": "Third-party access management and least privilege.",
    "slug": "07-control-what-vendors-reach",
    "short": "Control what your vendors reach",
@@ -436,7 +454,8 @@
    "plan_60": [
     "Cut each vendor to the access the job requires.",
     "Require phishing-resistant sign-in for vendor accounts.",
-    "Add contract terms: breach notice in hours, restoration commitments, and audit rights."
+    "Add contract terms: breach notice in hours, restoration commitments, and audit rights.",
+    "Review the permissions every backup and management app holds. Remove dormant app connections."
    ],
    "plan_90": [
     "Remove vendor access on the day work ends.",
@@ -447,7 +466,8 @@
     "Which vendors reach production systems or sensitive data?",
     "Which vendor accounts hold standing administrator rights?",
     "Which vendors lack strong sign-in on their cloud accounts?",
-    "How fast must each critical vendor tell us about a breach?"
+    "How fast must each critical vendor tell us about a breach?",
+    "Which vendor apps hold company-wide access to our email, files, or directory, and who reviews the list?"
    ],
    "pitfalls": [
     "Sharing one vendor account across a team.",
@@ -458,7 +478,8 @@
    "done": [
     "Every Tier 1 vendor sits under continuous monitoring.",
     "Vendor access ends with the contract.",
-    "Vendor single points of failure without a fallback trend to zero."
+    "Vendor single points of failure without a fallback trend to zero.",
+    "Every backup and management app holds only the permissions the job requires, with no dormant connections."
    ]
   },
   {

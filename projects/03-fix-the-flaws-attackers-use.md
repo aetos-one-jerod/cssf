@@ -6,7 +6,7 @@ tags:
   - cssf
   - security-roadmap
   - critical-projects
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -14,15 +14,15 @@ last_reviewed: 2026-12-01
 
 | Primary CSSF controls | Supporting controls | Loss scenarios | Roadmap project |
 | --- | --- | --- | --- |
-| DV2, DV3 | DV4, DV5, NW5 | S1, S3, S4 | PRJ-03, PRJ-09 |
+| DV2, DV3 | DV4, DV5, NW5 | S1, S3, S4, S6 | PRJ-03, PRJ-09 |
 
 ## What you do
 
-Install security updates on a fixed schedule, starting with flaws criminals already use in active attacks. Set every computer and server to a published secure configuration, and check for changes from the standard.
+Install security updates on a fixed schedule, starting with flaws criminals already use in active attacks. Set every computer and server to a published secure configuration, and check for changes from the standard. Fix or shield internet-facing flaws attackers already exploit within 48 hours.
 
 ## Why
 
-Exploiting known software flaws is now the top way attackers break in, at 31% of breaches in the 2026 Verizon Data Breach Investigations Report. The same report found only 26% of actively exploited flaws on the federal government's watch list were fully fixed in 2025.
+Exploiting known software flaws is now the top way attackers break in, at 31% of breaches in the 2026 Verizon Data Breach Investigations Report. The same report found only 26% of actively exploited flaws on the federal government's watch list were fully fixed in 2025. CrowdStrike found 88% of exploitation of flaws with public attack code came within 48 hours of the code's release in the first half of 2026.
 
 ## What your IT team calls this
 
@@ -35,19 +35,19 @@ Patching against the CISA Known Exploited Vulnerabilities catalog, a free federa
 | [DV2](../learn/areas/devices.md#dv2) | Primary | Operating systems, applications, and server and cloud workloads | 9 | Tier 1 |
 | [DV3](../learn/areas/devices.md#dv3) | Primary | Server, workload, cloud, and identity system configuration | 7 | Tier 2 |
 | [DV4](../learn/areas/devices.md#dv4) | Supporting | End of life operating systems, applications, and edge hardware | 7 | Tier 2 |
-| [DV5](../learn/areas/devices.md#dv5) | Supporting | Change, release, and third-party agent and firmware updates | 6 | Tier 3 |
-| [NW5](../learn/areas/networks.md#nw5) | Supporting | Internet facing and business critical applications, SaaS, and APIs | 7 | Tier 2 |
+| [DV5](../learn/areas/devices.md#dv5) | Supporting | Change, release, third-party agent and firmware updates, and your own build pipelines and customer-facing pages | 6 | Tier 3 |
+| [NW5](../learn/areas/networks.md#nw5) | Supporting | Internet facing and business critical applications, SaaS, APIs, and partner, customer, and employee portals | 9 | Tier 1 |
 
 ## Evidence to demand
 
-- **DV2.** Percent of KEV entries fully remediated, median days to full remediation, count of partially remediated CVEs, patch SLA by severity, cloud workload scan coverage.
+- **DV2.** Percent of KEV entries fully remediated, median days to full remediation, count of partially remediated CVEs, patch SLA by severity, cloud workload scan coverage. Percent of internet-facing KEV or public-exploit flaws fixed or virtually patched within 48 hours.
 - **DV3.** Baseline standard in use, CIS-CAT or OpenSCAP scores by system class, drift detection results and mean time to correct, cloud security posture findings.
 
 ## Questions to ask your IT team or vendor
 
 - What is the written window for KEV items?
 - What percent of KEV items did we fully remediate last quarter?
-- How many days does a fix take at the median for internet-facing systems?
+- What percent of internet-facing KEV or public-exploit flaws got a fix or virtual patch inside 48 hours?
 - Which systems have no hardening baseline?
 - Who reviews drift, and how often?
 
@@ -56,7 +56,7 @@ Patching against the CISA Known Exploited Vulnerabilities catalog, a free federa
 **Days 1 to 30**
 
 - [ ] Match the CISA Known Exploited Vulnerabilities catalog against your asset list.
-- [ ] Set a written patch window. Put the shortest window on internet-facing systems with KEV matches.
+- [ ] Set a written patch window. Internet-facing systems with a KEV match or public attack code get 48 hours to a fix or a virtual patch.
 - [ ] Name one owner for each platform: endpoints, servers, network gear, cloud, applications.
 - [ ] Pick the CIS Benchmark for each platform.
 
@@ -75,7 +75,7 @@ Patching against the CISA Known Exploited Vulnerabilities catalog, a free federa
 ## Done when
 
 - KEV items reach full remediation above 90 percent inside the window.
-- Median fix time on internet-facing systems stays under 14 days.
+- Internet-facing KEV or public-exploit flaws get a fix or virtual patch inside 48 hours, and median fix time elsewhere stays under 14 days.
 - Every platform has a baseline and a drift report.
 
 ## Common pitfalls
@@ -105,7 +105,7 @@ Estimates come from the NIST CSF 2.0 CSSF roadmap for a reference organization. 
 - Vulnerability disclosure policy
 - End-of-life retirement plan
 
-**Success metrics.** KEV full remediation above 90 percent within SLA. Median days to KEV remediation under 14 for internet facing.
+**Success metrics.** KEV full remediation above 90 percent within SLA. Internet-facing KEV or public-exploit flaws fixed or virtually patched within 48 hours. Median days to KEV remediation under 14 elsewhere. Authorization test of every public application and API inside 12 months.
 
 | Owner role | Phase | Months | Dependencies | Cost band | Implementation | Annual run | Three-year | Internal hours | Confidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

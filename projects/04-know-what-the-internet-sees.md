@@ -6,7 +6,7 @@ tags:
   - cssf
   - security-roadmap
   - critical-projects
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -14,25 +14,26 @@ last_reviewed: 2026-12-01
 
 | Primary CSSF controls | Supporting controls | Loss scenarios | Roadmap project |
 | --- | --- | --- | --- |
-| NW1, DV4 | GV3, NW3, DV2 | S1 | PRJ-03, PRJ-06 |
+| NW1, NW5, DV4 | GV3, NW3, DV2 | S1, S6 | PRJ-03, PRJ-06 |
 
 ## What you do
 
-Run a scan from outside your network to list every system reachable from the internet. Close anything without a business reason to be exposed. Replace firewalls, remote access gear, and routers no longer supported by the maker.
+Run a scan from outside your network to list every system reachable from the internet. Close anything without a business reason to be exposed. Replace firewalls, remote access gear, and routers no longer supported by the maker. Test every public application and API, including partner, broker, employee, and test systems, for flaws letting outsiders read other people's records, and limit how fast and how much data anyone pulls out.
 
 ## Why
 
-VulnCheck attributes 42.5% of flaws exploited in 2025 to network equipment past or near the end of manufacturer support. GreyNoise measures the gap between public disclosure of a flaw and attacks on internet-facing equipment in hours, not weeks.
+VulnCheck attributes 42.5% of flaws exploited in 2025 to network equipment past or near the end of manufacturer support. GreyNoise measures the gap between public disclosure of a flaw and attacks on internet-facing equipment in hours, not weeks. In 2026, AI agents took personal data on about 67,000 people from Korean financial firms through loan-broker, employee, and sales-support portals, while core banking held.
 
 ## What your IT team calls this
 
-External attack surface scanning and retirement of end-of-life edge devices.
+External attack surface scanning and retirement of end-of-life edge devices, plus application authorization testing and API abuse controls.
 
 ## CSSF controls this project closes
 
 | Ref | Role | What the control covers | Weight | Tier |
 | --- | --- | --- | --- | --- |
 | [NW1](../learn/areas/networks.md#nw1) | Primary | Internet facing systems, edge devices, and remote management interfaces | 9 | Tier 1 |
+| [NW5](../learn/areas/networks.md#nw5) | Primary | Internet facing and business critical applications, SaaS, APIs, and partner, customer, and employee portals | 9 | Tier 1 |
 | [DV4](../learn/areas/devices.md#dv4) | Primary | End of life operating systems, applications, and edge hardware | 7 | Tier 2 |
 | [GV3](../learn/areas/govern.md#gv3) | Supporting | Single authoritative inventory of hardware, software, cloud, SaaS, data stores, and identities | 9 | Tier 1 |
 | [NW3](../learn/areas/networks.md#nw3) | Supporting | Wired, wireless, cloud, remote, guest, vendor, and OT traffic | 7 | Tier 2 |
@@ -41,6 +42,7 @@ External attack surface scanning and retirement of end-of-life edge devices.
 ## Evidence to demand
 
 - **NW1.** External attack surface scan output dated within 90 days, delta count against the prior scan, exposed service list with owner and justification, confirmation RDP and management ports are closed or gated.
+- **NW5.** Inventory of every internet-facing application and API reconciled to GV3, including partner, broker, employee mobile, sales-support, and pre-production systems, authenticated authorization testing results within 12 months covering IDOR, authentication bypass, and missing API authentication, rate limits and records-per-session alerts on login, search, and record endpoints, response field minimization, generic error messages to unauthenticated users, secret scan of shipped JavaScript, application scan reports, authenticated testing coverage, remediation SLAs by severity, secure development standard.
 - **DV4.** Inventory with support end dates, retirement schedule with budget attached, isolation controls for anything past end of life, count of end of life systems reachable from the internet.
 
 ## Questions to ask your IT team or vendor
@@ -49,6 +51,8 @@ External attack surface scanning and retirement of end-of-life edge devices.
 - How many exposed services have no owner?
 - Which firewalls, VPN appliances, and routers are past or near end of support?
 - Does any management interface answer on the public internet?
+- Which public applications had an authorization test in the last 12 months?
+- How many records does one session pull before anyone gets an alert?
 
 ## 30, 60, and 90 day plan
 
@@ -57,11 +61,14 @@ External attack surface scanning and retirement of end-of-life edge devices.
 - [ ] Run an external scan of every public address and domain you own.
 - [ ] Reconcile the scan against your inventory. Name an owner and a reason for every exposed system.
 - [ ] Close remote desktop and management interfaces open to the internet.
+- [ ] List every public application and API, including partner, broker, employee mobile, and test systems.
 
 **Days 31 to 60**
 
 - [ ] Replace or isolate firewalls, remote access gear, and routers past manufacturer support.
 - [ ] Schedule replacement for gear near end of support.
+- [ ] Test each public application for authorization flaws: one user reading another user's records, logins bypassed, APIs answering with no login.
+- [ ] Put rate limits and records-per-session alerts on login, search, and record pages.
 
 **Days 61 to 90**
 
@@ -74,6 +81,7 @@ External attack surface scanning and retirement of end-of-life edge devices.
 - Every exposed system has an owner and a reason.
 - No unsupported edge device faces the internet.
 - A quarterly scan reports the delta.
+- Every public application and API passed an authorization test inside 12 months and carries rate limits.
 
 ## Common pitfalls
 
@@ -81,6 +89,7 @@ External attack surface scanning and retirement of end-of-life edge devices.
 - Skipping cloud and SaaS subdomains.
 - Reporting the total instead of the change.
 - Leaving an unsupported device in place because the device still works.
+- Treating a clean vulnerability scan as proof an application checks who sees what.
 
 ## Roadmap planning estimate
 
@@ -102,7 +111,7 @@ Estimates come from the NIST CSF 2.0 CSSF roadmap for a reference organization. 
 - Vulnerability disclosure policy
 - End-of-life retirement plan
 
-**Success metrics.** KEV full remediation above 90 percent within SLA. Median days to KEV remediation under 14 for internet facing.
+**Success metrics.** KEV full remediation above 90 percent within SLA. Internet-facing KEV or public-exploit flaws fixed or virtually patched within 48 hours. Median days to KEV remediation under 14 elsewhere. Authorization test of every public application and API inside 12 months.
 
 | Owner role | Phase | Months | Dependencies | Cost band | Implementation | Annual run | Three-year | Internal hours | Confidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

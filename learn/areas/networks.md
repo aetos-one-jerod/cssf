@@ -1,5 +1,5 @@
 ---
-title: "CSSF v2.0 area: Protect Your Networks"
+title: "CSSF v2.1 area: Protect Your Networks"
 slug: networks
 category: learn/areas
 tags:
@@ -7,7 +7,7 @@ tags:
   - cybersecurity
   - security-controls
   - networks
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -19,11 +19,11 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Ref | What the control covers | Weight | Tier | Loss scenarios |
 | --- | --- | --- | --- | --- |
-| [NW1](#nw1) | Internet facing systems, edge devices, and remote management interfaces | 9 | Tier 1 | S1 |
+| [NW1](#nw1) | Internet facing systems, edge devices, and remote management interfaces | 9 | Tier 1 | S1, S6 |
 | [NW2](#nw2) | Email gateway, business email, and message filtering | 6 | Tier 3 | S2 |
 | [NW3](#nw3) | Wired, wireless, cloud, remote, guest, vendor, and OT traffic | 7 | Tier 2 | S1 |
-| [NW4](#nw4) | Security logs from network, edge, server, and cloud systems | 8 | Tier 2 | S1, S5 |
-| [NW5](#nw5) | Internet facing and business critical applications, SaaS, and APIs | 7 | Tier 2 | None |
+| [NW4](#nw4) | Security logs from network, edge, server, and cloud systems, and outbound traffic from servers | 8 | Tier 2 | S1, S5, S6 |
+| [NW5](#nw5) | Internet facing and business critical applications, SaaS, APIs, and partner, customer, and employee portals | 9 | Tier 1 | S6 |
 
 ## NW1
 
@@ -35,7 +35,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 9 | Tier 1 | 25K to 100K | S1 | [Project 4](../../projects/04-know-what-the-internet-sees.md) (primary) |
+| 9 | Tier 1 | 25K to 100K | S1, S6 | [Project 4](../../projects/04-know-what-the-internet-sees.md) (primary) |
 
 **Business risk if absent.** A question about unknown assets cannot be answered by the person who does not know about them. Unknown exposure is weaponized within hours. Drives cybersecurity and operational risk.
 
@@ -130,21 +130,21 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 ## NW4
 
-**Security logs from network, edge, server, and cloud systems**
+**Security logs from network, edge, server, and cloud systems, and outbound traffic from servers**
 
-**Business control question.** Do you collect security records from your network, systems, and cloud in one place, and keep them long enough to investigate an incident?
+**Business control question.** Do you collect security records from your network, systems, and cloud in one place, keep them long enough to investigate an incident, and stop your servers from sending data to places they have no reason to reach?
 
-**Technical control question.** Do you centrally collect security logs from network, edge, server, and cloud systems, with retention long enough to investigate, and have you confirmed edge and firewall retention defaults were raised?
+**Technical control question.** Do you centrally collect security logs from network, edge, server, and cloud systems, with retention long enough to investigate, have you confirmed edge and firewall retention defaults were raised, do you restrict outbound traffic from production servers to approved destinations, and do you alert on bursts of cloud management and permission-testing calls?
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 8 | Tier 2 | 100K to 500K | S1, S5 | [Project 6](../../projects/06-watch-around-the-clock.md) (primary) |
+| 8 | Tier 2 | 100K to 500K | S1, S5, S6 | [Project 6](../../projects/06-watch-around-the-clock.md) (primary) |
 
 **Business risk if absent.** Without preserved logs you cannot detect an intrusion, size the breach, or prove scope to regulators and insurers. Unproven scope means notifying everyone. Drives cybersecurity, legal, and financial risk.
 
-**Evidence to demand from IT or a vendor.** Central log platform, source coverage against GV3 inventory, retention period per source in days, firewall and edge retention setting, two sample investigations end to end.
+**Evidence to demand from IT or a vendor.** Central log platform, source coverage against GV3 inventory, retention period per source in days, firewall and edge retention setting, two sample investigations end to end. Outbound allow-list for production servers covering webhook, tunneling, file transfer, and unapproved AI services, and alert rules for bursts of cloud control-plane and permission-testing calls. Log storage tamper-protected and separate from the administrator accounts it records.
 
-**Weight basis.** Sophos 2026 names missing logs the second most common impediment in investigations, with retention issues doubling year over year, driven by firewall appliances defaulting to seven days and in some cases 24 hours.
+**Weight basis.** Sophos 2026 names missing logs the second most common impediment in investigations, with retention issues doubling year over year, driven by firewall appliances defaulting to seven days and in some cases 24 hours. Added in v2.1: Mandiant observed an ARTEX intrusion send command output to 491 rotating webhook.site URLs and sweep cloud permissions across 11 resource types in 8 seconds (Google Threat Intelligence Group and Mandiant, October 30, 2026). Huntress found logs altered or removed in an ARTEX-linked intrusion and recommends a separately monitored, tamper-protected log store (Huntress, December 8, 2026).
 
 **Crosswalk**
 
@@ -170,21 +170,21 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 ## NW5
 
-**Internet facing and business critical applications, SaaS, and APIs**
+**Internet facing and business critical applications, SaaS, APIs, and partner, customer, and employee portals**
 
-**Business control question.** Do you regularly test your public-facing and business-critical applications for weaknesses, and does anything you build follow secure coding practices?
+**Business control question.** Do you test every public-facing application, including partner, broker, employee, and test systems, for flaws letting outsiders see other people's records, and do your applications limit how fast and how much data anyone pulls out?
 
-**Technical control question.** Do you run a risk-based vulnerability management program for internet facing and business critical applications, including SaaS and APIs, with secure development requirements for what you build?
+**Technical control question.** Do you run a risk-based vulnerability management program for every internet facing and business critical application and API, including partner, customer, employee mobile, and pre-production systems, with authenticated authorization testing for IDOR and authentication bypass, abuse controls such as rate limits, records-per-session alerts, and minimal response fields, and secure development requirements for what you build?
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 7 | Tier 2 | 25K to 100K | None | [Project 3](../../projects/03-fix-the-flaws-attackers-use.md) (supporting) |
+| 9 | Tier 1 | 25K to 100K | S6 | [Project 3](../../projects/03-fix-the-flaws-attackers-use.md) (supporting), [Project 4](../../projects/04-know-what-the-internet-sees.md) (primary) |
 
-**Business risk if absent.** Unpatched or insecure applications raise intrusion likelihood, downtime, and notification exposure at the same time. Drives cybersecurity, operational, legal, and financial risk.
+**Business risk if absent.** Agentic attackers find the forgotten portal, the broker login, and the API with no authentication, then pull records at machine speed. Scanners miss authorization flaws. Drives cybersecurity, operational, legal, and financial risk.
 
-**Evidence to demand from IT or a vendor.** Application scan reports, remediation SLAs by severity, secure development standard, API inventory reconciled to GV3, authenticated testing coverage.
+**Evidence to demand from IT or a vendor.** Inventory of every internet-facing application and API reconciled to GV3, including partner, broker, employee mobile, sales-support, and pre-production systems, authenticated authorization testing results within 12 months covering IDOR, authentication bypass, and missing API authentication, rate limits and records-per-session alerts on login, search, and record endpoints, response field minimization, generic error messages to unauthenticated users, secret scan of shipped JavaScript, application scan reports, authenticated testing coverage, remediation SLAs by severity, secure development standard.
 
-**Weight basis.** DBIR 2026 identifies Basic Web Application Attacks among the top three patterns across most regions and industries, alongside System Intrusion and Social Engineering.
+**Weight basis.** Promoted to Tier 1 in v2.1. Korean financial firms lost personal data of about 67,000 people in 2026 through SQL injection and authentication bypass in peripheral portals, not core banking (Zscaler ThreatLabz, October 14, 2026). DBIR 2026 identifies Basic Web Application Attacks among the top three patterns across most regions and industries.
 
 **Crosswalk**
 

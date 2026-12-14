@@ -94,7 +94,7 @@ def nist_type(ref, sid):
 
 # ------------------------------------------------------------------ area pages
 def area_page(a):
-    L = [front(f"CSSF v2.0 area: {a['name']}", a["slug"], "learn/areas", ["cssf", "cybersecurity", "security-controls", a["slug"]])]
+    L = [front(f"CSSF v2.1 area: {a['name']}", a["slug"], "learn/areas", ["cssf", "cybersecurity", "security-controls", a["slug"]])]
     L.append(f"# {a['name']} ({a['code']})\n")
     L.append(f"> {NOTES[a['slug']]}\n")
     L.append(f"This area holds {len(a['controls'])} controls. Each control pairs a business question for executives with a technical question for IT, and lists the evidence to demand.\n")
@@ -403,7 +403,8 @@ def learn_pages():
     # scenarios
     L = [front("CSSF loss scenarios", "loss-scenarios", "learn", ["cssf", "loss-scenarios", "risk"])]
     L.append("# Loss scenarios: weakest-link scoring\n")
-    L.append("A chain is only as closed as its worst control. The CSSF scores each scenario at its minimum, never at its average or its sum. These five scores are the operational read on your exposure.\n")
+    nw = {5: "five", 6: "six", 7: "seven"}.get(len(D["scenarios"]), str(len(D["scenarios"])))
+    L.append(f"A chain is only as closed as its worst control. The CSSF scores each scenario at its minimum, never at its average or its sum. These {nw} scores are the operational read on your exposure.\n")
     L.append("![Five CSSF loss scenarios and their chains](../assets/loss-scenarios.png)\n")
     L.append("Read the weakest scenario first, then the critical asset gap, then reported readiness. A composite above 80 percent with a scenario score below 40 percent means you have one open path and a comfortable average.\n")
     for s in D["scenarios"]:
@@ -520,7 +521,9 @@ def project_pages():
     cov_prim = [r for r in t1 if any(r in p["controls_primary"] for p in PROJ)]
     cov_sup = [r for r in t1 if r not in cov_prim and any(r in p["controls_supporting"] for p in PROJ)]
     L.append("## Tier 1 coverage\n")
-    L.append(f"The ten Tier 1 controls carry the floor rule. {len(cov_prim)} of the ten appear as a primary control in at least one project: {', '.join(cov_prim)}. " + (f"The remaining Tier 1 controls ({', '.join(cov_sup)}) appear as supporting controls." if cov_sup else "") + " ")
+    NUM = {10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen"}
+    nt = NUM.get(len(t1), str(len(t1)))
+    L.append(f"The {nt} Tier 1 controls carry the floor rule. {len(cov_prim)} of the {nt} appear as a primary control in at least one project: {', '.join(cov_prim)}. " + (f"The remaining Tier 1 controls ({', '.join(cov_sup)}) appear as supporting controls." if cov_sup else "") + " ")
     miss = [r for r in t1 if r not in cov_prim]
     if miss:
         L.append(f"\n{', '.join(miss)} needs its own work. The authoritative inventory comes from roadmap project PRJ-06, which feeds Project 4 and every coverage number in the workbook. Plan the inventory alongside Project 4.\n")
@@ -662,7 +665,7 @@ def tool():
             cis=c["cis"]["primary"] + c["cis"]["supporting"],
             projects=tool_projects(c["ref"])))
     payload = dict(controls=controls, areas=[dict(name=a["name"], code=a["code"], slug=a["slug"]) for a in D["areas"]], version=META["version"], reviewed=META["last_reviewed"])
-    wb_url = f"{SITE['repo_url']}/raw/{SITE['branch']}/workbook/CSSF-v2_0.xlsx"
+    wb_url = f"{SITE['repo_url']}/raw/{SITE['branch']}/workbook/CSSF-v2_1.xlsx"
     t = t.replace("__WORKBOOK_URL__", wb_url)
     t = t.replace("/*__FONTS__*/", font_css())
     t = t.replace("/*__DATA__*/", json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))

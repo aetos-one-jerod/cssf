@@ -6,7 +6,7 @@ tags:
   - cssf
   - security-roadmap
   - critical-projects
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -14,7 +14,7 @@ last_reviewed: 2026-12-01
 
 | Primary CSSF controls | Supporting controls | Loss scenarios | Roadmap project |
 | --- | --- | --- | --- |
-| PE2, UP5 | DA5, GV4, UP3 | S1, S2, S3, S5 | PRJ-13 |
+| PE2, UP5 | DA5, GV4, UP3 | S1, S2, S3, S5, S6 | PRJ-13 |
 
 ## What you do
 

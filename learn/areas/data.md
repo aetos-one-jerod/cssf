@@ -1,5 +1,5 @@
 ---
-title: "CSSF v2.0 area: Protect Your Data"
+title: "CSSF v2.1 area: Protect Your Data"
 slug: data
 category: learn/areas
 tags:
@@ -7,7 +7,7 @@ tags:
   - cybersecurity
   - security-controls
   - data
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -21,9 +21,9 @@ This area holds 5 controls. Each control pairs a business question for executive
 | --- | --- | --- | --- | --- |
 | [DA1](#da1) | Backups of critical data, systems, identity services, and virtualization management | 10 | Tier 1 | S1 |
 | [DA2](#da2) | Data at rest, data in motion, and cloud and SaaS data | 5 | Tier 3 | S5 |
-| [DA3](#da3) | Sensitive data discovery, classification, and access scope | 8 | Tier 2 | S1, S4, S5 |
+| [DA3](#da3) | Sensitive data discovery, classification, and access scope | 8 | Tier 2 | S1, S4, S5, S6 |
 | [DA4](#da4) | Wire transfers, payment instructions, and vendor bank detail changes | 6 | Tier 3 | S2 |
-| [DA5](#da5) | Data protection compliance and breach notification readiness | 5 | Tier 3 | S5 |
+| [DA5](#da5) | Data protection compliance and breach notification readiness | 5 | Tier 3 | S5, S6 |
 
 ## DA1
 
@@ -102,7 +102,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 8 | Tier 2 | 100K to 500K | S1, S4, S5 | None |
+| 8 | Tier 2 | 100K to 500K | S1, S4, S5, S6 | None |
 
 **Business risk if absent.** Over broad access turns one compromised account into mass exfiltration, and the exposure is the single largest driver of extortion bargaining power. Drives cybersecurity, legal, and operational risk.
 
@@ -179,7 +179,7 @@ Mapping notes: CIS Controls v8.1 has no payment verification safeguard. Mapping 
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 5 | Tier 3 | 25K to 100K | S5 | [Project 8](../../projects/08-rehearse-your-response.md) (supporting) |
+| 5 | Tier 3 | 25K to 100K | S5, S6 | [Project 8](../../projects/08-rehearse-your-response.md) (supporting) |
 
 **Business risk if absent.** A breach is a legal and disclosure event as well as a technical one. Not knowing what is reportable lengthens notification and raises legal cost. Drives legal, financial, and market risk.
 

@@ -5,7 +5,7 @@ category: learn
 tags:
   - cssf
   - scoring
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 # How to score the CSSF
@@ -61,9 +61,13 @@ Control score equals risk weight times coverage times verification multiplier. M
 | Maturity | 4 | Reported for context. Contributes nothing to the score. |
 | Control score | 9 x 0.80 x 0.70 = 5.04 of 9 | 56 percent of the available points, a fair reflection of an 80 percent deployment nobody has tested. |
 
+## Controls with several parts
+
+NW5, ID1, ID3, NW4, DV5, and UP1 each name several required parts. Enter the coverage and verification tier of the weakest part. A control is only as strong as its least-implemented part, the same weakest-link logic the loss scenarios use.
+
 ## Floor rules
 
-Ten Tier 1 controls carry weight 9 or 10. If any of them is marked No, sits below 50 percent coverage, or rests on assertion alone, reported readiness caps at 60 percent. Additive scoring otherwise implies controls substitute for each other. They do not. A company with no recoverable backups and full marks elsewhere would report 95 percent readiness without the cap.
+Twelve Tier 1 controls carry weight 9 or 10. If any of them is marked No, sits below 50 percent coverage, or rests on assertion alone, reported readiness caps at 60 percent. Additive scoring otherwise implies controls substitute for each other. They do not. A company with no recoverable backups and full marks elsewhere would report 95 percent readiness without the cap.
 
 | Tier | Weight | Meaning |
 | --- | --- | --- |

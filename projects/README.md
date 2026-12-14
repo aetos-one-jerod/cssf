@@ -7,7 +7,7 @@ tags:
   - security-roadmap
   - ransomware
   - cyber-resilience
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -22,20 +22,20 @@ These eight projects close the gaps behind long, costly business disruptions. Ea
 | # | Project | Primary CSSF controls | Loss scenarios | Roadmap project |
 | --- | --- | --- | --- | --- |
 | Prerequisite | [Name an executive owner](00-name-an-executive-owner.md) | GV1 | None | PRJ-11 |
-| 1 | [Lock down every login](01-lock-down-every-login.md) | ID1, ID2 | S1, S2, S4 | PRJ-01 |
+| 1 | [Lock down every login](01-lock-down-every-login.md) | ID1, ID2 | S1, S2, S4, S6 | PRJ-01 |
 | 2 | [Recover from ransomware](02-recover-from-ransomware.md) | DA1, UP2 | S1 | PRJ-04 |
 | 3 | [Fix the flaws attackers use now](03-fix-the-flaws-attackers-use.md) | DV2, DV3 | S1, S4 | PRJ-03, PRJ-09 |
-| 4 | [Know what the internet sees of your business](04-know-what-the-internet-sees.md) | NW1, DV4 | S1 | PRJ-03, PRJ-06 |
+| 4 | [Know what the internet sees of your business](04-know-what-the-internet-sees.md) | NW1, NW5, DV4 | S1, S6 | PRJ-03, PRJ-06 |
 | 5 | [Stop payment fraud and executive impersonation](05-stop-payment-fraud.md) | DA4, NW2, PE1 | S1, S2 | PRJ-08, PRJ-05 |
-| 6 | [Watch for attacks around the clock](06-watch-around-the-clock.md) | UP1, DV1, NW4 | S1, S4, S5 | PRJ-05, PRJ-14 |
+| 6 | [Watch for attacks around the clock](06-watch-around-the-clock.md) | UP1, DV1, NW4 | S1, S4, S5, S6 | PRJ-05, PRJ-14 |
 | 7 | [Control what your vendors reach](07-control-what-vendors-reach.md) | PA2, PA1 | S3 | PRJ-02, PRJ-01 |
 | 8 | [Rehearse your response before you need one](08-rehearse-your-response.md) | PE2, UP5 | S1, S2 | PRJ-13 |
 
 ## Tier 1 coverage
 
-The ten Tier 1 controls carry the floor rule. 9 of the ten appear as a primary control in at least one project: ID1, ID2, DV1, DV2, NW1, DA1, PA1, UP1, UP2. The remaining Tier 1 controls (GV3) appear as supporting controls. 
+The twelve Tier 1 controls carry the floor rule. 10 of the twelve appear as a primary control in at least one project: ID1, ID2, DV1, DV2, NW1, NW5, DA1, PA1, UP1, UP2. The remaining Tier 1 controls (GV3, ID3) appear as supporting controls. 
 
-GV3 needs its own work. The authoritative inventory comes from roadmap project PRJ-06, which feeds Project 4 and every coverage number in the workbook. Plan the inventory alongside Project 4.
+GV3, ID3 needs its own work. The authoritative inventory comes from roadmap project PRJ-06, which feeds Project 4 and every coverage number in the workbook. Plan the inventory alongside Project 4.
 
 ## How to plan the eight projects
 

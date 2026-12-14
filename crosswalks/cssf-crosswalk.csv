@@ -57,20 +57,20 @@ ID2,Protect Your Identities,Tier 1,9,CIS CSC,8.1,5.4,Restrict Administrator Priv
 ID2,Protect Your Identities,Tier 1,9,CIS CSC,8.1,6.5,Require MFA for Administrative Access,Supporting
 ID2,Protect Your Identities,Tier 1,9,CIS CSC,8.1,6.8,Define and Maintain Role-Based Access Control,Supporting
 ID2,Protect Your Identities,Tier 1,9,CIS CSC,8.1,12.8,Establish and Maintain Dedicated Computing Resources for All Administrative Work,Supporting
-ID3,Protect Your Identities,Tier 2,7,NIST CSF,2.0,PR.AA-05,"Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",Primary
-ID3,Protect Your Identities,Tier 2,7,NIST CSF,2.0,ID.AM-05,"Assets are prioritized based on classification, criticality, resources, and impact on the mission",Workbook only
-ID3,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,5.16,Identity management,Primary
-ID3,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,5.18,Access rights,Primary
-ID3,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,5.15,Access control,Supporting
-ID3,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,5.17,Authentication information,Supporting
-ID3,Protect Your Identities,Tier 2,7,ISO/IEC 27002,2022,8.3,Information access restriction,Supporting
-ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,5.1,Establish and Maintain an Inventory of Accounts,Primary
-ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,5.3,Disable Dormant Accounts,Primary
-ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,5.5,Establish and Maintain an Inventory of Service Accounts,Primary
-ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,5.6,Centralize Account Management,Supporting
-ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,6.1,Establish an Access Granting Process,Supporting
-ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,6.2,Establish an Access Revoking Process,Supporting
-ID3,Protect Your Identities,Tier 2,7,CIS CSC,8.1,6.8,Define and Maintain Role-Based Access Control,Supporting
+ID3,Protect Your Identities,Tier 1,9,NIST CSF,2.0,PR.AA-05,"Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",Primary
+ID3,Protect Your Identities,Tier 1,9,NIST CSF,2.0,ID.AM-05,"Assets are prioritized based on classification, criticality, resources, and impact on the mission",Workbook only
+ID3,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,5.16,Identity management,Primary
+ID3,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,5.18,Access rights,Primary
+ID3,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,5.15,Access control,Supporting
+ID3,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,5.17,Authentication information,Supporting
+ID3,Protect Your Identities,Tier 1,9,ISO/IEC 27002,2022,8.3,Information access restriction,Supporting
+ID3,Protect Your Identities,Tier 1,9,CIS CSC,8.1,5.1,Establish and Maintain an Inventory of Accounts,Primary
+ID3,Protect Your Identities,Tier 1,9,CIS CSC,8.1,5.3,Disable Dormant Accounts,Primary
+ID3,Protect Your Identities,Tier 1,9,CIS CSC,8.1,5.5,Establish and Maintain an Inventory of Service Accounts,Primary
+ID3,Protect Your Identities,Tier 1,9,CIS CSC,8.1,5.6,Centralize Account Management,Supporting
+ID3,Protect Your Identities,Tier 1,9,CIS CSC,8.1,6.1,Establish an Access Granting Process,Supporting
+ID3,Protect Your Identities,Tier 1,9,CIS CSC,8.1,6.2,Establish an Access Revoking Process,Supporting
+ID3,Protect Your Identities,Tier 1,9,CIS CSC,8.1,6.8,Define and Maintain Role-Based Access Control,Supporting
 ID4,Protect Your Identities,Tier 2,7,NIST CSF,2.0,DE.CM-01,Networks and network services are monitored to find potentially adverse events,Supporting
 ID4,Protect Your Identities,Tier 2,7,NIST CSF,2.0,DE.CM-03,Personnel activity and technology usage are monitored to find potentially adverse events,Primary
 ID4,Protect Your Identities,Tier 2,7,NIST CSF,2.0,PR.PS-04,Log records are generated and made available for continuous monitoring,Primary
@@ -205,23 +205,23 @@ NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.6,Collect DNS Query Audit Logs,
 NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.11,Conduct Audit Log Reviews,Supporting
 NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,8.12,Collect Service Provider Logs,Supporting
 NW4,Protect Your Networks,Tier 2,8,CIS CSC,8.1,13.6,Collect Network Traffic Flow Logs,Supporting
-NW5,Protect Your Networks,Tier 2,7,NIST CSF,2.0,ID.RA-01,"Vulnerabilities in assets are identified, validated, and recorded",Primary
-NW5,Protect Your Networks,Tier 2,7,NIST CSF,2.0,PR.PS-06,"Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",Primary
-NW5,Protect Your Networks,Tier 2,7,NIST CSF,2.0,DE.CM-09,"Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",Supporting
-NW5,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.8,Management of technical vulnerabilities,Primary
-NW5,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.25,Secure development life cycle,Supporting
-NW5,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.26,Application security requirements,Supporting
-NW5,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.28,Secure coding,Supporting
-NW5,Protect Your Networks,Tier 2,7,ISO/IEC 27002,2022,8.29,Security testing in development and acceptance,Supporting
-NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.2,Establish and Maintain a Process to Accept and Address Software Vulnerabilities,Primary
-NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.6,Establish and Maintain a Severity Rating System and Process for Application Vulnerabilities,Primary
-NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,13.10,Perform Application Layer Filtering,Supporting
-NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.1,Establish and Maintain a Secure Application Development Process,Supporting
-NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.4,Establish and Manage an Inventory of Third-Party Software Components,Supporting
-NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.5,Use Up-to-Date and Trusted Third-Party Software Components,Supporting
-NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.12,Implement Code-Level Security Checks,Supporting
-NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,16.13,Conduct Application Penetration Testing,Supporting
-NW5,Protect Your Networks,Tier 2,7,CIS CSC,8.1,18.2,Perform Periodic External Penetration Tests,Supporting
+NW5,Protect Your Networks,Tier 1,9,NIST CSF,2.0,ID.RA-01,"Vulnerabilities in assets are identified, validated, and recorded",Primary
+NW5,Protect Your Networks,Tier 1,9,NIST CSF,2.0,PR.PS-06,"Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",Primary
+NW5,Protect Your Networks,Tier 1,9,NIST CSF,2.0,DE.CM-09,"Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",Supporting
+NW5,Protect Your Networks,Tier 1,9,ISO/IEC 27002,2022,8.8,Management of technical vulnerabilities,Primary
+NW5,Protect Your Networks,Tier 1,9,ISO/IEC 27002,2022,8.25,Secure development life cycle,Supporting
+NW5,Protect Your Networks,Tier 1,9,ISO/IEC 27002,2022,8.26,Application security requirements,Supporting
+NW5,Protect Your Networks,Tier 1,9,ISO/IEC 27002,2022,8.28,Secure coding,Supporting
+NW5,Protect Your Networks,Tier 1,9,ISO/IEC 27002,2022,8.29,Security testing in development and acceptance,Supporting
+NW5,Protect Your Networks,Tier 1,9,CIS CSC,8.1,16.2,Establish and Maintain a Process to Accept and Address Software Vulnerabilities,Primary
+NW5,Protect Your Networks,Tier 1,9,CIS CSC,8.1,16.6,Establish and Maintain a Severity Rating System and Process for Application Vulnerabilities,Primary
+NW5,Protect Your Networks,Tier 1,9,CIS CSC,8.1,13.10,Perform Application Layer Filtering,Supporting
+NW5,Protect Your Networks,Tier 1,9,CIS CSC,8.1,16.1,Establish and Maintain a Secure Application Development Process,Supporting
+NW5,Protect Your Networks,Tier 1,9,CIS CSC,8.1,16.4,Establish and Manage an Inventory of Third-Party Software Components,Supporting
+NW5,Protect Your Networks,Tier 1,9,CIS CSC,8.1,16.5,Use Up-to-Date and Trusted Third-Party Software Components,Supporting
+NW5,Protect Your Networks,Tier 1,9,CIS CSC,8.1,16.12,Implement Code-Level Security Checks,Supporting
+NW5,Protect Your Networks,Tier 1,9,CIS CSC,8.1,16.13,Conduct Application Penetration Testing,Supporting
+NW5,Protect Your Networks,Tier 1,9,CIS CSC,8.1,18.2,Perform Periodic External Penetration Tests,Supporting
 DA1,Protect Your Data,Tier 1,10,NIST CSF,2.0,PR.DS-11,"Backups of data are created, protected, maintained, and tested",Primary
 DA1,Protect Your Data,Tier 1,10,NIST CSF,2.0,RC.RP-01,The recovery portion of the incident response plan is executed once initiated from the incident response process,Supporting
 DA1,Protect Your Data,Tier 1,10,NIST CSF,2.0,RC.RP-04,Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms,Workbook only

@@ -1,5 +1,5 @@
 ---
-title: "CSSF v2.0 area: Protect Your People"
+title: "CSSF v2.1 area: Protect Your People"
 slug: people
 category: learn/areas
 tags:
@@ -7,7 +7,7 @@ tags:
   - cybersecurity
   - security-controls
   - people
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 

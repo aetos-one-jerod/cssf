@@ -1,14 +1,14 @@
-<p align="center"><img src="./assets/hero-banner.png" alt="Common Sense Security Framework v2.0. Eight areas. 38 controls. Built to shorten and cheapen business disruption." width="100%"></p>
+<p align="center"><img src="./assets/hero-banner.png" alt="Common Sense Security Framework v2.1. Eight areas. 38 controls. Built to shorten and cheapen business disruption." width="100%"></p>
 
 <p align="center">
 <a href="./LICENSE"><img alt="License: CC BY 4.0" src="https://img.shields.io/badge/license-CC_BY_4.0-lightgrey.svg"></a>
-<img alt="Version 2.0" src="https://img.shields.io/badge/CSSF-v2.0-101830">
+<img alt="Version 2.1" src="https://img.shields.io/badge/CSSF-v2.1-101830">
 <img alt="8 areas" src="https://img.shields.io/badge/areas-8-375984">
 <img alt="38 controls" src="https://img.shields.io/badge/controls-38-375984">
-<img alt="Last reviewed December 1, 2026" src="https://img.shields.io/badge/last_reviewed-2026--12--01-E6AC2F">
+<img alt="Last reviewed December 14, 2026" src="https://img.shields.io/badge/last_reviewed-2026--12--14-E6AC2F">
 </p>
 
-# Common Sense Security Framework (CSSF) v2.0
+# Common Sense Security Framework (CSSF) v2.1
 
 > An executive assessment of the controls which most reduce the duration and cost of a business disruption. Each control is a governance question you own, paired with the evidence to demand from IT or a vendor. A No, or an honest statement of not knowing, is the signal to act.
 
@@ -47,6 +47,8 @@ IBM and Ponemon Institute report in the [Cost of a Data Breach Report 2026](http
 | [Protect Your Partnerships](./learn/areas/partnerships.md) | PA1 to PA5 | Vendors, access, on-site, concentration, contracts |
 | [Protect Your Uptime](./learn/areas/uptime.md) | UP1 to UP5 | Around-the-clock response, tested recovery, workarounds |
 
+Version 2.1 follows a test of v2.0 against ARTEX, the AI agent framework behind a wave of 2026 intrusions, and a re-test of the revision. Both runs published their misses. Read the [ARTEX stress test](./learn/10-artex-stress-test.md) for what changed and why.
+
 Protect Your Uptime is new in v2.0. Version 2.0 named business disruption as the target and had no continuity, recovery validation, or out-of-hours response control.
 
 ## How the score works
@@ -55,15 +57,15 @@ Protect Your Uptime is new in v2.0. Version 2.0 named business disruption as the
 
 1. **Coverage replaces maturity.** Count the percent of assets, identities, processes, or vendors where the control operates. Unmeasured coverage scores zero.
 2. **Verification scales the score.** Asserted scores 0.40. Independently validated scores 1.00.
-3. **Floor rules cap readiness.** Ten Tier 1 controls carry weight 9 or 10. A gap in any one caps reported readiness at 60 percent.
+3. **Floor rules cap readiness.** Twelve Tier 1 controls carry weight 9 or 10. A gap in any one caps reported readiness at 60 percent. A control with several required parts scores at its weakest part.
 4. **Scenarios score at the weakest link.** Read the weakest scenario first.
 5. **Readiness reports twice.** Report once across the enterprise and once across critical assets only.
 
 Read [how to score](./learn/01-how-to-score.md) for the steps and a worked example.
 
-## Five loss scenarios
+## Six loss scenarios
 
-<img src="./assets/loss-scenarios.png" alt="Five loss scenarios and the controls in each chain" width="100%">
+<img src="./assets/loss-scenarios.png" alt="Six loss scenarios and the controls in each chain" width="100%">
 
 [Loss scenarios](./learn/03-loss-scenarios.md) shows each chain stage by stage.
 
@@ -88,12 +90,13 @@ Version 2.0 no longer claims to reduce how often incidents occur. Weights are or
 ```
 learn/        Framework guide, one page per area, scenarios, cadence, weights, sources
 tools/        Base self-assessment (one HTML file, works offline)
-workbook/     The free CSSF v2.0 workbook (XLSX)
+workbook/     The free CSSF v2.1 workbook (XLSX)
 projects/     The eight critical projects, templates, and the 16-project roadmap
 crosswalks/   CSSF to NIST CSF 2.0, ISO/IEC 27002:2022, and CIS Controls v8.1
 templates/    Scoring worksheet, critical processes, indicators, board report
 data/         Source data for every generated page
 scripts/      Importers and the build script
+validation/   Retrospective tests, starting with the December 2026 ARTEX stress test
 assets/       Images and image sources
 ```
 
@@ -109,4 +112,4 @@ IBM and Ponemon Institute, [Cost of a Data Breach Report 2026](https://www.ibm.c
 
 All CSSF resources use [CC BY 4.0](./LICENSE). Share and adapt with credit to Aetos One. Embedded fonts keep their own licenses. See [NOTICE.md](./NOTICE.md).
 
-Repository: [github.com/aetos-one-jerod/cssf](https://github.com/aetos-one-jerod/cssf). Published by Aetos One Cyber Ltd. Last reviewed December 1, 2026. [aetosone.com](https://aetosone.com)
+Repository: [github.com/aetos-one-jerod/cssf](https://github.com/aetos-one-jerod/cssf). Published by Aetos One Cyber Ltd. Last reviewed December 14, 2026. [aetosone.com](https://aetosone.com)

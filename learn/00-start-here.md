@@ -6,7 +6,7 @@ tags:
   - cssf
   - cybersecurity
   - security-program
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 # What the CSSF is and how to use the CSSF
@@ -19,15 +19,15 @@ The Common Sense Security Framework is an executive assessment of the controls w
 
 The primary audience is the CEO, CFO, and COO. The secondary audience is the CMO, CIO, and CTO. The framework assumes a mid-market or private-equity-backed operating company rather than a public-company board or a technical audit team.
 
-## What v2.0 changes
+## What version 2 changes
 
 1. Coverage percentage replaces maturity as the score driver.
 2. Verification tier scales every score.
 3. Floor rules cap reported readiness when a load-bearing control fails.
-4. Five loss scenarios score at their weakest link rather than their sum.
+4. Six loss scenarios score at their weakest link rather than their sum.
 5. Readiness reports twice, once across the enterprise and once across critical assets only.
 
-## What v2.0 no longer claims
+## What version 2 no longer claims
 
 Earlier versions implied the framework reduces how often incidents occur. Coalition's 2026 claims data puts global claims frequency at 1.54 percent, and stacking the previously cited control effects yields a reduction too small for any mid-market company to detect. Version 2.0 targets the duration and cost of disruption instead.
 
@@ -59,6 +59,10 @@ Fill the [critical processes worksheet](./04-critical-processes.md) first. Witho
 ## Honesty note
 
 Insurance and telemetry findings are correlations from claims, incident response casework, and self-reported survey data. They are not proof of cause. Treat weights as priorities rather than guarantees.
+
+## How the CSSF gets tested
+
+The framework publishes its misses. The [ARTEX stress test](./10-artex-stress-test.md) scored v2.0 against the AI agent attacks of late 2026, drove version 2.1, and re-tested the result.
 
 ## Next step after the CSSF
 

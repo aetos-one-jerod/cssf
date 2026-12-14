@@ -6,7 +6,7 @@ tags:
   - cssf
   - sources
   - security-reports
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -45,6 +45,15 @@ Most sources here are annual security reports. [Awesome Annual Security Reports]
 | FBI Operation Winter SHIELD | Ten key cyber defenses. Launched January 28, 2026. Voluntary, no regulatory force. Retained in v2.0 as a supporting reference only, not as a weighting input, because the campaign has a limited shelf life and carries no published effect data. |
 | SEC Form 10-K risk categories | Financial and Economic, Cybersecurity and Data Privacy, Legal and Regulatory, Operational and Strategic, Market and Competitive, Geopolitical and Environmental. |
 | IBM and Ponemon Institute, Cost of a Data Breach Report 2026 | Global average breach cost of 4.99 million dollars, up 12 percent. United States average of 11.5 million dollars, a record. Mean time to identify and contain a breach of 247 days. Phishing was the top initial attack vector for the fourth year in a row. AI-driven attacks rose 56 percent and added 1 million dollars on average per breach. Security teams using AI and automation extensively cut breach time by 65 days and cost by 1.93 million dollars. Used for context in the repository. Not a weighting input. |
+| FBI FLASH-20261113-001, ARTEX Autonomous Penetration Testing Framework (November 13, 2026) | ARTEX automates reconnaissance through exfiltration. Some intrusions reached privileged access in under three hours. Observed entry through unsigned SAML, XXE, SSRF, IDOR, SQL injection, hardcoded passwords in JavaScript, and missing API authentication. Agents inventoried hosts lacking EDR to choose targets. |
+| Microsoft Threat Intelligence, ARTEX reports (October 21, November 6, and November 25, 2026) | More than 151,000 failed sign-ins against 327 accounts, peaking at 2,900 a minute, with no success. Privileged cloud access in under three hours in multiple intrusions. An agent moved from a GitHub client secret to Azure Key Vault data in five minutes. Decoys and honeytokens gave high-confidence signal. |
+| Google Threat Intelligence Group and Mandiant, ARTEX and Friends (October 30, 2026) | About 4 hours from first compromised account to deep access, 15 minutes in one case. Endpoint protection blocked lateral movement. Command output sent to 491 rotating webhook URLs. Five defensive layers: control plane, identities and keys, configuration, application protections, behavioral detection. |
+| Zscaler ThreatLabz and CrowdStrike, South Korean financial sector ARTEX campaign (October 2026) | Personal data of about 67,000 people exfiltrated through SQL injection and authentication bypass in peripheral portals and employee mobile backends. Detection took 15 to 68 hours at three banks per Korean press reporting. |
+| Huntress and ConnectWise, Cloud Backup compromise (October 2026) | A stolen app secret produced unauthorized sign-ins in 173 Microsoft 365 tenants. ConnectWise suspended Cloud Backup on October 17 and began a phased return on October 21. |
+| CrowdStrike 2026 Threat Hunting Report and VAPOR PANDA reports (August to November 2026) | 88 percent of observed exploitation of flaws with a public proof of concept occurred within 48 hours of release in the first half of 2026. VAPOR PANDA used ARTEX against 200+ organizations in 11 days, with post-exploitation confirmed at nine. |
+| ReliaQuest Annual Threat Report 2025 | Mean time to contain of 6.3 hours without automated response playbooks, against as little as 3 minutes with automation. |
+| Huntress, ARTEX-linked intrusions research (December 8, 2026) | A checkout skimming intrusion tampered with a build and deployment pipeline, planted a skimmer restored by persistence, and altered or removed logs. Over 270 commands ran in under an hour in one incident. |
+| Vectra AI, ARTEX in Real Attacks: Three Campaigns Since September (December 2, 2026) | In two of three campaigns the attack avoided endpoints. Operators directed agents to hosts with no endpoint sensor. VAPOR PANDA forged admin access with keys from a 2022 mail server export. DIVD lost full server control 18 minutes after break-in, and a person first saw the 15-minute alert seven hours later. |
 
 ## Honesty note
 

@@ -1,5 +1,5 @@
 ---
-title: "CSSF v2.0 area: Protect Your Devices"
+title: "CSSF v2.1 area: Protect Your Devices"
 slug: devices
 category: learn/areas
 tags:
@@ -7,7 +7,7 @@ tags:
   - cybersecurity
   - security-controls
   - devices
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -23,7 +23,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 | [DV2](#dv2) | Operating systems, applications, and server and cloud workloads | 9 | Tier 1 | S1 |
 | [DV3](#dv3) | Server, workload, cloud, and identity system configuration | 7 | Tier 2 | S4 |
 | [DV4](#dv4) | End of life operating systems, applications, and edge hardware | 7 | Tier 2 | None |
-| [DV5](#dv5) | Change, release, and third-party agent and firmware updates | 6 | Tier 3 | S3 |
+| [DV5](#dv5) | Change, release, third-party agent and firmware updates, and your own build pipelines and customer-facing pages | 6 | Tier 3 | S3 |
 
 ## DV1
 
@@ -39,9 +39,9 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 **Business risk if absent.** Partial coverage is the normal failure. Attackers land on the uncovered fraction. Drives cybersecurity, operational, and financial risk.
 
-**Evidence to demand from IT or a vendor.** EDR coverage as agents deployed divided by GV3 inventory count, by device class, including contractor and BYOD devices, plus agent health and tamper protection status.
+**Evidence to demand from IT or a vendor.** EDR coverage as agents deployed divided by GV3 inventory count, by device class, including contractor and BYOD devices, plus agent health and tamper protection status. EDR count reconciled against network discovery, including VPN gateways, appliances, container hosts, and older Linux servers.
 
-**Weight basis.** Deployment findings apply full value only at full coverage, which is why this control scores on measured coverage rather than a yes. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, found each 25 percentage point jump in EDR deployment across workstations and laptops correlated with an additional 10 percent decrease in breach likelihood, and ranked EDR the second most effective of twelve tracked controls. DBIR 2026 places ransomware in 48 percent of breaches, up from 44 percent.
+**Weight basis.** Deployment findings apply full value only at full coverage, which is why this control scores on measured coverage rather than a yes. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, found each 25 percentage point jump in EDR deployment across workstations and laptops correlated with an additional 10 percent decrease in breach likelihood, and ranked EDR the second most effective of twelve tracked controls. DBIR 2026 places ransomware in 48 percent of breaches, up from 44 percent. Added in v2.1: Vectra reports ARTEX operators directing agents to Windows hosts with no endpoint sensor, and names VPN gateways, old Linux servers, container hosts, and appliances as typical unprotected targets (Vectra, December 2, 2026).
 
 **Crosswalk**
 
@@ -65,9 +65,9 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 **Operating systems, applications, and server and cloud workloads**
 
-**Business control question.** Do you fix known, actively exploited security holes on a set schedule, and do you track whether the fix is complete, not partly done?
+**Business control question.** Do you fix known, actively exploited security holes on a set schedule, within 48 hours for anything facing the internet, and do you track whether the fix is complete, not partly done?
 
-**Technical control question.** Do you patch on a risk-based schedule with a defined SLA for CISA Known Exploited Vulnerabilities, and do you measure the percent of KEV items fully remediated rather than partially remediated?
+**Technical control question.** Do you patch on a risk-based schedule with a defined SLA for CISA Known Exploited Vulnerabilities, remediate or virtually patch internet-facing flaws on the KEV list or with a public exploit within 48 hours, and measure the percent of KEV items fully remediated rather than partially remediated?
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
@@ -75,9 +75,9 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 **Business risk if absent.** Exploitation is the leading way in, and partial remediation leaves the exploited instance live. Drives cybersecurity, operational, and financial risk.
 
-**Evidence to demand from IT or a vendor.** Percent of KEV entries fully remediated, median days to full remediation, count of partially remediated CVEs, patch SLA by severity, cloud workload scan coverage.
+**Evidence to demand from IT or a vendor.** Percent of KEV entries fully remediated, median days to full remediation, count of partially remediated CVEs, patch SLA by severity, cloud workload scan coverage. Percent of internet-facing KEV or public-exploit flaws fixed or virtually patched within 48 hours.
 
-**Weight basis.** DBIR 2026 puts exploitation of vulnerabilities at 31 percent of initial access, up 55 percent year over year, and reports only 26 percent of CISA KEV vulnerabilities fully remediated in 2025, down from 38 percent, with 16 percent unremediated.
+**Weight basis.** DBIR 2026 puts exploitation of vulnerabilities at 31 percent of initial access, up 55 percent year over year, and reports only 26 percent of CISA KEV vulnerabilities fully remediated in 2025, down from 38 percent, with 16 percent unremediated. Added in v2.1: CrowdStrike 2026 Threat Hunting Report found 88 percent of observed exploitation of flaws with a public proof of concept occurred within 48 hours of release in the first half of 2026.
 
 **Crosswalk**
 
@@ -169,21 +169,21 @@ Mapping notes: ISO/IEC 27002 has no dedicated end-of-life control. Mapping is su
 
 ## DV5
 
-**Change, release, and third-party agent and firmware updates**
+**Change, release, third-party agent and firmware updates, and your own build pipelines and customer-facing pages**
 
-**Business control question.** Do you test software and firmware updates before they go live, with a way to undo them if something breaks, and hold outside providers to the same standard?
+**Business control question.** Do you test software and firmware updates before they go live, with a way to undo them, hold outside providers to the same standard, and know when someone tampers with your own software builds or the pages your customers see?
 
-**Technical control question.** Do you test, stage, and stage-roll third-party agent, firmware, and application updates with a proven rollback path, and require the same of managed providers pushing changes into your environment?
+**Technical control question.** Do you test, stage, and stage-roll third-party agent, firmware, and application updates with a proven rollback path, require the same of managed providers pushing changes into your environment, protect your own build and deployment pipelines against tampering, and monitor scripts on customer-facing pages for unauthorized changes?
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
 | 6 | Tier 3 | Process only (under 25K) | S3 | [Project 3](../../projects/03-fix-the-flaws-attackers-use.md) (supporting) |
 
-**Business risk if absent.** More mid-market downtime comes from your own changes and vendor pushes than from adversaries. A global vendor update with no staging is an unmanaged single point of failure. Drives operational and financial risk.
+**Business risk if absent.** More mid-market downtime comes from your own changes and vendor pushes than from adversaries. A global vendor update with no staging is an unmanaged single point of failure. Drives operational and financial risk. An attacker inside your build pipeline ships code to every customer.
 
-**Evidence to demand from IT or a vendor.** Change approval records, staged rollout policy for security agents and firmware, documented and exercised rollback, contractual staging rights with managed providers, count of unplanned outages caused by change in the last 12 months.
+**Evidence to demand from IT or a vendor.** Change approval records, staged rollout policy for security agents and firmware, documented and exercised rollback, contractual staging rights with managed providers, count of unplanned outages caused by change in the last 12 months. Access controls and verified builds on your own build and deployment pipelines, pipeline change alerts, script integrity monitoring on checkout and login pages, and the last review of unauthorized script alerts.
 
-**Weight basis.** New in v2.0. No control in previous versions addressed self-inflicted or vendor-inflicted outage, despite disruption being the framework's stated target.
+**Weight basis.** New in v2.0. No control in previous versions addressed self-inflicted or vendor-inflicted outage, despite disruption being the framework's stated target. Added in v2.1: Huntress documented an ARTEX-linked intrusion which tampered with a build and deployment pipeline and planted a checkout skimmer restored by persistence (Huntress, December 8, 2026).
 
 **Crosswalk**
 

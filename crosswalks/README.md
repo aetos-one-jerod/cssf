@@ -7,7 +7,7 @@ tags:
   - nist-csf
   - iso-27002
   - cis-controls
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 

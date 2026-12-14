@@ -2,12 +2,12 @@
  "meta": {
   "name": "Common Sense Security Framework",
   "abbreviation": "CSSF",
-  "version": "2.0",
-  "release": "Revised release of v2.0, reconciled with the Govern area",
+  "version": "2.1",
+  "release": "Version 2.1, reconciled with the Govern area and tested against ARTEX agentic attacks",
   "site": "https://commonsenseframework.org/",
   "maintainer": "Aetos One",
   "maintainer_url": "https://aetosone.com/",
-  "last_reviewed": "2026-12-01",
+  "last_reviewed": "2026-12-14",
   "control_count": 38,
   "area_count": 8
  },
@@ -240,7 +240,9 @@
     ],
     "note": ""
    },
-   "scenarios": []
+   "scenarios": [
+    "S6"
+   ]
   },
   {
    "ref": "GV4",
@@ -286,14 +288,14 @@
   {
    "ref": "ID1",
    "area": "Protect Your Identities",
-   "scope": "Remote, administrative, cloud, and SaaS sign in for every workforce identity",
-   "business_question": "Does every remote, admin, and cloud login require strong verification resistant to phishing, with old, weak login methods turned off?",
-   "technical_question": "Do you require phishing-resistant authentication (FIDO2, hardware keys, or certificate based) for remote access, administrative access, and all cloud and SaaS applications, with legacy authentication disabled?",
+   "scope": "Remote, administrative, cloud, and SaaS sign in for every workforce identity, plus customer, partner, and broker logins",
+   "business_question": "Does every employee remote, admin, and cloud login require strong verification resistant to phishing, and do the logins you offer customers, partners, and brokers block password guessing and automated attacks?",
+   "technical_question": "Do you require phishing-resistant authentication (FIDO2, hardware keys, or certificate based) for remote access, administrative access, and all cloud and SaaS applications, with legacy authentication disabled, and do customer, partner, and broker logins enforce MFA, lockout, and bot defense?",
    "weight": 9,
    "tier": "Tier 1",
-   "risk_if_absent": "Standard MFA is bypassed by modern phishing and token theft. Attackers sign in rather than break in. Drives cybersecurity, financial, and legal risk.",
-   "evidence": "Authentication method inventory, percent of admins and remote users on phishing-resistant methods, confirmation legacy authentication is disabled, count of exception accounts.",
-   "weight_basis": "CrowdStrike 2026 reports 82 percent of detections were malware free. Microsoft Digital Defense Report 2025 states phishing-resistant MFA blocks over 99 percent of identity based attacks. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, found MFA deployments resistant to phishing correlated with 9 percent lower breach likelihood than MFA without phishing resistance, noting positive MFA adoption had by then reached 90 to 100 percent across most organizations, so the remaining differentiator is phishing resistance specifically. KnowBe4 2026 records a 31.4 percent rise in phishing evading secure email gateways, which moves the burden to authentication.",
+   "risk_if_absent": "Standard MFA is bypassed by modern phishing and token theft. Attackers sign in rather than break in, and AI agents test customer and partner logins at machine speed. Drives cybersecurity, financial, and legal risk.",
+   "evidence": "Authentication method inventory, percent of admins and remote users on phishing-resistant methods, confirmation legacy authentication is disabled, count of exception accounts. Inventory of customer, partner, and broker login surfaces with MFA, lockout, and bot defense status, and the count of external login surfaces without them.",
+   "weight_basis": "CrowdStrike 2026 reports 82 percent of detections were malware free. Microsoft Digital Defense Report 2025 states phishing-resistant MFA blocks over 99 percent of identity based attacks. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, found MFA deployments resistant to phishing correlated with 9 percent lower breach likelihood than MFA without phishing resistance, noting positive MFA adoption had by then reached 90 to 100 percent across most organizations, so the remaining differentiator is phishing resistance specifically. KnowBe4 2026 records a 31.4 percent rise in phishing evading secure email gateways, which moves the burden to authentication. Added in v2.1: Shinhan Bank's 2026 breach of 25,729 people's records entered through a loan-broker login outside workforce scope (Herald Business, October 2026). Microsoft recorded more than 151,000 failed ARTEX-driven sign-ins against 327 accounts with no successful sign-in (Microsoft, November 25, 2026).",
    "remediation_band": "100K to 500K",
    "nist": [
     "PR.AA-01",
@@ -328,7 +330,8 @@
    "scenarios": [
     "S1",
     "S2",
-    "S4"
+    "S4",
+    "S6"
    ]
   },
   {
@@ -381,14 +384,14 @@
   {
    "ref": "ID3",
    "area": "Protect Your Identities",
-   "scope": "User, service, and machine accounts, API keys, and OAuth tokens",
-   "business_question": "Do you regularly check who and what reaches your systems, remove access nobody needs, and refresh the digital keys linking your systems together?",
-   "technical_question": "Do you periodically review user, privileged, service, and machine access to enforce least privilege and individual accounts, and rotate and expire API keys and OAuth tokens?",
-   "weight": 7,
-   "tier": "Tier 2",
-   "risk_if_absent": "Stale and excess access is the quiet path to insider and post departure breach, and non human identities usually sit outside the review cycle entirely. Drives cybersecurity, legal, and operational risk.",
-   "evidence": "Access review cadence and records, shared account elimination, service and machine account inventory with rotation and expiry, OAuth grant review.",
-   "weight_basis": "Varonis 2025 reports 88 percent of organizations hold stale but enabled ghost user accounts and 52 percent of employees use high risk OAuth applications. DBIR 2026 places credential abuse at 13 percent of initial access, and stolen credentials at 39 percent within the System Intrusion pattern.",
+   "scope": "User, service, and machine accounts, API keys, app secrets, and OAuth tokens",
+   "business_question": "Do you regularly check who and what reaches your systems, remove access nobody needs, and keep the digital keys linking your systems short-lived, out of your code, and usable only from expected places?",
+   "technical_question": "Do you periodically review user, privileged, service, and machine access to enforce least privilege and individual accounts, replace static API keys and app secrets with short-lived credentials where supported, scan code, images, and pipelines for exposed secrets, restrict service principals and app credentials to expected networks, and alert on credential additions to apps?",
+   "weight": 9,
+   "tier": "Tier 1",
+   "risk_if_absent": "Stale and excess access is the quiet path to insider and post departure breach, and non human identities usually sit outside the review cycle entirely. Drives cybersecurity, legal, and operational risk. An exposed secret turns into data access in minutes once an AI agent finds the secret.",
+   "evidence": "Access review cadence and records, shared account elimination, service and machine account inventory with owners, rotation, and expiry, percent of workloads on short-lived credentials, secret scanning coverage across repositories, images, and pipelines, network or location restrictions on service principals, alerts on app credential additions, OAuth grant review.",
+   "weight_basis": "Varonis 2025 reports 88 percent of organizations hold stale but enabled ghost user accounts and 52 percent of employees use high risk OAuth applications. DBIR 2026 places credential abuse at 13 percent of initial access, and stolen credentials at 39 percent within the System Intrusion pattern. Promoted to Tier 1 in v2.1. Microsoft observed an AI agent move from a client secret on GitHub to Azure Key Vault data in five minutes (Microsoft, November 25, 2026). One stolen app secret gave unauthorized sign-ins in 173 Microsoft 365 tenants in the ConnectWise Cloud Backup compromise (Huntress, October 2026). Vectra reports VAPOR PANDA agents forging admin access with keys from a 2022 mail server export and reaching an internal network with a VPN key from a 2024 leak (Vectra, December 2, 2026).",
    "remediation_band": "25K to 100K",
    "nist": [
     "PR.AA-05",
@@ -426,7 +429,8 @@
    },
    "scenarios": [
     "S4",
-    "S5"
+    "S5",
+    "S6"
    ]
   },
   {
@@ -534,8 +538,8 @@
    "weight": 9,
    "tier": "Tier 1",
    "risk_if_absent": "Partial coverage is the normal failure. Attackers land on the uncovered fraction. Drives cybersecurity, operational, and financial risk.",
-   "evidence": "EDR coverage as agents deployed divided by GV3 inventory count, by device class, including contractor and BYOD devices, plus agent health and tamper protection status.",
-   "weight_basis": "Deployment findings apply full value only at full coverage, which is why this control scores on measured coverage rather than a yes. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, found each 25 percentage point jump in EDR deployment across workstations and laptops correlated with an additional 10 percent decrease in breach likelihood, and ranked EDR the second most effective of twelve tracked controls. DBIR 2026 places ransomware in 48 percent of breaches, up from 44 percent.",
+   "evidence": "EDR coverage as agents deployed divided by GV3 inventory count, by device class, including contractor and BYOD devices, plus agent health and tamper protection status. EDR count reconciled against network discovery, including VPN gateways, appliances, container hosts, and older Linux servers.",
+   "weight_basis": "Deployment findings apply full value only at full coverage, which is why this control scores on measured coverage rather than a yes. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, found each 25 percentage point jump in EDR deployment across workstations and laptops correlated with an additional 10 percent decrease in breach likelihood, and ranked EDR the second most effective of twelve tracked controls. DBIR 2026 places ransomware in 48 percent of breaches, up from 44 percent. Added in v2.1: Vectra reports ARTEX operators directing agents to Windows hosts with no endpoint sensor, and names VPN gateways, old Linux servers, container hosts, and appliances as typical unprotected targets (Vectra, December 2, 2026).",
    "remediation_band": "100K to 500K",
    "nist": [
     "DE.CM-01",
@@ -576,13 +580,13 @@
    "ref": "DV2",
    "area": "Protect Your Devices",
    "scope": "Operating systems, applications, and server and cloud workloads",
-   "business_question": "Do you fix known, actively exploited security holes on a set schedule, and do you track whether the fix is complete, not partly done?",
-   "technical_question": "Do you patch on a risk-based schedule with a defined SLA for CISA Known Exploited Vulnerabilities, and do you measure the percent of KEV items fully remediated rather than partially remediated?",
+   "business_question": "Do you fix known, actively exploited security holes on a set schedule, within 48 hours for anything facing the internet, and do you track whether the fix is complete, not partly done?",
+   "technical_question": "Do you patch on a risk-based schedule with a defined SLA for CISA Known Exploited Vulnerabilities, remediate or virtually patch internet-facing flaws on the KEV list or with a public exploit within 48 hours, and measure the percent of KEV items fully remediated rather than partially remediated?",
    "weight": 9,
    "tier": "Tier 1",
    "risk_if_absent": "Exploitation is the leading way in, and partial remediation leaves the exploited instance live. Drives cybersecurity, operational, and financial risk.",
-   "evidence": "Percent of KEV entries fully remediated, median days to full remediation, count of partially remediated CVEs, patch SLA by severity, cloud workload scan coverage.",
-   "weight_basis": "DBIR 2026 puts exploitation of vulnerabilities at 31 percent of initial access, up 55 percent year over year, and reports only 26 percent of CISA KEV vulnerabilities fully remediated in 2025, down from 38 percent, with 16 percent unremediated.",
+   "evidence": "Percent of KEV entries fully remediated, median days to full remediation, count of partially remediated CVEs, patch SLA by severity, cloud workload scan coverage. Percent of internet-facing KEV or public-exploit flaws fixed or virtually patched within 48 hours.",
+   "weight_basis": "DBIR 2026 puts exploitation of vulnerabilities at 31 percent of initial access, up 55 percent year over year, and reports only 26 percent of CISA KEV vulnerabilities fully remediated in 2025, down from 38 percent, with 16 percent unremediated. Added in v2.1: CrowdStrike 2026 Threat Hunting Report found 88 percent of observed exploitation of flaws with a public proof of concept occurred within 48 hours of release in the first half of 2026.",
    "remediation_band": "100K to 500K",
    "nist": [
     "ID.RA-01",
@@ -715,14 +719,14 @@
   {
    "ref": "DV5",
    "area": "Protect Your Devices",
-   "scope": "Change, release, and third-party agent and firmware updates",
-   "business_question": "Do you test software and firmware updates before they go live, with a way to undo them if something breaks, and hold outside providers to the same standard?",
-   "technical_question": "Do you test, stage, and stage-roll third-party agent, firmware, and application updates with a proven rollback path, and require the same of managed providers pushing changes into your environment?",
+   "scope": "Change, release, third-party agent and firmware updates, and your own build pipelines and customer-facing pages",
+   "business_question": "Do you test software and firmware updates before they go live, with a way to undo them, hold outside providers to the same standard, and know when someone tampers with your own software builds or the pages your customers see?",
+   "technical_question": "Do you test, stage, and stage-roll third-party agent, firmware, and application updates with a proven rollback path, require the same of managed providers pushing changes into your environment, protect your own build and deployment pipelines against tampering, and monitor scripts on customer-facing pages for unauthorized changes?",
    "weight": 6,
    "tier": "Tier 3",
-   "risk_if_absent": "More mid-market downtime comes from your own changes and vendor pushes than from adversaries. A global vendor update with no staging is an unmanaged single point of failure. Drives operational and financial risk.",
-   "evidence": "Change approval records, staged rollout policy for security agents and firmware, documented and exercised rollback, contractual staging rights with managed providers, count of unplanned outages caused by change in the last 12 months.",
-   "weight_basis": "New in v2.0. No control in previous versions addressed self-inflicted or vendor-inflicted outage, despite disruption being the framework's stated target.",
+   "risk_if_absent": "More mid-market downtime comes from your own changes and vendor pushes than from adversaries. A global vendor update with no staging is an unmanaged single point of failure. Drives operational and financial risk. An attacker inside your build pipeline ships code to every customer.",
+   "evidence": "Change approval records, staged rollout policy for security agents and firmware, documented and exercised rollback, contractual staging rights with managed providers, count of unplanned outages caused by change in the last 12 months. Access controls and verified builds on your own build and deployment pipelines, pipeline change alerts, script integrity monitoring on checkout and login pages, and the last review of unauthorized script alerts.",
+   "weight_basis": "New in v2.0. No control in previous versions addressed self-inflicted or vendor-inflicted outage, despite disruption being the framework's stated target. Added in v2.1: Huntress documented an ARTEX-linked intrusion which tampered with a build and deployment pipeline and planted a checkout skimmer restored by persistence (Huntress, December 8, 2026).",
    "remediation_band": "Process only (under 25K)",
    "nist": [
     "PR.PS-01",
@@ -801,7 +805,8 @@
     "note": ""
    },
    "scenarios": [
-    "S1"
+    "S1",
+    "S6"
    ]
   },
   {
@@ -902,14 +907,14 @@
   {
    "ref": "NW4",
    "area": "Protect Your Networks",
-   "scope": "Security logs from network, edge, server, and cloud systems",
-   "business_question": "Do you collect security records from your network, systems, and cloud in one place, and keep them long enough to investigate an incident?",
-   "technical_question": "Do you centrally collect security logs from network, edge, server, and cloud systems, with retention long enough to investigate, and have you confirmed edge and firewall retention defaults were raised?",
+   "scope": "Security logs from network, edge, server, and cloud systems, and outbound traffic from servers",
+   "business_question": "Do you collect security records from your network, systems, and cloud in one place, keep them long enough to investigate an incident, and stop your servers from sending data to places they have no reason to reach?",
+   "technical_question": "Do you centrally collect security logs from network, edge, server, and cloud systems, with retention long enough to investigate, have you confirmed edge and firewall retention defaults were raised, do you restrict outbound traffic from production servers to approved destinations, and do you alert on bursts of cloud management and permission-testing calls?",
    "weight": 8,
    "tier": "Tier 2",
    "risk_if_absent": "Without preserved logs you cannot detect an intrusion, size the breach, or prove scope to regulators and insurers. Unproven scope means notifying everyone. Drives cybersecurity, legal, and financial risk.",
-   "evidence": "Central log platform, source coverage against GV3 inventory, retention period per source in days, firewall and edge retention setting, two sample investigations end to end.",
-   "weight_basis": "Sophos 2026 names missing logs the second most common impediment in investigations, with retention issues doubling year over year, driven by firewall appliances defaulting to seven days and in some cases 24 hours.",
+   "evidence": "Central log platform, source coverage against GV3 inventory, retention period per source in days, firewall and edge retention setting, two sample investigations end to end. Outbound allow-list for production servers covering webhook, tunneling, file transfer, and unapproved AI services, and alert rules for bursts of cloud control-plane and permission-testing calls. Log storage tamper-protected and separate from the administrator accounts it records.",
+   "weight_basis": "Sophos 2026 names missing logs the second most common impediment in investigations, with retention issues doubling year over year, driven by firewall appliances defaulting to seven days and in some cases 24 hours. Added in v2.1: Mandiant observed an ARTEX intrusion send command output to 491 rotating webhook.site URLs and sweep cloud permissions across 11 resource types in 8 seconds (Google Threat Intelligence Group and Mandiant, October 30, 2026). Huntress found logs altered or removed in an ARTEX-linked intrusion and recommends a separately monitored, tamper-protected log store (Huntress, December 8, 2026).",
    "remediation_band": "100K to 500K",
    "nist": [
     "DE.CM-01",
@@ -950,20 +955,21 @@
    },
    "scenarios": [
     "S1",
-    "S5"
+    "S5",
+    "S6"
    ]
   },
   {
    "ref": "NW5",
    "area": "Protect Your Networks",
-   "scope": "Internet facing and business critical applications, SaaS, and APIs",
-   "business_question": "Do you regularly test your public-facing and business-critical applications for weaknesses, and does anything you build follow secure coding practices?",
-   "technical_question": "Do you run a risk-based vulnerability management program for internet facing and business critical applications, including SaaS and APIs, with secure development requirements for what you build?",
-   "weight": 7,
-   "tier": "Tier 2",
-   "risk_if_absent": "Unpatched or insecure applications raise intrusion likelihood, downtime, and notification exposure at the same time. Drives cybersecurity, operational, legal, and financial risk.",
-   "evidence": "Application scan reports, remediation SLAs by severity, secure development standard, API inventory reconciled to GV3, authenticated testing coverage.",
-   "weight_basis": "DBIR 2026 identifies Basic Web Application Attacks among the top three patterns across most regions and industries, alongside System Intrusion and Social Engineering.",
+   "scope": "Internet facing and business critical applications, SaaS, APIs, and partner, customer, and employee portals",
+   "business_question": "Do you test every public-facing application, including partner, broker, employee, and test systems, for flaws letting outsiders see other people's records, and do your applications limit how fast and how much data anyone pulls out?",
+   "technical_question": "Do you run a risk-based vulnerability management program for every internet facing and business critical application and API, including partner, customer, employee mobile, and pre-production systems, with authenticated authorization testing for IDOR and authentication bypass, abuse controls such as rate limits, records-per-session alerts, and minimal response fields, and secure development requirements for what you build?",
+   "weight": 9,
+   "tier": "Tier 1",
+   "risk_if_absent": "Agentic attackers find the forgotten portal, the broker login, and the API with no authentication, then pull records at machine speed. Scanners miss authorization flaws. Drives cybersecurity, operational, legal, and financial risk.",
+   "evidence": "Inventory of every internet-facing application and API reconciled to GV3, including partner, broker, employee mobile, sales-support, and pre-production systems, authenticated authorization testing results within 12 months covering IDOR, authentication bypass, and missing API authentication, rate limits and records-per-session alerts on login, search, and record endpoints, response field minimization, generic error messages to unauthenticated users, secret scan of shipped JavaScript, application scan reports, authenticated testing coverage, remediation SLAs by severity, secure development standard.",
+   "weight_basis": "Promoted to Tier 1 in v2.1. Korean financial firms lost personal data of about 67,000 people in 2026 through SQL injection and authentication bypass in peripheral portals, not core banking (Zscaler ThreatLabz, October 14, 2026). DBIR 2026 identifies Basic Web Application Attacks among the top three patterns across most regions and industries.",
    "remediation_band": "25K to 100K",
    "nist": [
     "ID.RA-01",
@@ -1002,7 +1008,9 @@
     ],
     "note": ""
    },
-   "scenarios": []
+   "scenarios": [
+    "S6"
+   ]
   },
   {
    "ref": "DA1",
@@ -1150,7 +1158,8 @@
    "scenarios": [
     "S1",
     "S4",
-    "S5"
+    "S5",
+    "S6"
    ]
   },
   {
@@ -1245,7 +1254,8 @@
     "note": ""
    },
    "scenarios": [
-    "S5"
+    "S5",
+    "S6"
    ]
   },
   {
@@ -1502,14 +1512,14 @@
   {
    "ref": "PA2",
    "area": "Protect Your Partnerships",
-   "scope": "Vendor access to your systems, data, and accounts",
-   "business_question": "Do vendors get only the access they need to your systems, with strong login security, and is the access removed the moment the engagement ends?",
-   "technical_question": "Do you govern and least-privilege the access vendors and providers hold to your systems, data, and cloud accounts, require phishing-resistant authentication on those accounts, and remove access promptly when an engagement ends?",
+   "scope": "Vendor access to your systems, data, and accounts, including backup and management apps",
+   "business_question": "Do vendors and the apps they run get only the access they need to your systems, with strong login security, and is the access removed the moment the engagement ends?",
+   "technical_question": "Do you govern and least-privilege the access vendors and providers hold to your systems, data, and cloud accounts, require phishing-resistant authentication on those accounts, remove access promptly when an engagement ends, and treat backup, remote management, and other SaaS apps holding tenant-wide permissions as privileged identities, removing dormant consents?",
    "weight": 8,
    "tier": "Tier 2",
    "risk_if_absent": "Vendor accounts and integrations are a standing path in, and lingering access after an engagement ends is a breach waiting for a schedule. Drives operational, cybersecurity, and legal risk.",
-   "evidence": "Vendor access inventory, least privilege scoping per vendor, authentication method on vendor accounts, access expiry dates, offboarding records with dates, OAuth and SaaS-to-SaaS integration review.",
-   "weight_basis": "CrowdStrike 2026 attributes 35 percent of cloud incidents to valid account abuse. Varonis 2025 reports 52 percent of employees use high risk OAuth applications, the same integration path vendors use.",
+   "evidence": "Vendor access inventory, least privilege scoping per vendor, authentication method on vendor accounts, access expiry dates, offboarding records with dates, OAuth and SaaS-to-SaaS integration review. Consent scopes for every backup and management app, dormant consent removal records, and sign-in alerts for vendor apps from unexpected networks.",
+   "weight_basis": "CrowdStrike 2026 attributes 35 percent of cloud incidents to valid account abuse. Varonis 2025 reports 52 percent of employees use high risk OAuth applications, the same integration path vendors use. Added in v2.1: the ConnectWise Cloud Backup compromise used the backup app's own pre-granted Microsoft 365 access, and ConnectWise told partners to check tenants with old or dormant connections (eSecurity Planet, October 19, 2026).",
    "remediation_band": "25K to 100K",
    "nist": [
     "GV.SC-04",
@@ -1690,13 +1700,13 @@
    "ref": "UP1",
    "area": "Protect Your Uptime",
    "scope": "Around the clock detection, triage, and containment authority",
-   "business_question": "Do you have someone watching for attacks around the clock, with pre-approved authority to shut systems down fast, and a guaranteed response time?",
-   "technical_question": "Do you have detection and response coverage outside business hours, with a named responder, pre-delegated authority to isolate systems without waiting for executive approval, and a contractual response time?",
+   "business_question": "Do you have someone watching for attacks around the clock, with pre-approved authority and automated tools to shut compromised systems down in minutes, and a guaranteed response time?",
+   "technical_question": "Do you have detection and response coverage outside business hours, with a named responder, pre-delegated authority to isolate systems without waiting for executive approval, automated containment for high-confidence detections, decoy accounts or honeytokens wired to the responder, and a contractual response time measured in minutes?",
    "weight": 10,
    "tier": "Tier 1",
    "risk_if_absent": "Attackers work when you do not. Every hour between compromise and containment is an hour of dwell, exfiltration, and eventual downtime. This is the highest impact control on disruption duration. Drives operational, financial, and cybersecurity risk.",
-   "evidence": "Hours of monitoring coverage, named provider or internal rota with contractual response time, pre-delegated containment authority in writing, mean time to detect and mean time to contain over the last four incidents, out of hours escalation test result.",
-   "weight_basis": "Sophos 2026 reports 88.10 percent of ransomware was deployed during non-business hours and 78.85 percent of exfiltration occurred off hours, and records median dwell of 2 days for managed detection cases against 5 days for reactive incident response cases. Mandiant 2026 documents access handoffs between actors in under 30 seconds.",
+   "evidence": "Hours of monitoring coverage, named provider or internal rota with contractual response time, pre-delegated containment authority in writing, automated containment playbooks and the detections they act on, decoy accounts and honeytokens deployed, mean time to detect and mean time to contain in minutes over the last four incidents, quarterly out of hours escalation test result against the target.",
+   "weight_basis": "Sophos 2026 reports 88.10 percent of ransomware was deployed during non-business hours and 78.85 percent of exfiltration occurred off hours, and records median dwell of 2 days for managed detection cases against 5 days for reactive incident response cases. Mandiant 2026 documents access handoffs between actors in under 30 seconds. Added in v2.1: ARTEX-driven intrusions reached privileged cloud access in under three hours (Microsoft, November 25, 2026), and in one Mandiant case deep access came 15 minutes after the first compromised account. ReliaQuest Annual Threat Report 2025 records a 6.3 hour mean time to contain without automated response against as little as 3 minutes with automated response.",
    "remediation_band": "100K to 500K",
    "nist": [
     "DE.CM-01",
@@ -1739,7 +1749,8 @@
    "scenarios": [
     "S1",
     "S4",
-    "S5"
+    "S5",
+    "S6"
    ]
   },
   {
@@ -2134,6 +2145,49 @@
      "stage": "Cost: notification readiness"
     }
    ]
+  },
+  {
+   "id": "S6",
+   "name": "Outside data theft through applications",
+   "note": "The agentic event. Zscaler 2026: personal data of about 67,000 people taken from Korean financial firms through peripheral web portals and APIs.",
+   "chain": [
+    {
+     "ref": "GV3",
+     "stage": "Exposure: unknown applications"
+    },
+    {
+     "ref": "NW1",
+     "stage": "Exposure: internet footprint"
+    },
+    {
+     "ref": "NW5",
+     "stage": "Entry: application and API flaws"
+    },
+    {
+     "ref": "ID1",
+     "stage": "Entry: customer and partner logins"
+    },
+    {
+     "ref": "ID3",
+     "stage": "Entry: exposed secrets"
+    },
+    {
+     "ref": "DA3",
+     "stage": "Impact: records within reach"
+    },
+    {
+     "ref": "NW4",
+     "stage": "Detection: logs and outbound traffic"
+    },
+    {
+     "ref": "UP1",
+     "stage": "Containment: minutes, not hours"
+    },
+    {
+     "ref": "DA5",
+     "stage": "Cost: notification readiness"
+    }
+   ]
   }
  ],
  "scoring": {
@@ -2227,7 +2281,7 @@
    {
     "activity": "Tier 1 control check",
     "frequency": "Monthly",
-    "scope": "Ten controls only. Coverage and verification status."
+    "scope": "Twelve controls only. Coverage and verification status."
    },
    {
     "activity": "External attack surface scan",
@@ -2267,7 +2321,7 @@
     "control": "DV2",
     "measure": "Scanner survival curve",
     "frequency": "Monthly",
-    "target": "Under 14 days for internet facing",
+    "target": "48 hours for internet facing KEV or public exploit, under 14 days median otherwise",
     "owner": "IT operations"
    },
    {
@@ -2510,24 +2564,60 @@
   {
    "source": "IBM and Ponemon Institute, Cost of a Data Breach Report 2026",
    "findings": "Global average breach cost of 4.99 million dollars, up 12 percent. United States average of 11.5 million dollars, a record. Mean time to identify and contain a breach of 247 days. Phishing was the top initial attack vector for the fourth year in a row. AI-driven attacks rose 56 percent and added 1 million dollars on average per breach. Security teams using AI and automation extensively cut breach time by 65 days and cost by 1.93 million dollars. Used for context in the repository. Not a weighting input."
+  },
+  {
+   "source": "FBI FLASH-20261113-001, ARTEX Autonomous Penetration Testing Framework (November 13, 2026)",
+   "findings": "ARTEX automates reconnaissance through exfiltration. Some intrusions reached privileged access in under three hours. Observed entry through unsigned SAML, XXE, SSRF, IDOR, SQL injection, hardcoded passwords in JavaScript, and missing API authentication. Agents inventoried hosts lacking EDR to choose targets."
+  },
+  {
+   "source": "Microsoft Threat Intelligence, ARTEX reports (October 21, November 6, and November 25, 2026)",
+   "findings": "More than 151,000 failed sign-ins against 327 accounts, peaking at 2,900 a minute, with no success. Privileged cloud access in under three hours in multiple intrusions. An agent moved from a GitHub client secret to Azure Key Vault data in five minutes. Decoys and honeytokens gave high-confidence signal."
+  },
+  {
+   "source": "Google Threat Intelligence Group and Mandiant, ARTEX and Friends (October 30, 2026)",
+   "findings": "About 4 hours from first compromised account to deep access, 15 minutes in one case. Endpoint protection blocked lateral movement. Command output sent to 491 rotating webhook URLs. Five defensive layers: control plane, identities and keys, configuration, application protections, behavioral detection."
+  },
+  {
+   "source": "Zscaler ThreatLabz and CrowdStrike, South Korean financial sector ARTEX campaign (October 2026)",
+   "findings": "Personal data of about 67,000 people exfiltrated through SQL injection and authentication bypass in peripheral portals and employee mobile backends. Detection took 15 to 68 hours at three banks per Korean press reporting."
+  },
+  {
+   "source": "Huntress and ConnectWise, Cloud Backup compromise (October 2026)",
+   "findings": "A stolen app secret produced unauthorized sign-ins in 173 Microsoft 365 tenants. ConnectWise suspended Cloud Backup on October 17 and began a phased return on October 21."
+  },
+  {
+   "source": "CrowdStrike 2026 Threat Hunting Report and VAPOR PANDA reports (August to November 2026)",
+   "findings": "88 percent of observed exploitation of flaws with a public proof of concept occurred within 48 hours of release in the first half of 2026. VAPOR PANDA used ARTEX against 200+ organizations in 11 days, with post-exploitation confirmed at nine."
+  },
+  {
+   "source": "ReliaQuest Annual Threat Report 2025",
+   "findings": "Mean time to contain of 6.3 hours without automated response playbooks, against as little as 3 minutes with automation."
+  },
+  {
+   "source": "Huntress, ARTEX-linked intrusions research (December 8, 2026)",
+   "findings": "A checkout skimming intrusion tampered with a build and deployment pipeline, planted a skimmer restored by persistence, and altered or removed logs. Over 270 commands ran in under an hour in one incident."
+  },
+  {
+   "source": "Vectra AI, ARTEX in Real Attacks: Three Campaigns Since September (December 2, 2026)",
+   "findings": "In two of three campaigns the attack avoided endpoints. Operators directed agents to hosts with no endpoint sensor. VAPOR PANDA forged admin access with keys from a 2022 mail server export. DIVD lost full server control 18 minutes after break-in, and a person first saw the 15-minute alert seven hours later."
   }
  ],
  "validation": [
   {
    "test": "V1. Retrospective validity",
-   "method": "Score ten documented incidents against v2.0 using only facts publicly known before the incident date. Report how many would have scored above 70 percent enterprise readiness, and how many would have been caught by the floor rules or a scenario minimum.",
+   "method": "Score ten documented incidents against v2.1 using only facts publicly known before the incident date. Report how many would have scored above 70 percent enterprise readiness, and how many would have been caught by the floor rules or a scenario minimum.",
    "metric": "Candidate cases: KNP Logistics, Sensata Technologies, Change Healthcare, MGM Resorts, Clorox, Anchor Industries, plus four mid-market cases from claims data.",
-   "reporting_rule": "Publish the misses. A framework with no published misses has not been tested."
+   "reporting_rule": "Publish the misses. A framework with no published misses has not been tested. First published run: the December 2026 ARTEX stress test, which reported its misses and drove the v2.1 changes. A re-test of v2.1 followed on December 14, 2026."
   },
   {
    "test": "V2. Inter-rater reliability",
    "method": "Two independent assessors score the same five organizations blind, without conferring. Compare control level scores and the composite.",
    "metric": "Correlation across control scores, plus the count of controls where the two answers differ by more than one verification tier or 20 coverage points.",
-   "reporting_rule": "A correlation under 0.8 means the questions still carry too much interpretation and need further decomposition."
+   "reporting_rule": "A correlation under 0.8 means the questions still carry too much interpretation and need further decomposition. First run, December 2026, as a proxy: a rule-based second rater scored 63 ARTEX behaviors against the control text without the first rater's control mapping, and agreed on 58 of 63, Cohen's kappa 0.85. The proxy tests the control text, not organization scoring, so the organization test remains open."
   },
   {
    "test": "V3. Predictive tracking",
-   "method": "Recruit twenty portfolio companies. Record baseline v2.0 scores, then track claims, downtime hours, and mean time to contain over 24 months.",
+   "method": "Recruit twenty portfolio companies. Record baseline v2.1 scores, then track claims, downtime hours, and mean time to contain over 24 months.",
    "metric": "Correlation between baseline scenario minimum score and subsequent downtime hours. Note the confound: Coalition 2026 reports global severity already down 19 percent year over year, so any improvement must be measured against the market trend rather than against the baseline alone.",
    "reporting_rule": "Publish the result whichever way the result falls. State the confound in the publication."
   }
@@ -2539,7 +2629,7 @@
   },
   {
    "topic": "Tier 1, weight 9 to 10",
-   "text": "Controls where the evidence shows a direct effect on whether a disruption happens or how long the disruption lasts. Ten controls. A gap in any one caps reported readiness at 60 percent."
+   "text": "Controls where the evidence shows a direct effect on whether a disruption happens or how long the disruption lasts. Twelve controls since v2.1 promoted NW5 and ID3. A gap in any one caps reported readiness at 60 percent."
   },
   {
    "topic": "Tier 2, weight 7 to 8",

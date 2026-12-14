@@ -1,5 +1,5 @@
 ---
-title: "CSSF v2.0 area: Protect Your Uptime"
+title: "CSSF v2.1 area: Protect Your Uptime"
 slug: uptime
 category: learn/areas
 tags:
@@ -7,7 +7,7 @@ tags:
   - cybersecurity
   - security-controls
   - uptime
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
@@ -19,7 +19,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Ref | What the control covers | Weight | Tier | Loss scenarios |
 | --- | --- | --- | --- | --- |
-| [UP1](#up1) | Around the clock detection, triage, and containment authority | 10 | Tier 1 | S1, S4, S5 |
+| [UP1](#up1) | Around the clock detection, triage, and containment authority | 10 | Tier 1 | S1, S4, S5, S6 |
 | [UP2](#up2) | Recovery time and recovery point objectives, proven by test | 9 | Tier 1 | S1 |
 | [UP3](#up3) | Manual workarounds and degraded-mode operating procedures | 7 | Tier 2 | S3 |
 | [UP4](#up4) | Process to system to vendor dependency mapping | 7 | Tier 2 | S3 |
@@ -29,19 +29,19 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 **Around the clock detection, triage, and containment authority**
 
-**Business control question.** Do you have someone watching for attacks around the clock, with pre-approved authority to shut systems down fast, and a guaranteed response time?
+**Business control question.** Do you have someone watching for attacks around the clock, with pre-approved authority and automated tools to shut compromised systems down in minutes, and a guaranteed response time?
 
-**Technical control question.** Do you have detection and response coverage outside business hours, with a named responder, pre-delegated authority to isolate systems without waiting for executive approval, and a contractual response time?
+**Technical control question.** Do you have detection and response coverage outside business hours, with a named responder, pre-delegated authority to isolate systems without waiting for executive approval, automated containment for high-confidence detections, decoy accounts or honeytokens wired to the responder, and a contractual response time measured in minutes?
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 10 | Tier 1 | 100K to 500K | S1, S4, S5 | [Project 6](../../projects/06-watch-around-the-clock.md) (primary) |
+| 10 | Tier 1 | 100K to 500K | S1, S4, S5, S6 | [Project 6](../../projects/06-watch-around-the-clock.md) (primary) |
 
 **Business risk if absent.** Attackers work when you do not. Every hour between compromise and containment is an hour of dwell, exfiltration, and eventual downtime. This is the highest impact control on disruption duration. Drives operational, financial, and cybersecurity risk.
 
-**Evidence to demand from IT or a vendor.** Hours of monitoring coverage, named provider or internal rota with contractual response time, pre-delegated containment authority in writing, mean time to detect and mean time to contain over the last four incidents, out of hours escalation test result.
+**Evidence to demand from IT or a vendor.** Hours of monitoring coverage, named provider or internal rota with contractual response time, pre-delegated containment authority in writing, automated containment playbooks and the detections they act on, decoy accounts and honeytokens deployed, mean time to detect and mean time to contain in minutes over the last four incidents, quarterly out of hours escalation test result against the target.
 
-**Weight basis.** Sophos 2026 reports 88.10 percent of ransomware was deployed during non-business hours and 78.85 percent of exfiltration occurred off hours, and records median dwell of 2 days for managed detection cases against 5 days for reactive incident response cases. Mandiant 2026 documents access handoffs between actors in under 30 seconds.
+**Weight basis.** Sophos 2026 reports 88.10 percent of ransomware was deployed during non-business hours and 78.85 percent of exfiltration occurred off hours, and records median dwell of 2 days for managed detection cases against 5 days for reactive incident response cases. Mandiant 2026 documents access handoffs between actors in under 30 seconds. Added in v2.1: ARTEX-driven intrusions reached privileged cloud access in under three hours (Microsoft, November 25, 2026), and in one Mandiant case deep access came 15 minutes after the first compromised account. ReliaQuest Annual Threat Report 2025 records a 6.3 hour mean time to contain without automated response against as little as 3 minutes with automated response.
 
 **Crosswalk**
 

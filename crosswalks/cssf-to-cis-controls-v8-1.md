@@ -5,7 +5,7 @@ category: crosswalks
 tags:
   - cssf
   - cis-controls
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 
