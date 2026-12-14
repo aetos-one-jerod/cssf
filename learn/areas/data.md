@@ -150,7 +150,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 **Evidence to demand from IT or a vendor.** Out-of-band verification policy naming an independent number source, dual authorization thresholds, vendor bank change verification process, finance team training records, count of attempted fraud caught by the process.
 
-**Weight basis.** Coalition 2026 puts business email compromise at 31 percent of claims with an average loss of 27,000 dollars, and funds transfer fraud at 27 percent of claims with an average loss of 141,000 dollars. High frequency, low disruption, which places the weight in Tier 3. Corrected in v2.0: v2.0 described these as among the costliest claims. FBI IC3 2025 Annual Report: businesses reported over 30 million dollars in BEC losses with a confirmed AI nexus, primarily voice cloning used to request a wire payment, which is why the control now names the callback number source as the control point rather than the callback itself.
+**Weight basis.** Coalition 2026 puts business email compromise at 31 percent of claims with an average loss of 27,000 dollars, and funds transfer fraud at 27 percent of claims with an average loss of 141,000 dollars. High frequency, low disruption, which places the weight in Tier 3. Corrected in version 2: earlier versions described these as among the costliest claims. FBI IC3 2025 Annual Report: businesses reported over 30 million dollars in BEC losses with a confirmed AI nexus, primarily voice cloning used to request a wire payment, which is why the control now names the callback number source as the control point rather than the callback itself.
 
 **Crosswalk**
 

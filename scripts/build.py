@@ -455,7 +455,7 @@ def learn_pages():
     for c in D["controls"]:
         L.append(f"| {c['ref']} | {c['tier']} | {c['weight']} | {cell(c['weight_basis'])} |")
     L.append("\n## Validation method\n")
-    L.append("Version 2.0 made an effectiveness claim with no test attached. These three tests would falsify the framework.\n")
+    L.append("Earlier versions made an effectiveness claim with no test attached. These three tests would falsify the framework.\n")
     for v in D["validation"]:
         L.append(f"### {v['test']}\n")
         L.append(f"**Method.** {v['method']}\n")

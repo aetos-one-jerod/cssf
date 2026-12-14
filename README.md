@@ -47,9 +47,9 @@ IBM and Ponemon Institute report in the [Cost of a Data Breach Report 2026](http
 | [Protect Your Partnerships](./learn/areas/partnerships.md) | PA1 to PA5 | Vendors, access, on-site, concentration, contracts |
 | [Protect Your Uptime](./learn/areas/uptime.md) | UP1 to UP5 | Around-the-clock response, tested recovery, workarounds |
 
-Version 2.1 follows a test of v2.0 against ARTEX, the AI agent framework behind a wave of 2026 intrusions, and a re-test of the revision. Both runs published their misses. Read the [ARTEX stress test](./learn/10-artex-stress-test.md) for what changed and why.
+Version 2.1 follows a test of the December 1, 2026 release against ARTEX, the AI agent framework behind a wave of 2026 intrusions, and a re-test of the revision. Both runs published their misses. Read the [ARTEX stress test](./learn/10-artex-stress-test.md) for what changed and why.
 
-Protect Your Uptime is new in v2.0. Version 2.0 named business disruption as the target and had no continuity, recovery validation, or out-of-hours response control.
+Protect Your Uptime arrived with version 2, which named business disruption as the target. Earlier versions had no continuity, recovery validation, or out-of-hours response control.
 
 ## How the score works
 
@@ -83,7 +83,7 @@ The [crosswalks](./crosswalks/README.md) map every control to NIST CSF 2.0, ISO/
 
 ## What the CSSF does not claim
 
-Version 2.0 no longer claims to reduce how often incidents occur. Weights are ordinal priorities, not effect sizes or probabilities. Insurance and telemetry findings are correlations, not proof of cause. The [validation method](./learn/06-weights-and-validation.md) lists three tests to falsify the framework.
+Version 2.1 does not claim to reduce how often incidents occur. Weights are ordinal priorities, not effect sizes or probabilities. Insurance and telemetry findings are correlations, not proof of cause. The [validation method](./learn/06-weights-and-validation.md) lists three tests to falsify the framework.
 
 ## Repository map
 

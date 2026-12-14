@@ -183,7 +183,7 @@ Mapping notes: ISO/IEC 27002 has no dedicated end-of-life control. Mapping is su
 
 **Evidence to demand from IT or a vendor.** Change approval records, staged rollout policy for security agents and firmware, documented and exercised rollback, contractual staging rights with managed providers, count of unplanned outages caused by change in the last 12 months. Access controls and verified builds on your own build and deployment pipelines, pipeline change alerts, script integrity monitoring on checkout and login pages, and the last review of unauthorized script alerts.
 
-**Weight basis.** New in v2.0. No control in previous versions addressed self-inflicted or vendor-inflicted outage, despite disruption being the framework's stated target. Added in v2.1: Huntress documented an ARTEX-linked intrusion which tampered with a build and deployment pipeline and planted a checkout skimmer restored by persistence (Huntress, December 8, 2026).
+**Weight basis.** New in version 2. No control in previous versions addressed self-inflicted or vendor-inflicted outage, despite disruption being the framework's stated target. Added in v2.1: Huntress documented an ARTEX-linked intrusion which tampered with a build and deployment pipeline and planted a checkout skimmer restored by persistence (Huntress, December 8, 2026).
 
 **Crosswalk**
 

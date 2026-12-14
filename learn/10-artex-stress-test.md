@@ -1,5 +1,5 @@
 ---
-title: "CSSF v2.0 against ARTEX: a retrospective stress test"
+title: "CSSF v2.1 and ARTEX: stress test, revision, and re-test"
 slug: artex-stress-test
 category: learn
 tags:
@@ -11,9 +11,9 @@ last_reviewed: 2026-12-14
 ---
 
 
-# CSSF v2.0 against ARTEX: a retrospective stress test
+# CSSF v2.1 and ARTEX: stress test, revision, and re-test
 
-The CSSF validation method asks for retrospective tests with the misses published. This page reports the first run against v2.0, the changes the test drove in v2.1, a re-test of the revision, and a second-rater check of the coverage scoring.
+The CSSF validation method asks for retrospective tests with the misses published. This page reports the first run against the December 1, 2026 release, the changes the test drove in v2.1, a re-test of the revision, and a second-rater check of the coverage scoring.
 
 ## Bottom line
 
@@ -64,14 +64,14 @@ The same analyst wrote the changes and the model, so the re-test used three safe
 
 | Profile | Modeled loss cut vs typical, parts run as scored | Parts at 60 percent strength | Parts at 30 percent strength |
 | --- | --- | --- | --- |
-| v2.0 floor | 24% | 24% | 24% |
+| December 1 release, floor | 24% | 24% | 24% |
 | v2.1 floor | 82% | 66% | 48% |
-| v2.0 full | 76% | 76% | 76% |
+| December 1 release, full | 76% | 76% | 76% |
 | v2.1 full | 97% | 92% | 83% |
 
 - The v2.1 full result at full strength reproduces the earlier addenda result by construction, so 83 to 92 percent is the defensible range.
-- The ConnectWise-style vendor-app path falls from 23 percent under the v2.0 floor to 12 percent under the v2.1 floor, driven by ID3's promotion.
-- A modeled pipeline tampering and skimming path falls from 3.1 percent under v2.0 full to between 0.4 and 2.3 percent under v2.1 full, depending on how fully the new DV5 parts run.
+- The ConnectWise-style vendor-app path falls from 23 percent under the December 1 release floor to 12 percent under the v2.1 floor, driven by ID3's promotion.
+- A modeled pipeline tampering and skimming path falls from 3.1 percent under the full December 1 release to between 0.4 and 2.3 percent under v2.1 full, depending on how fully the new DV5 parts run.
 - The first draft of the revision dropped application scan reports and authenticated testing coverage from NW5. Version 2.1 restores both.
 - Eight behaviors from incidents published after the revision's first draft (the European Commission, DIVD, Huntress, Vectra, and Sophos reports) shaped the v2.1 corrections, so they no longer count as out-of-sample. No fresh out-of-sample test of v2.1 exists yet.
 

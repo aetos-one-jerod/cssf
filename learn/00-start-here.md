@@ -29,7 +29,7 @@ The primary audience is the CEO, CFO, and COO. The secondary audience is the CMO
 
 ## What version 2 no longer claims
 
-Earlier versions implied the framework reduces how often incidents occur. Coalition's 2026 claims data puts global claims frequency at 1.54 percent, and stacking the previously cited control effects yields a reduction too small for any mid-market company to detect. Version 2.0 targets the duration and cost of disruption instead.
+Earlier versions implied the framework reduces how often incidents occur. Coalition's 2026 claims data puts global claims frequency at 1.54 percent, and stacking the previously cited control effects yields a reduction too small for any mid-market company to detect. Version 2.1 targets the duration and cost of disruption instead.
 
 ## The eight areas
 
@@ -62,7 +62,7 @@ Insurance and telemetry findings are correlations from claims, incident response
 
 ## How the CSSF gets tested
 
-The framework publishes its misses. The [ARTEX stress test](./10-artex-stress-test.md) scored v2.0 against the AI agent attacks of late 2026, drove version 2.1, and re-tested the result.
+The framework publishes its misses. The [ARTEX stress test](./10-artex-stress-test.md) scored the December 1, 2026 release against the AI agent attacks of late 2026, drove version 2.1, and re-tested the result.
 
 ## Next step after the CSSF
 

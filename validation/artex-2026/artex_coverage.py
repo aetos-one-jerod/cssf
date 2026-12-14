@@ -1,4 +1,4 @@
-"""ARTEX observed behaviors (FBI FLASH-20261113-001 plus vendor reports) mapped to CSSF v2.0 controls.
+"""ARTEX observed behaviors (FBI FLASH-20261113-001 plus vendor reports) mapped to CSSF controls as released December 1, 2026.
 Rating: F = a CSSF control names the defense and its evidence would expose the gap.
         P = a CSSF control touches the area, but the question or evidence would let the gap pass.
         N = no CSSF control addresses the behavior.

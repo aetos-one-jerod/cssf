@@ -78,7 +78,7 @@ This area holds 4 controls. Each control pairs a business question for executive
 
 **Evidence to demand from IT or a vendor.** Tested plan, last tabletop date and participant list including executives and legal, scenario coverage against the Loss Scenarios tab, after action items with owners and closure dates.
 
-**Weight basis.** Set at Tier 2. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, ranked incident response planning fourth among twelve tracked controls in reducing breach claim likelihood, behind EDR, logging and monitoring, and awareness and phishing testing, and noted planning also drives secondary gains in security behavior and control implementation. No percentage reduction was published for this control, the earlier v2.0 workbook's 13 percent figure does not appear in the source and has been removed rather than corrected. Weight reflects the ordinal ranking, not an unverified statistic.
+**Weight basis.** Set at Tier 2. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, ranked incident response planning fourth among twelve tracked controls in reducing breach claim likelihood, behind EDR, logging and monitoring, and awareness and phishing testing, and noted planning also drives secondary gains in security behavior and control implementation. No percentage reduction was published for this control, an earlier workbook's 13 percent figure does not appear in the source and has been removed rather than corrected. Weight reflects the ordinal ranking, not an unverified statistic.
 
 **Crosswalk**
 

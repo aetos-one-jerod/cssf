@@ -13,7 +13,7 @@ last_reviewed: 2026-12-14
 
 # Protect Your Uptime (UP)
 
-> New in v2.0. Business disruption is the target. These five controls cover around-the-clock response, recovery proven by test, manual workarounds, dependency maps, and crisis capability.
+> New in version 2. Business disruption is the target. These five controls cover around-the-clock response, recovery proven by test, manual workarounds, dependency maps, and crisis capability.
 
 This area holds 5 controls. Each control pairs a business question for executives with a technical question for IT, and lists the evidence to demand.
 
@@ -117,7 +117,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 **Evidence to demand from IT or a vendor.** Documented workaround per critical process, last exercise date and participants, maximum duration the workaround sustains, dependencies the workaround still requires, customer communication plan for degraded mode.
 
-**Weight basis.** New in v2.0. Veeam 2026 reports 38 percent of organizations experienced extended downtime of critical systems, which is the exposure this control addresses directly and no v2.0 control addressed at all.
+**Weight basis.** New in version 2. Veeam 2026 reports 38 percent of organizations experienced extended downtime of critical systems, which is the exposure this control addresses directly and no earlier control addressed at all.
 
 **Crosswalk**
 
@@ -146,7 +146,7 @@ Mapping notes: CIS Controls v8.1 does not address manual or degraded-mode operat
 
 **Evidence to demand from IT or a vendor.** Dependency map per critical process, recovery sequencing order derived from the map, identity and authentication dependencies identified, vendor dependencies reconciled to PA4, last refresh date.
 
-**Weight basis.** New in v2.0. Mandiant 2026 documents ransomware targeting identity and virtualization management, which are dependencies rather than assets and are routinely missing from recovery plans.
+**Weight basis.** New in version 2. Mandiant 2026 documents ransomware targeting identity and virtualization management, which are dependencies rather than assets and are routinely missing from recovery plans.
 
 **Crosswalk**
 
@@ -184,7 +184,7 @@ Mapping notes: CIS Controls v8.1 has no process dependency mapping safeguard. Ma
 
 **Evidence to demand from IT or a vendor.** Signed retainers or panel arrangements with response times, named activation authority and threshold, ransom payment position approved in advance, holding statements drafted, out of band communication method tested, insurer notification requirements understood.
 
-**Weight basis.** New in v2.0, splitting execution capability from PE2 exercise. Coalition 2026 shows active claims management stabilizing loss trends, with global severity down 19 percent year over year to an average of 116,000 dollars.
+**Weight basis.** New in version 2, splitting execution capability from PE2 exercise. Coalition 2026 shows active claims management stabilizing loss trends, with global severity down 19 percent year over year to an average of 116,000 dollars.
 
 **Crosswalk**
 

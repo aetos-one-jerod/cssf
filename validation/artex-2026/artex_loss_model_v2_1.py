@@ -9,7 +9,7 @@ for d in (1.0,0.6,0.3):
     print(f"v2.1 floor d={d}: P_any={mf['p_any']:.4f} EL=${mf['el']:,.0f} red={100*(1-mf['el']/62790):.1f}% AP3={mf['ap3']:.4f} race={min(mf['race'].values()):.2f}-{max(mf['race'].values()):.2f}")
     print(f"v2.1 full  d={d}: P_any={mu['p_any']:.4f} EL=${mu['el']:,.0f} red={100*(1-mu['el']/62790):.1f}% AP3={mu['ap3']:.4f}")
 exec("#"+SRC2.split("# --- AP6")[1].split('print("\\nAP6')[0])
-for label, prof, dd in (("typical", typical, None), ("v2.0 full", full, None)):
+for label, prof, dd in (("typical", typical, None), ("Dec 1 release full", full, None)):
     pr=dict(prof); pr["PIPE"]=0.10; r=run(pr); print(label, round(float(r['AP6 Web app to pipeline tampering and skimming']['p'].mean()),4))
 for d in (1.0,0.6,0.3):
     pr = revised(typical, CSSF, FULL_STRENGTH, d); pr["PIPE"]=max(0.10, FULL_STRENGTH*d)

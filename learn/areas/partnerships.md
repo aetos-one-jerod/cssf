@@ -152,7 +152,7 @@ Mapping notes: CIS Controls v8.1 gives limited coverage of physical security. Ma
 
 **Evidence to demand from IT or a vendor.** Critical process to vendor map from the Critical Processes tab, list of single points of failure with no alternative, documented fallback or exit plan per item, last exit or failover test date, contractual data portability terms.
 
-**Weight basis.** New in v2.0. DBIR 2026 places third-party involvement at 48 percent of breaches. SecurityScorecard 2026 reports 90 percent of leaders believe operations would continue seamlessly through a critical vendor incident while 78 percent cover under half their ecosystem, which is a confidence gap rather than a capability.
+**Weight basis.** New in version 2. DBIR 2026 places third-party involvement at 48 percent of breaches. SecurityScorecard 2026 reports 90 percent of leaders believe operations would continue seamlessly through a critical vendor incident while 78 percent cover under half their ecosystem, which is a confidence gap rather than a capability.
 
 **Crosswalk**
 
@@ -188,7 +188,7 @@ Mapping notes: CIS Controls v8.1 has no vendor concentration safeguard. Mapping 
 
 **Evidence to demand from IT or a vendor.** Contract clause inventory across tier 1 vendors, notification SLA in hours, restoration and service credit terms, subcontractor disclosure obligation, named incident contact and out of band channel, audit rights exercised at least once.
 
-**Weight basis.** New in v2.0. SecurityScorecard 2026 reports 55 percent of organizations still coordinate with vendors during a breach by phone, meeting, or email, and 60 percent take eight days or more to remediate a high severity issue.
+**Weight basis.** New in version 2. SecurityScorecard 2026 reports 55 percent of organizations still coordinate with vendors during a breach by phone, meeting, or email, and 60 percent take eight days or more to remediate a high severity issue.
 
 **Crosswalk**
 

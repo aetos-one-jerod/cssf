@@ -2,7 +2,7 @@
 
 ## 2.1.0 (2026-12-14)
 
-Driven by the [ARTEX stress test](./learn/10-artex-stress-test.md): the first published run of validation test V1 against v2.0, a re-test of the draft revision, and a rule-based second-rater check. The control count stays at 38. The Tier 1 count rises from ten to twelve.
+Driven by the [ARTEX stress test](./learn/10-artex-stress-test.md): the first published run of validation test V1 against the December 1, 2026 release, a re-test of the draft revision, and a rule-based second-rater check. The control count stays at 38. The Tier 1 count rises from ten to twelve.
 
 **Controls**
 
@@ -33,7 +33,7 @@ Driven by the [ARTEX stress test](./learn/10-artex-stress-test.md): the first pu
 
 - Added steps to Projects 1, 3, 4, 6, and 7, made NW5 a primary control in Project 4, and updated the Project 3 and roadmap PRJ-03 success metrics
 - Added the stress test page and the validation folder with the models, both raters, and all ratings
-- Version references now read v2.1. Statements of fact about v2.0, such as controls new in v2.0, keep their original version.
+- Version references now read v2.1. Notes about earlier releases name them by date or as version 2, so no current text reads as a 2.0 claim. The 2.0.0 entry below stays as the release record.
 - NIST CSF 2.0, ISO/IEC 27002:2022, and CIS Controls v8.1 mappings are unchanged. Review the NW4, NW5, ID1, ID3, DV5, and UP1 mappings against the new scope before the next release.
 - Open: the second-rater check on v2.1 scored kappa 0.64, below the 0.8 bar, mostly over how application scan reports score for injection flaws in NW5
 

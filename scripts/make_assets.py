@@ -97,7 +97,7 @@ def areas():
     for a in D["areas"]:
         chips = "".join(f'<span class="chip {TIERCLASS[CT[r]["tier"]]}">{r}</span>' for r in a["controls"])
         t1 = sum(1 for r in a["controls"] if CT[r]["tier"] == "Tier 1")
-        new = '<span class="new">New in v2.0</span>' if a["code"] == "UP" else ""
+        new = '<span class="new">New in v2</span>' if a["code"] == "UP" else ""
         cards.append(f'<div class="card"><div class="top"><span class="code mono">{a["code"]}</span>{new}</div><h3>{a["name"]}</h3><p class="cnt">{len(a["controls"])} controls &middot; {t1} load-bearing</p><div class="chips">{chips}</div></div>')
     n1 = sum(1 for c in D["controls"] if c["tier"] == "Tier 1")
     page("areas", 1600, 1020, f"""
@@ -129,7 +129,7 @@ def scoring():
 <div class="col"><h3>Control score</h3>
 <div class="formula"><span>Risk weight<small>1 to 10</small></span><b>&times;</b><span>Coverage<small>0 to 100%</small></span><b>&times;</b><span>Verification<small>0.40 to 1.00</small></span></div>
 <div class="ex"><b>Worked example, DV1</b><br>EDR on 1,600 of 2,000 endpoints is 80 percent coverage. A console export shows the tool operating, so verification is Evidenced.<div class="calc mono">9 &times; 0.80 &times; 0.70 = 5.04 of 9</div>56 percent of the available points.</div></div>
-<div class="col"><h3>Verification tier</h3>{bars}<p class="note">Unmeasured coverage scores zero on purpose.</p></div>
+<div class="col"><h3>Verification tier</h3>{bars}<p class="note">Unmeasured coverage scores zero on purpose. A control with several parts scores at its weakest part.</p></div>
 <div class="col"><h3>Floor rule</h3>
 <div class="gauge"><div class="raw"><span class="mono">95%</span> raw readiness</div><div class="track"><div class="fill"></div><div class="cap"><span class="mono">60%</span></div></div><div class="rep"><b class="mono">60%</b> reported readiness</div></div>
 <p class="note">Any Tier 1 control marked No, below 50 percent coverage, or resting on assertion alone caps reported readiness at 60 percent. Controls do not substitute for one another.</p></div>

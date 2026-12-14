@@ -726,7 +726,7 @@
    "tier": "Tier 3",
    "risk_if_absent": "More mid-market downtime comes from your own changes and vendor pushes than from adversaries. A global vendor update with no staging is an unmanaged single point of failure. Drives operational and financial risk. An attacker inside your build pipeline ships code to every customer.",
    "evidence": "Change approval records, staged rollout policy for security agents and firmware, documented and exercised rollback, contractual staging rights with managed providers, count of unplanned outages caused by change in the last 12 months. Access controls and verified builds on your own build and deployment pipelines, pipeline change alerts, script integrity monitoring on checkout and login pages, and the last review of unauthorized script alerts.",
-   "weight_basis": "New in v2.0. No control in previous versions addressed self-inflicted or vendor-inflicted outage, despite disruption being the framework's stated target. Added in v2.1: Huntress documented an ARTEX-linked intrusion which tampered with a build and deployment pipeline and planted a checkout skimmer restored by persistence (Huntress, December 8, 2026).",
+   "weight_basis": "New in version 2. No control in previous versions addressed self-inflicted or vendor-inflicted outage, despite disruption being the framework's stated target. Added in v2.1: Huntress documented an ARTEX-linked intrusion which tampered with a build and deployment pipeline and planted a checkout skimmer restored by persistence (Huntress, December 8, 2026).",
    "remediation_band": "Process only (under 25K)",
    "nist": [
     "PR.PS-01",
@@ -1172,7 +1172,7 @@
    "tier": "Tier 3",
    "risk_if_absent": "Business email compromise and funds transfer fraud are the most frequent cyber claims and are pure process failures. EDR and backups do not catch them. AI voice cloning now defeats a simple callback if the callback number itself came from the attacker. The loss is financial rather than operational. Drives financial and legal risk.",
    "evidence": "Out-of-band verification policy naming an independent number source, dual authorization thresholds, vendor bank change verification process, finance team training records, count of attempted fraud caught by the process.",
-   "weight_basis": "Coalition 2026 puts business email compromise at 31 percent of claims with an average loss of 27,000 dollars, and funds transfer fraud at 27 percent of claims with an average loss of 141,000 dollars. High frequency, low disruption, which places the weight in Tier 3. Corrected in v2.0: v2.0 described these as among the costliest claims. FBI IC3 2025 Annual Report: businesses reported over 30 million dollars in BEC losses with a confirmed AI nexus, primarily voice cloning used to request a wire payment, which is why the control now names the callback number source as the control point rather than the callback itself.",
+   "weight_basis": "Coalition 2026 puts business email compromise at 31 percent of claims with an average loss of 27,000 dollars, and funds transfer fraud at 27 percent of claims with an average loss of 141,000 dollars. High frequency, low disruption, which places the weight in Tier 3. Corrected in version 2: earlier versions described these as among the costliest claims. FBI IC3 2025 Annual Report: businesses reported over 30 million dollars in BEC losses with a confirmed AI nexus, primarily voice cloning used to request a wire payment, which is why the control now names the callback number source as the control point rather than the callback itself.",
    "remediation_band": "Process only (under 25K)",
    "nist": [
     "PR.AT-01",
@@ -1319,7 +1319,7 @@
    "tier": "Tier 2",
    "risk_if_absent": "An untested plan fails under pressure, and the failure shows up as hours of additional downtime. Drives operational, legal, financial, and market risk.",
    "evidence": "Tested plan, last tabletop date and participant list including executives and legal, scenario coverage against the Loss Scenarios tab, after action items with owners and closure dates.",
-   "weight_basis": "Set at Tier 2. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, ranked incident response planning fourth among twelve tracked controls in reducing breach claim likelihood, behind EDR, logging and monitoring, and awareness and phishing testing, and noted planning also drives secondary gains in security behavior and control implementation. No percentage reduction was published for this control, the earlier v2.0 workbook's 13 percent figure does not appear in the source and has been removed rather than corrected. Weight reflects the ordinal ranking, not an unverified statistic.",
+   "weight_basis": "Set at Tier 2. Marsh McLennan Cyber Risk Intelligence Center, August 27, 2025, ranked incident response planning fourth among twelve tracked controls in reducing breach claim likelihood, behind EDR, logging and monitoring, and awareness and phishing testing, and noted planning also drives secondary gains in security behavior and control implementation. No percentage reduction was published for this control, an earlier workbook's 13 percent figure does not appear in the source and has been removed rather than corrected. Weight reflects the ordinal ranking, not an unverified statistic.",
    "remediation_band": "25K to 100K",
    "nist": [
     "RS.MA-01",
@@ -1613,7 +1613,7 @@
    "tier": "Tier 2",
    "risk_if_absent": "Concentration converts one vendor's incident into your outage, and no security control you own will shorten the outage. This is the disruption exposure most often missing from a vendor program. Drives operational, financial, and market risk.",
    "evidence": "Critical process to vendor map from the Critical Processes tab, list of single points of failure with no alternative, documented fallback or exit plan per item, last exit or failover test date, contractual data portability terms.",
-   "weight_basis": "New in v2.0. DBIR 2026 places third-party involvement at 48 percent of breaches. SecurityScorecard 2026 reports 90 percent of leaders believe operations would continue seamlessly through a critical vendor incident while 78 percent cover under half their ecosystem, which is a confidence gap rather than a capability.",
+   "weight_basis": "New in version 2. DBIR 2026 places third-party involvement at 48 percent of breaches. SecurityScorecard 2026 reports 90 percent of leaders believe operations would continue seamlessly through a critical vendor incident while 78 percent cover under half their ecosystem, which is a confidence gap rather than a capability.",
    "remediation_band": "Process only (under 25K)",
    "nist": [
     "GV.SC-02",
@@ -1659,7 +1659,7 @@
    "tier": "Tier 2",
    "risk_if_absent": "Without contractual terms you learn about your vendor's incident from the news and wait in line for restoration behind their larger customers. Drives operational, legal, and market risk.",
    "evidence": "Contract clause inventory across tier 1 vendors, notification SLA in hours, restoration and service credit terms, subcontractor disclosure obligation, named incident contact and out of band channel, audit rights exercised at least once.",
-   "weight_basis": "New in v2.0. SecurityScorecard 2026 reports 55 percent of organizations still coordinate with vendors during a breach by phone, meeting, or email, and 60 percent take eight days or more to remediate a high severity issue.",
+   "weight_basis": "New in version 2. SecurityScorecard 2026 reports 55 percent of organizations still coordinate with vendors during a breach by phone, meeting, or email, and 60 percent take eight days or more to remediate a high severity issue.",
    "remediation_band": "Process only (under 25K)",
    "nist": [
     "GV.SC-05",
@@ -1811,7 +1811,7 @@
    "tier": "Tier 2",
    "risk_if_absent": "Revenue stops when the process stops, not when the server stops. A workable manual path converts a shutdown into a slowdown. Drives operational, financial, and market risk.",
    "evidence": "Documented workaround per critical process, last exercise date and participants, maximum duration the workaround sustains, dependencies the workaround still requires, customer communication plan for degraded mode.",
-   "weight_basis": "New in v2.0. Veeam 2026 reports 38 percent of organizations experienced extended downtime of critical systems, which is the exposure this control addresses directly and no v2.0 control addressed at all.",
+   "weight_basis": "New in version 2. Veeam 2026 reports 38 percent of organizations experienced extended downtime of critical systems, which is the exposure this control addresses directly and no earlier control addressed at all.",
    "remediation_band": "Process only (under 25K)",
    "nist": [
     "RC.RP-03",
@@ -1848,7 +1848,7 @@
    "tier": "Tier 2",
    "risk_if_absent": "Without a dependency map, recovery sequencing is improvised during the worst hours of the year, and restoration order determines total downtime. Drives operational and financial risk.",
    "evidence": "Dependency map per critical process, recovery sequencing order derived from the map, identity and authentication dependencies identified, vendor dependencies reconciled to PA4, last refresh date.",
-   "weight_basis": "New in v2.0. Mandiant 2026 documents ransomware targeting identity and virtualization management, which are dependencies rather than assets and are routinely missing from recovery plans.",
+   "weight_basis": "New in version 2. Mandiant 2026 documents ransomware targeting identity and virtualization management, which are dependencies rather than assets and are routinely missing from recovery plans.",
    "remediation_band": "25K to 100K",
    "nist": [
     "ID.AM-04",
@@ -1896,7 +1896,7 @@
    "tier": "Tier 2",
    "risk_if_absent": "Negotiating retainers during an incident costs days and bargaining power. An undecided ransom position turns a technical decision into a board argument mid-outage. Drives operational, legal, financial, and market risk.",
    "evidence": "Signed retainers or panel arrangements with response times, named activation authority and threshold, ransom payment position approved in advance, holding statements drafted, out of band communication method tested, insurer notification requirements understood.",
-   "weight_basis": "New in v2.0, splitting execution capability from PE2 exercise. Coalition 2026 shows active claims management stabilizing loss trends, with global severity down 19 percent year over year to an average of 116,000 dollars.",
+   "weight_basis": "New in version 2, splitting execution capability from PE2 exercise. Coalition 2026 shows active claims management stabilizing loss trends, with global severity down 19 percent year over year to an average of 116,000 dollars.",
    "remediation_band": "25K to 100K",
    "nist": [
     "RS.MA-01",
@@ -2555,7 +2555,7 @@
   },
   {
    "source": "FBI Operation Winter SHIELD",
-   "findings": "Ten key cyber defenses. Launched January 28, 2026. Voluntary, no regulatory force. Retained in v2.0 as a supporting reference only, not as a weighting input, because the campaign has a limited shelf life and carries no published effect data."
+   "findings": "Ten key cyber defenses. Launched January 28, 2026. Voluntary, no regulatory force. Retained in v2.1 as a supporting reference only, not as a weighting input, because the campaign has a limited shelf life and carries no published effect data."
   },
   {
    "source": "SEC Form 10-K risk categories",
@@ -2625,7 +2625,7 @@
  "weight_notes": [
   {
    "topic": "Scale",
-   "text": "1 to 10. v2.0 used 3 to 5, which permitted at most 1.67 times differentiation while the underlying evidence spans a far wider range. A scale which asserts differentiation and then removes the differentiation is worse than no scale."
+   "text": "1 to 10. Earlier versions used 3 to 5, which permitted at most 1.67 times differentiation while the underlying evidence spans a far wider range. A scale which asserts differentiation and then removes the differentiation is worse than no scale."
   },
   {
    "topic": "Tier 1, weight 9 to 10",
@@ -2640,7 +2640,7 @@
    "text": "Foundational, regulatory, or emerging controls. Real contribution, mostly to cost of loss rather than to occurrence or duration."
   },
   {
-   "topic": "Removed from v2.0",
+   "topic": "Removed figures",
    "text": "Four control-effect figures attributed to carrier studies (a six times reduction from configuration hardening, a 10 percent reduction per 25 percent EDR deployment, a 9 percent reduction from phishing-resistant over standard MFA, and a 13 percent reduction in material event likelihood from exercise programs) were not traceable to a locatable primary source during this revision. They no longer appear in any weight rationale. Reinstate any of them with a full citation if the source is located."
   },
   {

@@ -1,11 +1,11 @@
 # ARTEX stress test, December 2026
 
-Code and data behind the [ARTEX stress test](../../learn/10-artex-stress-test.md). The first run scored CSSF v2.0, as published on December 1, 2026, against agentic attacks observed from August to November 2026. The re-test and the second-rater check scored the December 14 draft revision and the final v2.1 text.
+Code and data behind the [ARTEX stress test](../../learn/10-artex-stress-test.md). The first run scored the CSSF release published on December 1, 2026, against agentic attacks observed from August to November 2026. The re-test and the second-rater check scored the December 14 draft revision and the final v2.1 text.
 
 | File | Use |
 | --- | --- |
-| `artex_coverage.py` | First run. Scores 55 observed ARTEX behaviors against v2.0. Run `python3 artex_coverage.py out.csv`. |
-| `artex-coverage-2026-12.csv` | First-run ratings against v2.0: Full, Partial, or None, with reasons. |
+| `artex_coverage.py` | First run. Scores 55 observed ARTEX behaviors against the December 1 release. Run `python3 artex_coverage.py out.csv`. |
+| `artex-coverage-2026-12.csv` | First-run ratings against the December 1 release: Full, Partial, or None, with reasons. |
 | `artex_coverage_retest.py` | Re-test. Rescores the 55 behaviors against the December 14 draft and adds eight behaviors from later incidents. Writes `coverage_revised.csv`. |
 | `artex-coverage-retest-2026-12-14.csv` | Rater 1 ratings against the December 14 draft. |
 | `artex-coverage-v2_1-rater1.csv` | Rater 1 ratings against v2.1. |
