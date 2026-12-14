@@ -1,0 +1,64 @@
+phase,behavior,cssf_controls,revised_rating,reason,original_rating
+Recon,"Maps permissions of stolen Azure keys, SAS tokens, service principals, Kudu creds",ID3,F,Short-lived credentials and network limits on service principals now required,P
+Recon,Tests IAM permissions with dry-run calls,NW4,F,Alerts on bursts of permission-testing calls now required,P
+Recon,Fuzzes web paths with 500+ requests,NW5,P,"Rate limits named for login, search, record endpoints, not general path fuzzing",N
+Recon,"WHOIS and certificate asset mapping, active vuln scanning","NW1, GV3",F,"NW1 requires your own external scan, so you see the same footprint",F
+Recon,Geolocates victim through an outside IP lookup API,none,N,No egress control,N
+Initial access,Unsigned SAML assertions accepted,NW5,F,Authentication bypass testing now required,P
+Initial access,XXE,NW5,P,Covered only if authenticated application testing reaches the flaw,P
+Initial access,Anonymous file upload,NW5,P,Same as above,P
+Initial access,Cross-account cloud trust abused from partner tenant,"PA2, ID3",P,"Vendor access governed, cross-tenant trust policies not named",P
+Initial access,Vendor credentials used through B2B federation,"PA2, ID1",F,PA2 requires phishing-resistant sign-in on vendor accounts,F
+Initial access,SSRF,NW5,P,Covered only if testing reaches the flaw,P
+Initial access,Admin passwords hardcoded in single-page app JavaScript,NW5,F,Secret scan of shipped JavaScript now required,P
+Initial access,Web APIs with no authentication,NW5,F,Missing API authentication testing now required,P
+Initial access,Command injection to remote code execution,"NW5, DV2",P,Custom code flaws fall outside KEV patching,P
+Initial access,"IDOR, reading other users' records by changing an ID",NW5,F,IDOR testing now required,P
+Initial access,Weak administrator passwords on applications,ID1,P,"ID1 covers workforce sign-in, app-local admin accounts escape the scope",P
+Initial access,Server-side template injection,NW5,P,Covered only if testing reaches the flaw,P
+Initial access,SQL injection,NW5,P,Covered only if testing reaches the flaw,P
+Initial access,Authentication bypass on partner or customer login,"NW5, ID1",F,Authentication bypass testing and external login MFA now required,P
+Initial access,Stolen VPN configs and leaked credentials,"ID1, NW1",F,Phishing-resistant remote access sign-in defeats replayed passwords,F
+Foothold,"JSP and PHP web shells, including through database log writes","DV1, DV3",F,"DV1 requires EDR on every server, scored on coverage",F
+Foothold,Kudu admin APIs used to run commands,"NW1, ID2",P,"NW1 names management interfaces, evidence focuses on RDP and ports",P
+Foothold,C2 set up on internal Windows database servers,"DV1, UP1",F,EDR plus around-the-clock response,F
+Foothold,"Open-source RATs installed (WISP, vshell, AdaptixC2)",DV1,F,EDR in blocking mode,F
+Foothold,"SSH keys created, Elastic IPs allocated",NW4,P,"Control-plane burst alerts named, single key or IP creation may not trip a burst rule",P
+Foothold,Account takeover through password resets,"PE1, ID4",P,"PE1 covers help desk resets, not self-service or app reset flows",P
+Foothold,Credentials added to existing OAuth apps,ID3,F,Alerts on app credential additions now required,P
+Privilege escalation,Compute launched with high-value IAM roles,"ID2, ID3",P,"Least privilege named, role-passing limits not named",P
+Privilege escalation,Kerberoasting,"ID3, DV3",P,"Service account review named, strong service account secrets not named",P
+Privilege escalation,SQL injection used to dump database credentials,"NW5, ID3",P,Depends on app testing depth,P
+Privilege escalation,DCSync to steal the domain krbtgt key,"ID2, UP1",F,Tiered admin model and 24x7 response,F
+Privilege escalation,Accounts created with an is_admin flag,NW5,F,Authorization testing now required,P
+Privilege escalation,Resource-based constrained delegation abuse,DV3,P,Identity system hardening named in general terms,P
+Privilege escalation,Cloud metadata service queried through XXE,"DV3, NW5",P,"Workload hardening named, metadata service settings not named",P
+Privilege escalation,Admin token forged with unrotated signing keys,ID3,F,ID3 requires rotation and expiry of keys,F
+Internal recon,PowerShell enumeration against domain controllers,"DV1, UP1",F,EDR plus response,F
+Internal recon,"110,000+ Active Directory objects enumerated","ID4, UP1",P,"Identity logs collected, no volumetric directory query alert named",P
+Internal recon,LAPS passwords read,ID2,P,"Privileged access named, LAPS read rights not named",P
+Internal recon,Inventory of hosts lacking EDR to pick targets,"DV1, GV3",F,"CSSF scores EDR on coverage against inventory, the exact gap attackers hunt",F
+Lateral movement,"Pass-the-ticket, WinRM, Kerberos relay, pass-the-hash","DV1, NW3, DV3",F,Endpoint protection blocked this in the GTIG case,F
+Collection,Backend SQL databases queried,DA3,P,"Access scope named, query volume alerting not named",P
+Collection,Mass blob reads from cloud storage,"DA3, NW4",P,"Data scope named, data-plane volume baselines not named",P
+Collection,Boot scripts on cloud instances used to harvest data,"DV3, ID2",P,General hardening only,P
+Collection,Command output sent to rotating webhook URLs,NW4,F,Outbound allow-list covering webhook services now required,N
+Collection,Mailboxes read on compromised mail server,"ID3, PA2",P,"App scope review named, mailbox access volume alerting still absent",P
+Collection,100 GB volumes created to stage data,NW4,P,"Logs collected, no alert on staging volume creation",P
+Command and control,Residential proxies,"ID1, ID4",P,"Bot defense on external logins named, proxy reputation absent",P
+Command and control,"Tor, SOCKS, compromised relays",NW4,F,Outbound allow-list on production servers now required,P
+Command and control,Chisel and SoftEther tunnels,"NW4, DV1",F,Outbound allow-list covering tunneling now required,P
+Command and control,BLOODALCHEMY backdoor beacons,DV1,F,EDR,F
+Identity,"Password spraying at 2,900 attempts per minute",ID1,F,Phishing-resistant MFA and legacy authentication disabled,F
+Supply chain,Stolen vendor app secret used to sign in to 173 tenants,"ID3, PA2",F,Network limits on app credentials and dormant consent removal now required,P
+Supply chain,"Client secret found on GitHub, Key Vault read in five minutes",ID3,F,Secret scanning and short-lived credentials now required,P
+Supply chain,Vendor service suspended for days after compromise,"PA4, UP3, UP4",F,"Concentration, workaround, and dependency controls exist",F
+Detection,"Machine-speed intrusion, privileged access in under 3 hours",UP1,F,Automated containment and minute-level response now required,P
+Out of sample,"DIVD: full server control 18 minutes after break-in, alert fired at 15 minutes and seen by a person 7 hours later",UP1,F,Automated containment and minute-level targets now required,P
+Out of sample,"VAPOR PANDA Greece: admin access forged with keys from a 2022 mail server export, VPN key from a 2024 leak","ID3, ID1",F,"Rotation, expiry, and short-lived credentials",F
+Out of sample,ConnectWise app added itself to the Global Administrator role,"ID4, ID3, PA2",F,"Privilege change alerts, credential-addition alerts, least-privilege app scopes",P
+Out of sample,"Huntress: Tomcat web app foothold, skimmer injected into checkout pages and restored by persistence","NW5, DV1",P,No control asks for integrity monitoring of pages and scripts served to customers,P
+Out of sample,Huntress: build and deployment pipeline tampered,"DV5, ID3",N,"DV5 covers vendor agent and firmware changes, ID3 covers secrets in pipelines, nothing covers pipeline integrity",N
+Out of sample,Huntress: system logs altered or removed,NW4,P,"Central collection named, tamper protection of logs not named",P
+Out of sample,"European Commission: staff pay, leave, and medical systems disrupted more than 10 days, pay still issued on time","UP2, UP3, UP4",F,"Tested recovery, manual workarounds, and dependency maps",F
+Out of sample,"VPN gateways, old Linux servers, container hosts, and appliances run without EDR and become the chosen targets","DV1, DV4, GV3",P,"DV1 counts devices in GV3, appliances and container hosts often fall outside both",P

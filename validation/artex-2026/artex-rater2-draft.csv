@@ -1,0 +1,64 @@
+behavior,rater1,rater2,rater2_matched_controls
+"Maps permissions of stolen Azure keys, SAS tokens, service principals, Kudu creds",F,F,ID3
+Tests IAM permissions with dry-run calls,F,F,NW4
+Fuzzes web paths with 500+ requests,P,P,NW5
+"WHOIS and certificate asset mapping, active vuln scanning",F,F,NW1
+Geolocates victim through an outside IP lookup API,N,N,
+Unsigned SAML assertions accepted,F,F,NW5
+XXE,P,P,NW5
+Anonymous file upload,P,P,NW5
+Cross-account cloud trust abused from partner tenant,P,P,ID3 PA2
+Vendor credentials used through B2B federation,F,F,PA2
+SSRF,P,P,NW5
+Admin passwords hardcoded in single-page app JavaScript,F,F,NW5
+Web APIs with no authentication,F,F,NW5
+Command injection to remote code execution,P,P,NW5
+"IDOR, reading other users' records by changing an ID",F,F,NW5
+Weak administrator passwords on applications,P,P,ID1 PA2
+Server-side template injection,P,P,NW5
+SQL injection,P,P,NW5
+Authentication bypass on partner or customer login,F,F,ID1 NW5
+Stolen VPN configs and leaked credentials,F,F,ID1
+"JSP and PHP web shells, including through database log writes",F,F,DV1
+Kudu admin APIs used to run commands,P,P,NW1
+C2 set up on internal Windows database servers,F,F,DV1
+"Open-source RATs installed (WISP, vshell, AdaptixC2)",F,F,DV1
+"SSH keys created, Elastic IPs allocated",P,P,DV3 NW4
+Account takeover through password resets,P,P,PE1 PE3
+Credentials added to existing OAuth apps,F,F,ID3
+Compute launched with high-value IAM roles,P,P,ID2 ID3 ID5 PA2
+Kerberoasting,P,N,
+SQL injection used to dump database credentials,P,P,NW5
+DCSync to steal the domain krbtgt key,F,F,ID2
+Accounts created with an is_admin flag,F,F,NW5
+Resource-based constrained delegation abuse,P,P,ID2 DV3
+Cloud metadata service queried through XXE,P,P,GV3 DV2 DV3
+Admin token forged with unrotated signing keys,F,F,ID3 DA2
+PowerShell enumeration against domain controllers,F,F,DV1
+"110,000+ Active Directory objects enumerated",P,P,ID4
+LAPS passwords read,P,P,ID2
+Inventory of hosts lacking EDR to pick targets,F,F,DV1
+"Pass-the-ticket, WinRM, Kerberos relay, pass-the-hash",F,F,DV1
+Backend SQL databases queried,P,F,NW5
+Mass blob reads from cloud storage,P,P,DA2 DA3
+Boot scripts on cloud instances used to harvest data,P,P,GV3 DV2 DV3
+Command output sent to rotating webhook URLs,F,F,NW4
+Mailboxes read on compromised mail server,P,P,ID3 PA2
+100 GB volumes created to stage data,P,F,NW4
+Residential proxies,P,P,ID1 ID4
+"Tor, SOCKS, compromised relays",F,F,NW4
+Chisel and SoftEther tunnels,F,F,NW4
+BLOODALCHEMY backdoor beacons,F,F,DV1
+"Password spraying at 2,900 attempts per minute",F,F,ID1 PA2
+Stolen vendor app secret used to sign in to 173 tenants,F,F,ID3
+"Client secret found on GitHub, Key Vault read in five minutes",F,F,ID3
+Vendor service suspended for days after compromise,F,F,PA4
+"Machine-speed intrusion, privileged access in under 3 hours",F,F,UP1
+"DIVD: full server control 18 minutes after break-in, alert fired at 15 minutes and seen by a person 7 hours later",F,F,UP1
+"VAPOR PANDA Greece: admin access forged with keys from a 2022 mail server export, VPN key from a 2024 leak",F,F,ID3
+ConnectWise app added itself to the Global Administrator role,F,F,ID4
+"Huntress: Tomcat web app foothold, skimmer injected into checkout pages and restored by persistence",P,P,GV3 ID1 DV2 DV4 DV5 NW5
+Huntress: build and deployment pipeline tampered,N,P,ID3
+Huntress: system logs altered or removed,P,P,ID4 NW4
+"European Commission: staff pay, leave, and medical systems disrupted more than 10 days, pay still issued on time",F,F,UP3
+"VPN gateways, old Linux servers, container hosts, and appliances run without EDR and become the chosen targets",P,F,GV3
