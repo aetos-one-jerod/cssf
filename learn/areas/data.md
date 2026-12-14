@@ -70,7 +70,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 5 | Tier 3 | 25K to 100K | S5 | None |
+| 5 | Tier 3 | 25K to 100K | S5 | [Project 10](../../projects/10-find-your-sensitive-data.md) (supporting) |
 
 **Business risk if absent.** Unencrypted data turns a device loss into a reportable disclosure. Encryption reduces notification cost more than downtime. Drives cybersecurity and legal risk.
 
@@ -102,7 +102,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 8 | Tier 2 | 100K to 500K | S1, S4, S5, S6 | None |
+| 8 | Tier 2 | 100K to 500K | S1, S4, S5, S6 | [Project 10](../../projects/10-find-your-sensitive-data.md) (primary) |
 
 **Business risk if absent.** Over broad access turns one compromised account into mass exfiltration, and the exposure is the single largest driver of extortion bargaining power. Drives cybersecurity, legal, and operational risk.
 
@@ -179,7 +179,7 @@ Mapping notes: CIS Controls v8.1 has no payment verification safeguard. Mapping 
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 5 | Tier 3 | 25K to 100K | S5, S6 | [Project 8](../../projects/08-rehearse-your-response.md) (supporting) |
+| 5 | Tier 3 | 25K to 100K | S5, S6 | [Project 8](../../projects/08-rehearse-your-response.md) (supporting), [Project 10](../../projects/10-find-your-sensitive-data.md) (supporting) |
 
 **Business risk if absent.** A breach is a legal and disclosure event as well as a technical one. Not knowing what is reportable lengthens notification and raises legal cost. Drives legal, financial, and market risk.
 

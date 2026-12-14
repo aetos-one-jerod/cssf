@@ -18,7 +18,7 @@ last_reviewed: 2026-12-14
 
 ## What you do
 
-Pick one executive to own cyber risk. Give this person written authority to shut down systems during an attack without waiting for a meeting. None of the eight projects below move forward without a named owner.
+Pick one executive to own cyber risk. Give this person written authority to shut down systems during an attack without waiting for a meeting. None of the ten projects below move forward without a named owner.
 
 ## CSSF controls this project closes
 
@@ -55,7 +55,7 @@ Pick one executive to own cyber risk. Give this person written authority to shut
 **Days 61 to 90**
 
 - [ ] Review the memo with legal counsel and your insurer.
-- [ ] Confirm the executive owner sponsors the other eight projects.
+- [ ] Confirm the executive owner sponsors the other ten projects.
 
 ## Done when
 
@@ -102,4 +102,4 @@ Reference profile: 500 employees, 600 endpoints, 700 scanned assets, 100 monitor
 
 ---
 
-[All eight projects](README.md) | [Next: Lock down every login](01-lock-down-every-login.md)
+[All ten projects](README.md) | [Next: Lock down every login](01-lock-down-every-login.md)

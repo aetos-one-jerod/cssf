@@ -177,7 +177,7 @@ Mapping notes: ISO/IEC 27002 has no dedicated end-of-life control. Mapping is su
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 6 | Tier 3 | Process only (under 25K) | S3 | [Project 3](../../projects/03-fix-the-flaws-attackers-use.md) (supporting) |
+| 6 | Tier 3 | Process only (under 25K) | S3 | [Project 3](../../projects/03-fix-the-flaws-attackers-use.md) (supporting), [Project 9](../../projects/09-test-every-app-and-portal.md) (supporting) |
 
 **Business risk if absent.** More mid-market downtime comes from your own changes and vendor pushes than from adversaries. A global vendor update with no staging is an unmanaged single point of failure. Drives operational and financial risk. An attacker inside your build pipeline ships code to every customer.
 

@@ -18,15 +18,15 @@ last_reviewed: 2026-12-14
 
 ## What you do
 
-Install protection software on every laptop, server, and phone used for work, set to stop threats, not only report them. Have a person or provider watch alerts 24 hours a day, with pre-approved authority to disconnect a compromised machine. Keep security records for at least 90 days so investigators see what happened. Automate containment for high-confidence alerts so a compromised machine or account gets cut off in minutes, plant decoy accounts and keys wired to the responder, and stop servers from sending data to places they have no reason to reach.
+Install protection software on every laptop, server, and phone used for work, set to stop threats, not only report them. Compare the count of protected devices against the master list from Project 4, including VPN gateways and older servers. Have a person or provider watch alerts 24 hours a day, with pre-approved authority to disconnect a compromised machine. Automate containment for high-confidence alerts so a compromised machine or account gets cut off in minutes. Plant decoy accounts and keys wired to the responder. Keep security records for at least 90 days so investigators see what happened, and stop servers from sending data to places they have no reason to reach.
 
 ## Why
 
-Sophos found 88% of ransomware launched outside business hours. Cases with around-the-clock monitoring found attackers in a median of 2 days, against 5 days for firms calling for help after the fact. Many firewalls keep records for only seven days by default. Marsh McLennan found the benefit of this software rises with coverage, so partial rollout leaves gaps attackers find. In 2026, AI-driven intrusions reached privileged cloud access in under three hours, and ReliaQuest measured a 6.3-hour mean time to contain without automation against as little as 3 minutes with automation.
+Sophos found 88% of ransomware launched outside business hours. Cases with around-the-clock monitoring found attackers in a median of 2 days, against 5 days for firms calling for help after the fact. Many firewalls keep records for only seven days by default. In 2026, AI-driven intrusions reached privileged cloud access in under three hours, and ReliaQuest measured a 6.3-hour mean time to contain without automation against as little as 3 minutes with automation.
 
 ## What your IT team calls this
 
-Endpoint detection and response (EDR) in blocking mode, managed detection and response, log retention, automated response playbooks, deception, and egress filtering. The 90-day figure is a planning assumption, not a sourced standard.
+Endpoint detection and response (EDR) in blocking mode, managed detection and response, automated response playbooks, deception, log retention, and egress filtering. The 90-day figure is a planning assumption, not a sourced standard.
 
 ## CSSF controls this project closes
 
@@ -57,7 +57,7 @@ Endpoint detection and response (EDR) in blocking mode, managed detection and re
 
 **Days 1 to 30**
 
-- [ ] Compare endpoints with the inventory. List devices without protection.
+- [ ] Compare protected devices with the master list from Project 4, including VPN gateways, appliances, container hosts, and older servers. List devices without protection.
 - [ ] Set the protection software to block threats, not only report.
 - [ ] Write the pre-approved authority to disconnect a compromised machine.
 - [ ] Choose how nights and weekends get covered: provider, staff rotation, or both.
@@ -80,7 +80,7 @@ Endpoint detection and response (EDR) in blocking mode, managed detection and re
 
 ## Done when
 
-- Protection covers 100 percent of the inventory.
+- Protection covers 100 percent of the master list.
 - The responder meets the contracted time on every call test.
 - Mean time to contain stays under 4 hours overall, and automated containment acts in minutes on high-confidence alerts.
 
@@ -148,4 +148,4 @@ Reference profile: 500 employees, 600 endpoints, 700 scanned assets, 100 monitor
 
 ---
 
-[Previous: Stop payment fraud and executive impersonation](05-stop-payment-fraud.md) | [All eight projects](README.md) | [Next: Control what your vendors reach](07-control-what-vendors-reach.md)
+[Previous: Stop payment fraud and executive impersonation](05-stop-payment-fraud.md) | [All ten projects](README.md) | [Next: Control what your vendors reach](07-control-what-vendors-reach.md)

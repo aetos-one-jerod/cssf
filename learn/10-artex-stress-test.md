@@ -56,7 +56,7 @@ ARTEX is an open-source, LLM-driven, multi-agent penetration testing framework. 
 | S6 | New loss scenario: outside data theft through applications. Chain: GV3, NW1, NW5, ID1, ID3, DA3, NW4, UP1, DA5. | No scenario covered the most common ARTEX outcome. |
 | Scoring | A control with several required parts takes the coverage and verification tier of its weakest part. | Six controls now name several parts. |
 
-The control count stays at 38. The Tier 1 count rises from ten to twelve. Projects 1, 3, 4, 6, and 7 gained plan steps, and NW5 became a primary control in Project 4. The NW5 weight basis cites only outside evidence. The model result lives on this page, not in the weight.
+The control count stays at 38. The Tier 1 count rises from ten to twelve. A later review of the critical projects against v2.1 expanded the list from eight to ten. Project 9 tests public applications and portals (NW5). Project 10 finds sensitive data and closes extra access (DA3, ID3, PE3). All twelve Tier 1 controls now sit as a primary control in at least one project. The NW5 weight basis cites only outside evidence. The model result lives on this page, not in the weight.
 
 ## Re-test of v2.1
 

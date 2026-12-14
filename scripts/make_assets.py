@@ -187,8 +187,9 @@ def projects():
         pills = "".join(f'<span class="sp mono">{s}</span>' for s in sc)
         tiles.append(f'<div class="tile"><div class="num mono">{p["number"]}</div><h3>{p["short"]}</h3><div>{chips}</div><div class="sps">{pills}</div></div>')
     pre = PROJ[0]
+    npw = {8: "eight", 9: "nine", 10: "ten"}.get(len(PROJ) - 1, str(len(PROJ) - 1))
     page("projects", 1600, 1040, f"""
-<div class="pad"><h2>The eight critical projects</h2>
+<div class="pad"><h2>The {npw} critical projects</h2>
 <p class="lead">Each project closes CSSF controls and loss scenarios. None moves forward without a named owner.</p>
 <div class="pre"><span class="mono">0</span><b>Prerequisite: {pre['short']}</b><em>GV1 &middot; written authority to shut down systems during an attack</em></div>
 <div class="grid">{''.join(tiles)}</div></div>""",
@@ -198,10 +199,10 @@ def projects():
 .pre{display:flex;align-items:center;gap:20px;background:var(--amber);color:var(--navy);border-radius:8px;padding:18px 26px;margin-bottom:22px;font-size:29px}
 .pre span{background:var(--navy);color:var(--amber);font-size:34px;font-weight:700;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .pre em{font-style:normal;font-size:23px;margin-left:auto}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.tile{background:#fff;border:1px solid var(--line);border-top:6px solid var(--steel);border-radius:6px;padding:20px 22px;min-height:312px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.tile{background:#fff;border:1px solid var(--line);border-top:6px solid var(--steel);border-radius:6px;padding:18px 18px;min-height:312px}
 .num{width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center}
-h3{margin:14px 0 14px;font-size:28px;line-height:1.18;color:var(--navy);min-height:100px}
+h3{margin:14px 0 14px;font-size:24px;line-height:1.2;color:var(--navy);min-height:116px}
 .sps{margin-top:6px}.sp{display:inline-block;border:2px solid var(--steel);color:var(--steel);font-weight:700;font-size:19px;padding:2px 9px;border-radius:30px;margin-right:6px}""")
 
 

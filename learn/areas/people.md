@@ -109,7 +109,7 @@ This area holds 4 controls. Each control pairs a business question for executive
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 6 | Tier 3 | Process only (under 25K) | S5 | None |
+| 6 | Tier 3 | Process only (under 25K) | S5 | [Project 10](../../projects/10-find-your-sensitive-data.md) (primary) |
 
 **Business risk if absent.** Weak hiring and offboarding leaves orphaned access and, increasingly, fraudulent employees inside the perimeter. Remote video interviewing has created a distinct new path where a spoofed candidate's goal is network access rather than a paycheck. Drives legal, operational, and cybersecurity risk.
 

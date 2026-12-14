@@ -15,7 +15,7 @@ Quarter: ____________  Date: ____________  Presented by (GV1 owner): ___________
 
 Copy the rows from the [leading indicators template](./leading-indicators.csv). Report each trend as improving, flat, or worsening. Three flat quarters on a Tier 1 indicator is a funding conversation.
 
-## Eight critical projects
+## Ten critical projects
 
 | Project | Owner | Status | Next milestone | Budget used |
 | --- | --- | --- | --- | --- |

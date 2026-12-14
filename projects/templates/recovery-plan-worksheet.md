@@ -2,9 +2,9 @@
 
 ## Recovery targets
 
-| Critical process | Max tolerable downtime (hours) | Recovery time target (hours) | Recovery point target (hours) | Systems needed |
-| --- | --- | --- | --- | --- |
-|  |  |  |  |  |
+| Critical process | Max tolerable downtime (hours) | Recovery time target (hours) | Recovery point target (hours) | Systems needed | Data, identities, and vendors needed |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |
 
 ## Backup scope
 

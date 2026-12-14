@@ -6,7 +6,7 @@ Thank you for helping improve the CSSF.
 
 - Corrections to a control, a mapping, a source, or a figure
 - Clearer wording for a question or an evidence item
-- Better planning templates for the eight critical projects
+- Better planning templates for the ten critical projects
 - Translations
 - Accessibility and usability fixes in the self-assessment tool
 

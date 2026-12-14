@@ -100,7 +100,7 @@ Mapping notes: CIS Controls v8.1 has no business impact analysis safeguard. Mapp
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 9 | Tier 1 | 100K to 500K | S6 | [Project 4](../../projects/04-know-what-the-internet-sees.md) (supporting) |
+| 9 | Tier 1 | 100K to 500K | S6 | [Project 4](../../projects/04-know-what-the-internet-sees.md) (primary) |
 
 **Business risk if absent.** Every other control scores against a denominator. Without an inventory, coverage percentages are guesses. Drives cybersecurity and operational risk.
 
@@ -139,7 +139,7 @@ Mapping notes: CIS Controls v8.1 has no business impact analysis safeguard. Mapp
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 7 | Tier 2 | 25K to 100K | S2, S3 | [Project 5](../../projects/05-stop-payment-fraud.md) (supporting), [Project 8](../../projects/08-rehearse-your-response.md) (supporting) |
+| 7 | Tier 2 | 25K to 100K | S2, S3 | [Project 5](../../projects/05-stop-payment-fraud.md) (supporting), [Project 8](../../projects/08-rehearse-your-response.md) (primary) |
 
 **Business risk if absent.** Policy terms set the net cost of a disruption more directly than most technical controls. A waiting period longer than your outage means the policy pays nothing. Drives financial and operational risk.
 

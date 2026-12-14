@@ -29,9 +29,20 @@ Driven by the [ARTEX stress test](./learn/10-artex-stress-test.md): the first pu
 - Added V1 and V2 notes to the Validation Method tab
 - Restored the verification tier dropdown on the Full tab as a standard data validation
 
+**Critical projects**
+
+- Expanded the critical projects from eight to ten after a review against v2.1. The original eight left GV3, ID3, and NW5 without a primary project, and DA3 with no project at all.
+- Added Project 9, Test every app and portal you put online (NW5 primary), mapped to roadmap PRJ-03
+- Added Project 10, Find your sensitive data and close extra access (DA3, ID3, and PE3 primary), mapped to roadmap PRJ-15 and PRJ-01
+- Renamed Project 4 to Know what you own and what the internet sees, and made the master asset list (GV3) primary. Application testing moved to Project 9.
+- Narrowed Project 1 to workforce logins. Customer, partner, and broker logins moved to Project 9, and service accounts, app keys, and the quarterly access review moved to Project 10.
+- Made UP4 primary in Project 2, PA4 primary in Project 7, and GV4 primary in Project 8, with matching plan steps, and added messaging screening to Project 5 and master list reconciliation to Project 6
+- Result: all twelve Tier 1 controls sit as a primary control in at least one project, and projects deliver 76 percent of total control weight as primary, up from 54 percent
+- Added the asset master list, application register, and data and access review templates. Renamed the planner to `projects-planner.csv` and the graphic to `critical-projects.png`.
+
 **Repository**
 
-- Added steps to Projects 1, 3, 4, 6, and 7, made NW5 a primary control in Project 4, and updated the Project 3 and roadmap PRJ-03 success metrics
+- Added steps to Projects 1, 3, 4, 6, and 7, and updated the Project 3 and roadmap PRJ-03 success metrics
 - Added the stress test page and the validation folder with the models, both raters, and all ratings
 - Version references now read v2.1. Notes about earlier releases name them by date or as version 2, so no current text reads as a 2.0 claim. The 2.0.0 entry below stays as the release record.
 - NIST CSF 2.0, ISO/IEC 27002:2022, and CIS Controls v8.1 mappings are unchanged. Review the NW4, NW5, ID1, ID3, DV5, and UP1 mappings against the new scope before the next release.

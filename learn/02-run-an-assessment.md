@@ -21,7 +21,7 @@ The executive who owns cyber risk, the leader of IT or your IT provider, a finan
 3. **Run the base self-assessment.** Answer Yes or No for all 38 controls in about 15 minutes. Mark a control No when you do not know.
 4. **Score the workbook.** For each Yes, enter coverage and a verification tier. Ask IT or the vendor for the evidence on the control page.
 5. **Read the results in order.** Weakest scenario, critical asset gap, reported readiness, and the Tier 1 failing count.
-6. **Pick the projects.** Match each gap to one of the [eight critical projects](../projects/README.md). Fund Tier 1 gaps first.
+6. **Pick the projects.** Match each gap to one of the [ten critical projects](../projects/README.md). Fund Tier 1 gaps first.
 7. **Set the cadence.** Check Tier 1 controls monthly, refresh indicators quarterly, and repeat the full assessment yearly. See [cadence and ownership](./05-cadence-and-ownership.md).
 
 ## Honest scoring rules

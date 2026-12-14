@@ -35,7 +35,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 9 | Tier 1 | 100K to 500K | S1, S2, S4, S6 | [Project 1](../../projects/01-lock-down-every-login.md) (primary), [Project 7](../../projects/07-control-what-vendors-reach.md) (supporting) |
+| 9 | Tier 1 | 100K to 500K | S1, S2, S4, S6 | [Project 1](../../projects/01-lock-down-every-login.md) (primary), [Project 7](../../projects/07-control-what-vendors-reach.md) (supporting), [Project 9](../../projects/09-test-every-app-and-portal.md) (supporting) |
 
 **Business risk if absent.** Standard MFA is bypassed by modern phishing and token theft. Attackers sign in rather than break in, and AI agents test customer and partner logins at machine speed. Drives cybersecurity, financial, and legal risk.
 
@@ -101,7 +101,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 9 | Tier 1 | 25K to 100K | S4, S5, S6 | [Project 1](../../projects/01-lock-down-every-login.md) (supporting), [Project 7](../../projects/07-control-what-vendors-reach.md) (supporting) |
+| 9 | Tier 1 | 25K to 100K | S4, S5, S6 | [Project 7](../../projects/07-control-what-vendors-reach.md) (supporting), [Project 9](../../projects/09-test-every-app-and-portal.md) (supporting), [Project 10](../../projects/10-find-your-sensitive-data.md) (primary) |
 
 **Business risk if absent.** Stale and excess access is the quiet path to insider and post departure breach, and non human identities usually sit outside the review cycle entirely. Drives cybersecurity, legal, and operational risk. An exposed secret turns into data access in minutes once an AI agent finds the secret.
 
@@ -174,7 +174,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 6 | Tier 3 | 25K to 100K | S4 | None |
+| 6 | Tier 3 | 25K to 100K | S4 | [Project 10](../../projects/10-find-your-sensitive-data.md) (supporting) |
 
 **Business risk if absent.** Agents with excessive permissions act on data at machine speed and outside policy, and unmanaged tools move data off platform without a log. Drives operational, legal, and cybersecurity risk.
 

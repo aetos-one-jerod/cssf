@@ -14,19 +14,19 @@ last_reviewed: 2026-12-14
 
 | Primary CSSF controls | Supporting controls | Loss scenarios | Roadmap project |
 | --- | --- | --- | --- |
-| ID1, ID2 | ID3, PE1, PA2 | S1, S2, S3, S4, S5, S6 | PRJ-01 |
+| ID1, ID2 | PE1, PA2 | S1, S2, S3, S4, S6 | PRJ-01 |
 
 ## What you do
 
-Require a sign-in method fake websites fail to steal, such as a physical security key or a passkey on a company phone. Remove permanent administrator rights from everyday accounts, and grant elevated access only for the task at hand. Require your help desk or IT provider to verify a caller's identity before resetting a password. Give the logins you offer customers, partners, and brokers MFA, lockout, and protection against automated guessing. Keep the digital keys linking your systems out of your code, short-lived, and usable only from expected places.
+Require a sign-in method fake websites fail to steal, such as a physical security key or a passkey on a company phone. Remove permanent administrator rights from everyday accounts, and grant elevated access only for the task at hand. Require your help desk or IT provider to verify a caller's identity before resetting a password or a sign-in method.
 
 ## Why
 
-Most attacks today start with a stolen login, not broken software. Sophos found compromised logins behind 67% of the incidents investigated in 2025. Once inside, attackers took control of the system governing every account in a median of 3.4 hours. In 2026, an AI-driven attack on Shinhan Bank entered through a loan-broker login and exposed 25,729 people's records, and one stolen app key opened 173 Microsoft 365 tenants in the ConnectWise Cloud Backup compromise.
+Most attacks today start with a stolen login, not broken software. Sophos found compromised logins behind 67% of the incidents investigated in 2025. Once inside, attackers took control of the system governing every account in a median of 3.4 hours.
 
 ## What your IT team calls this
 
-Phishing-resistant MFA (FIDO2 or passkeys) and privileged access management. Also customer identity protection and secrets management.
+Phishing-resistant MFA (FIDO2 or passkeys) and privileged access management.
 
 ## CSSF controls this project closes
 
@@ -34,7 +34,6 @@ Phishing-resistant MFA (FIDO2 or passkeys) and privileged access management. Als
 | --- | --- | --- | --- | --- |
 | [ID1](../learn/areas/identities.md#id1) | Primary | Remote, administrative, cloud, and SaaS sign in for every workforce identity, plus customer, partner, and broker logins | 9 | Tier 1 |
 | [ID2](../learn/areas/identities.md#id2) | Primary | Standing privileges, local admin rights, and privileged accounts across endpoints and cloud | 9 | Tier 1 |
-| [ID3](../learn/areas/identities.md#id3) | Supporting | User, service, and machine accounts, API keys, app secrets, and OAuth tokens | 9 | Tier 1 |
 | [PE1](../learn/areas/people.md#pe1) | Supporting | All staff, contractors, on-site partners, and help desk and support functions | 8 | Tier 2 |
 | [PA2](../learn/areas/partnerships.md#pa2) | Supporting | Vendor access to your systems, data, and accounts, including backup and management apps | 8 | Tier 2 |
 
@@ -50,8 +49,6 @@ Phishing-resistant MFA (FIDO2 or passkeys) and privileged access management. Als
 - Is legacy authentication off for every application?
 - Who approves a help desk password or MFA reset, and how does the help desk verify the caller?
 - How many exception accounts exist, and who owns each?
-- Which logins do we offer customers, partners, or brokers, and which lack MFA or lockout?
-- Where do app keys and secrets live, and would we know if one leaked to a public code site?
 
 ## 30, 60, and 90 day plan
 
@@ -67,15 +64,13 @@ Phishing-resistant MFA (FIDO2 or passkeys) and privileged access management. Als
 - [ ] Extend phishing-resistant sign-in to remote access, email, finance, and HR applications.
 - [ ] Remove standing admin rights from everyday accounts.
 - [ ] Start just-in-time elevation for server and cloud administrators.
-- [ ] List every customer, partner, and broker login. Add MFA, lockout, and bot defense to each.
 
 **Days 61 to 90**
 
 - [ ] Move the remaining cloud and SaaS applications to phishing-resistant sign-in.
 - [ ] Disable legacy authentication.
-- [ ] Run the first quarterly access review. Cover service accounts, machine identities, vendors, and AI agents.
+- [ ] Hand customer, partner, and broker logins to Project 9, and service accounts and app keys to Project 10.
 - [ ] Record every exception with an owner and an end date.
-- [ ] Scan code, images, and pipelines for exposed keys. Move high-value app keys to short-lived credentials limited to expected networks.
 
 ## Done when
 
@@ -83,7 +78,6 @@ Phishing-resistant MFA (FIDO2 or passkeys) and privileged access management. Als
 - Standing privileged accounts trend to zero.
 - Legacy authentication is off.
 - The help desk verifies every caller before a reset.
-- Every customer, partner, and broker login has MFA, lockout, and bot defense.
 
 ## Common pitfalls
 
@@ -91,7 +85,6 @@ Phishing-resistant MFA (FIDO2 or passkeys) and privileged access management. Als
 - Leaving a weak fallback method for administrators.
 - Exempting executives.
 - Letting the help desk reset process bypass the strong sign-in.
-- Protecting employee logins and forgetting the portals built for partners and customers.
 
 ## Roadmap planning estimate
 
@@ -126,4 +119,4 @@ Reference profile: 500 employees, 600 endpoints, 700 scanned assets, 100 monitor
 
 ---
 
-[Previous: Name an executive owner](00-name-an-executive-owner.md) | [All eight projects](README.md) | [Next: Recover from ransomware](02-recover-from-ransomware.md)
+[Previous: Name an executive owner](00-name-an-executive-owner.md) | [All ten projects](README.md) | [Next: Recover from ransomware](02-recover-from-ransomware.md)

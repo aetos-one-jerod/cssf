@@ -4,7 +4,7 @@ Set these after you publish the repository.
 
 ## Description
 
-> The Common Sense Security Framework v2.1: 8 areas, 38 controls, a free workbook, an offline self-assessment, eight critical projects, and crosswalks to NIST CSF 2.0, ISO 27002, and CIS Controls. By Aetos One.
+> The Common Sense Security Framework v2.1: 8 areas, 38 controls, a free workbook, an offline self-assessment, ten critical projects, and crosswalks to NIST CSF 2.0, ISO 27002, and CIS Controls. By Aetos One.
 
 Website field: `https://aetosone.com`
 

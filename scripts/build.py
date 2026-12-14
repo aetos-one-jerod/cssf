@@ -506,10 +506,13 @@ def money(n):
 
 
 def project_pages():
-    L = [front("The eight critical projects", "critical-projects", "projects", ["cssf", "security-roadmap", "ransomware", "cyber-resilience"])]
-    L.append("# The eight critical projects\n")
-    L.append("These eight projects close the gaps behind long, costly business disruptions. Each project maps to CSSF controls, loss scenarios, and a project in the NIST CSF 2.0 CSSF roadmap. Start with the prerequisite. None of the eight projects moves forward without a named owner.\n")
-    L.append("![The eight critical projects mapped to CSSF areas and loss scenarios](../assets/eight-projects.png)\n")
+    WORDS = {8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}
+    NP = len(PROJ) - 1
+    npw = WORDS.get(NP, str(NP))
+    L = [front(f"The {npw} critical projects", "critical-projects", "projects", ["cssf", "security-roadmap", "ransomware", "cyber-resilience"])]
+    L.append(f"# The {npw} critical projects\n")
+    L.append(f"These {npw} projects close the gaps behind long, costly business disruptions. Each project maps to CSSF controls, loss scenarios, and a project in the NIST CSF 2.0 CSSF roadmap. Start with the prerequisite. None of the {npw} projects moves forward without a named owner. Projects 9 and 10 joined the list in version 2.1, after the ARTEX stress test found application testing and service account keys were the two controls the attacks relied on most.\n")
+    L.append(f"![The {npw} critical projects mapped to CSSF areas and loss scenarios](../assets/critical-projects.png)\n")
     L.append("## At a glance\n")
     L.append("| # | Project | Primary CSSF controls | Loss scenarios | Roadmap project |")
     L.append("| --- | --- | --- | --- | --- |")
@@ -523,31 +526,35 @@ def project_pages():
     L.append("## Tier 1 coverage\n")
     NUM = {10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen"}
     nt = NUM.get(len(t1), str(len(t1)))
-    L.append(f"The {nt} Tier 1 controls carry the floor rule. {len(cov_prim)} of the {nt} appear as a primary control in at least one project: {', '.join(cov_prim)}. " + (f"The remaining Tier 1 controls ({', '.join(cov_sup)}) appear as supporting controls." if cov_sup else "") + " ")
+    npr = f"All {nt}" if len(cov_prim) == len(t1) else f"{len(cov_prim)} of the {nt}"
+    L.append(f"The {nt} Tier 1 controls carry the floor rule. {npr} appear as a primary control in at least one project: {', '.join(cov_prim)}. " + (f"The remaining Tier 1 controls ({', '.join(cov_sup)}) appear as supporting controls." if cov_sup else "") + "\n")
     miss = [r for r in t1 if r not in cov_prim]
     if miss:
         L.append(f"\n{', '.join(miss)} needs its own work. The authoritative inventory comes from roadmap project PRJ-06, which feeds Project 4 and every coverage number in the workbook. Plan the inventory alongside Project 4.\n")
-    L.append("## How to plan the eight projects\n")
+    L.append(f"## How to plan the {npw} projects\n")
     L.append("1. Name the executive owner and sign the [delegation memo](templates/executive-owner-authority-memo.md).")
     L.append("2. Fill the [critical processes worksheet](../templates/critical-processes.csv). The worksheet defines the critical asset column and the cost of a five-day outage.")
     L.append("3. Score the CSSF with the [workbook](../workbook/README.md) or the [base self-assessment](../tools/cssf-base-self-assessment.html). Start with every Tier 1 control scored No, under 50 percent coverage, or resting on assertion.")
-    L.append("4. Open the [eight projects planner](templates/eight-projects-planner.csv). Assign an owner, a start date, and a due date to each project.")
+    L.append("4. Open the [projects planner](templates/projects-planner.csv). Assign an owner, a start date, and a due date to each project.")
     L.append("5. Work each project through its 30, 60, and 90 day plan. Keep the evidence each page lists.")
     L.append("6. Report monthly on the Tier 1 controls and quarterly to the board or sponsor with the [board report template](../templates/board-report.md).\n")
     L.append("## Planning resources\n")
     L.append("| Resource | Use |")
     L.append("| --- | --- |")
     L.append("| [Project charter](templates/project-charter.md) | One page for each project: goal, owner, scope, budget, metrics, risks |")
-    L.append("| [Eight projects planner](templates/eight-projects-planner.csv) | Track owner, dates, budget, and status for all nine items |")
+    L.append(f"| [Projects planner](templates/projects-planner.csv) | Track owner, dates, budget, and status for all {WORDS.get(len(PROJ), len(PROJ))} items |")
     L.append("| [Executive owner authority memo](templates/executive-owner-authority-memo.md) | Written authority to isolate systems during an attack |")
     L.append("| [Identity hardening checklist](templates/identity-hardening-checklist.md) | Project 1 working checklist |")
     L.append("| [Recovery plan worksheet](templates/recovery-plan-worksheet.md) | Project 2 recovery targets and test plan |")
     L.append("| [KEV patch tracker](templates/kev-patch-tracker.csv) | Project 3 exploited vulnerability tracking |")
+    L.append("| [Asset master list](templates/asset-master-list.csv) | Project 4 devices, applications, cloud services, and accounts with owners |")
     L.append("| [External exposure register](templates/external-exposure-register.csv) | Project 4 exposed systems and end-of-life edge devices |")
     L.append("| [Payment verification procedure](templates/payment-verification-procedure.md) | Project 5 callback and dual approval procedure |")
     L.append("| [Monitoring and response worksheet](templates/monitoring-and-response-worksheet.md) | Project 6 coverage, authority, and call test |")
     L.append("| [Vendor access register](templates/vendor-access-register.csv) | Project 7 vendor accounts and access paths |")
     L.append("| [Tabletop exercise kit](templates/tabletop-exercise-kit.md) | Project 8 three scenarios with injects and decision prompts |")
+    L.append("| [Application register](templates/application-register.csv) | Project 9 public applications, logins, testing, and abuse controls |")
+    L.append("| [Data and access review checklist](templates/data-and-access-review-checklist.md) | Project 10 sensitive data, ghost accounts, offboarding, keys, and AI tools |")
     L.append("| [NIST CSF 2.0 CSSF roadmap](roadmap/README.md) | The 16-project roadmap with cost bands and subcategory mapping |")
     L.append("")
     L.append("## Planning estimates\n")
@@ -631,7 +638,7 @@ def project_pages():
         L.append("---\n")
         prev = PROJ[p["number"] - 1] if p["number"] > 0 else None
         nxt = PROJ[p["number"] + 1] if p["number"] < len(PROJ) - 1 else None
-        nav = ["[All eight projects](README.md)"]
+        nav = [f"[All {npw} projects](README.md)"]
         if prev:
             nav.insert(0, f"[Previous: {prev['short']}]({prev['slug']}.md)")
         if nxt:
@@ -639,7 +646,7 @@ def project_pages():
         L.append(" | ".join(nav))
         write(f"projects/{p['slug']}.md", "\n".join(L))
 
-    write_csv("projects/templates/eight-projects-planner.csv",
+    write_csv("projects/templates/projects-planner.csv",
               ["item", "project", "primary_cssf_controls", "roadmap_project", "owner_name", "owner_role", "start_date", "due_date", "budget_usd", "status", "percent_complete", "evidence_location", "notes"],
               [[p["number"] or "Prerequisite", p["short"], " ".join(p["controls_primary"]), " ".join(p["roadmap"]), "", "", "", "", "", "Not started", "0", "", ""] for p in PROJ])
 

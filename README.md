@@ -22,7 +22,7 @@
 | --- | --- |
 | Get a base score and a gap list in 15 minutes | [Base self-assessment](./tools/cssf-base-self-assessment.html). Download the file and open the file in any browser, or use the [hosted copy](https://aetos-one-jerod.github.io/cssf/) once GitHub Pages is on. The tool works offline. |
 | Score coverage, verification, and loss scenarios | [Free CSSF workbook](./workbook/README.md) |
-| Plan the work to close the gaps | [The eight critical projects](./projects/README.md) |
+| Plan the work to close the gaps | [The ten critical projects](./projects/README.md) |
 | Show a customer, insurer, or auditor where the CSSF lines up | [Crosswalks to NIST CSF 2.0, ISO 27002, and CIS Controls](./crosswalks/README.md) |
 | Read the framework first | [Start here](./learn/00-start-here.md) |
 
@@ -69,11 +69,11 @@ Read [how to score](./learn/01-how-to-score.md) for the steps and a worked examp
 
 [Loss scenarios](./learn/03-loss-scenarios.md) shows each chain stage by stage.
 
-## Eight critical projects
+## Ten critical projects
 
-<img src="./assets/eight-projects.png" alt="Eight critical projects with the CSSF controls and loss scenarios each one addresses" width="100%">
+<img src="./assets/critical-projects.png" alt="Ten critical projects with the CSSF controls and loss scenarios each one addresses" width="100%">
 
-Name one executive owner. Then run the eight projects: lock down every login, recover from ransomware, fix the flaws attackers use, know what the internet sees, stop payment fraud, watch around the clock, control what vendors reach, and rehearse the response. Each [project page](./projects/README.md) has a 30, 60, and 90 day plan, questions for IT, templates, and planning estimates.
+Name one executive owner. Then run the ten projects: lock down every login, recover from ransomware, fix the flaws attackers use, know what you own and what the internet sees, stop payment fraud, watch around the clock, control what vendors reach, rehearse the response, test every app and portal you put online, and find your sensitive data and close extra access. Together the ten projects deliver all twelve Tier 1 controls. Each [project page](./projects/README.md) has a 30, 60, and 90 day plan, questions for IT, templates, and planning estimates.
 
 ## Crosswalks
 
@@ -91,7 +91,7 @@ Version 2.1 does not claim to reduce how often incidents occur. Weights are ordi
 learn/        Framework guide, one page per area, scenarios, cadence, weights, sources
 tools/        Base self-assessment (one HTML file, works offline)
 workbook/     The free CSSF v2.1 workbook (XLSX)
-projects/     The eight critical projects, templates, and the 16-project roadmap
+projects/     The ten critical projects, templates, and the 16-project roadmap
 crosswalks/   CSSF to NIST CSF 2.0, ISO/IEC 27002:2022, and CIS Controls v8.1
 templates/    Scoring worksheet, critical processes, indicators, board report
 data/         Source data for every generated page

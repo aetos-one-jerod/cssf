@@ -138,7 +138,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 8 | Tier 2 | 100K to 500K | S1, S5, S6 | [Project 6](../../projects/06-watch-around-the-clock.md) (primary) |
+| 8 | Tier 2 | 100K to 500K | S1, S5, S6 | [Project 6](../../projects/06-watch-around-the-clock.md) (primary), [Project 9](../../projects/09-test-every-app-and-portal.md) (supporting), [Project 10](../../projects/10-find-your-sensitive-data.md) (supporting) |
 
 **Business risk if absent.** Without preserved logs you cannot detect an intrusion, size the breach, or prove scope to regulators and insurers. Unproven scope means notifying everyone. Drives cybersecurity, legal, and financial risk.
 
@@ -178,7 +178,7 @@ This area holds 5 controls. Each control pairs a business question for executive
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 9 | Tier 1 | 25K to 100K | S6 | [Project 3](../../projects/03-fix-the-flaws-attackers-use.md) (supporting), [Project 4](../../projects/04-know-what-the-internet-sees.md) (primary) |
+| 9 | Tier 1 | 25K to 100K | S6 | [Project 9](../../projects/09-test-every-app-and-portal.md) (primary) |
 
 **Business risk if absent.** Agentic attackers find the forgotten portal, the broker login, and the API with no authentication, then pull records at machine speed. Scanners miss authorization flaws. Drives cybersecurity, operational, legal, and financial risk.
 

@@ -14,11 +14,11 @@ last_reviewed: 2026-12-14
 
 | Primary CSSF controls | Supporting controls | Loss scenarios | Roadmap project |
 | --- | --- | --- | --- |
-| DV2, DV3 | DV4, DV5, NW5 | S1, S3, S4, S6 | PRJ-03, PRJ-09 |
+| DV2, DV3 | DV4, DV5 | S1, S3, S4 | PRJ-03, PRJ-09 |
 
 ## What you do
 
-Install security updates on a fixed schedule, starting with flaws criminals already use in active attacks. Set every computer and server to a published secure configuration, and check for changes from the standard. Fix or shield internet-facing flaws attackers already exploit within 48 hours.
+Install security updates on a fixed schedule, starting with flaws criminals already use in active attacks. Fix or shield internet-facing flaws within 48 hours when they appear on the federal watch list or have public attack code. Track every fix to completion, because a partial fix leaves the exploited system open. Set every computer and server to a published secure configuration, and check for changes from the standard.
 
 ## Why
 
@@ -36,7 +36,6 @@ Patching against the CISA Known Exploited Vulnerabilities catalog, a free federa
 | [DV3](../learn/areas/devices.md#dv3) | Primary | Server, workload, cloud, and identity system configuration | 7 | Tier 2 |
 | [DV4](../learn/areas/devices.md#dv4) | Supporting | End of life operating systems, applications, and edge hardware | 7 | Tier 2 |
 | [DV5](../learn/areas/devices.md#dv5) | Supporting | Change, release, third-party agent and firmware updates, and your own build pipelines and customer-facing pages | 6 | Tier 3 |
-| [NW5](../learn/areas/networks.md#nw5) | Supporting | Internet facing and business critical applications, SaaS, APIs, and partner, customer, and employee portals | 9 | Tier 1 |
 
 ## Evidence to demand
 
@@ -55,7 +54,7 @@ Patching against the CISA Known Exploited Vulnerabilities catalog, a free federa
 
 **Days 1 to 30**
 
-- [ ] Match the CISA Known Exploited Vulnerabilities catalog against your asset list.
+- [ ] Match the CISA Known Exploited Vulnerabilities catalog against the master list from Project 4.
 - [ ] Set a written patch window. Internet-facing systems with a KEV match or public attack code get 48 hours to a fix or a virtual patch.
 - [ ] Name one owner for each platform: endpoints, servers, network gear, cloud, applications.
 - [ ] Pick the CIS Benchmark for each platform.
@@ -84,6 +83,7 @@ Patching against the CISA Known Exploited Vulnerabilities catalog, a free federa
 - Skipping firewalls, VPN gear, and firmware.
 - Counting a scan as a fix.
 - Pushing patches with no rollback.
+- Closing a ticket when only part of the affected systems got the fix.
 
 ## Roadmap planning estimate
 
@@ -144,4 +144,4 @@ Reference profile: 500 employees, 600 endpoints, 700 scanned assets, 100 monitor
 
 ---
 
-[Previous: Recover from ransomware](02-recover-from-ransomware.md) | [All eight projects](README.md) | [Next: Know what the internet sees of your business](04-know-what-the-internet-sees.md)
+[Previous: Recover from ransomware](02-recover-from-ransomware.md) | [All ten projects](README.md) | [Next: Know what you own and what the internet sees](04-know-what-the-internet-sees.md)

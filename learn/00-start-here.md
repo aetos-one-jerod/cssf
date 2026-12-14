@@ -50,7 +50,7 @@ Earlier versions implied the framework reduces how often incidents occur. Coalit
 
 1. **Base self-assessment.** Answer Yes or No on 38 controls with the [offline tool](../tools/cssf-base-self-assessment.html). Get a base score and a gap list.
 2. **Full workbook.** Score coverage, verification tier, and loss scenarios with the [workbook](../workbook/README.md).
-3. **Projects.** Plan the work with the [eight critical projects](../projects/README.md).
+3. **Projects.** Plan the work with the [ten critical projects](../projects/README.md).
 
 ## Before you start
 

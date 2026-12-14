@@ -14,19 +14,19 @@ last_reviewed: 2026-12-14
 
 | Primary CSSF controls | Supporting controls | Loss scenarios | Roadmap project |
 | --- | --- | --- | --- |
-| PA2, PA1 | PA5, PA4, ID1, ID3 | S1, S2, S3, S4, S5, S6 | PRJ-02, PRJ-01 |
+| PA2, PA1, PA4 | PA5, ID1, ID3 | S1, S2, S3, S4, S5, S6 | PRJ-02, PRJ-01 |
 
 ## What you do
 
-List every outside company with access to your systems, including your IT provider, software vendors, and consultants. Give each one access only to what the job requires. Require the same strong sign-in as Project 1. Remove access the day the work ends, and review the list on a set schedule. Treat backup and management apps holding company-wide access to email and files as privileged accounts, and remove old app connections nobody uses.
+List every outside company with access to your systems, including your IT provider, software vendors, and consultants. Give each one access only to what the job requires. Require the same strong sign-in as Project 1. Remove access the day the work ends, and review the list on a set schedule. Treat backup and management apps holding company-wide access to email and files as privileged accounts, and remove old app connections nobody uses. For each vendor whose failure would stop a critical process, write and test a backup plan.
 
 ## Why
 
-The 2026 Verizon report found an outside company involved in 55% of breaches at organizations under 1,000 employees. The same report found only 23% of those outside companies fully fixed weak or missing MFA on their cloud accounts. Your vendors' security gaps become your gaps. In October 2026, attackers used the ConnectWise Cloud Backup app's own access to sign in to 173 Microsoft 365 tenants, and the backup service went offline for days.
+The 2026 Verizon report found an outside company involved in 55% of breaches at organizations under 1,000 employees. The same report found only 23% of those outside companies fully fixed weak or missing MFA on their cloud accounts. In October 2026, attackers used the ConnectWise Cloud Backup app's own access to sign in to 173 Microsoft 365 tenants, and the backup service went offline for days.
 
 ## What your IT team calls this
 
-Third-party access management and least privilege.
+Third-party access management, least privilege, and vendor concentration planning.
 
 ## CSSF controls this project closes
 
@@ -34,8 +34,8 @@ Third-party access management and least privilege.
 | --- | --- | --- | --- | --- |
 | [PA2](../learn/areas/partnerships.md#pa2) | Primary | Vendor access to your systems, data, and accounts, including backup and management apps | 8 | Tier 2 |
 | [PA1](../learn/areas/partnerships.md#pa1) | Primary | Vendors, SaaS platforms, managed providers, and development partners | 9 | Tier 1 |
+| [PA4](../learn/areas/partnerships.md#pa4) | Primary | Vendor concentration and single points of failure | 8 | Tier 2 |
 | [PA5](../learn/areas/partnerships.md#pa5) | Supporting | Contractual notification, restoration, and audit terms | 7 | Tier 2 |
-| [PA4](../learn/areas/partnerships.md#pa4) | Supporting | Vendor concentration and single points of failure | 8 | Tier 2 |
 | [ID1](../learn/areas/identities.md#id1) | Supporting | Remote, administrative, cloud, and SaaS sign in for every workforce identity, plus customer, partner, and broker logins | 9 | Tier 1 |
 | [ID3](../learn/areas/identities.md#id3) | Supporting | User, service, and machine accounts, API keys, app secrets, and OAuth tokens | 9 | Tier 1 |
 
@@ -43,6 +43,7 @@ Third-party access management and least privilege.
 
 - **PA2.** Vendor access inventory, least privilege scoping per vendor, authentication method on vendor accounts, access expiry dates, offboarding records with dates, OAuth and SaaS-to-SaaS integration review. Consent scopes for every backup and management app, dormant consent removal records, and sign-in alerts for vendor apps from unexpected networks.
 - **PA1.** Tiered vendor inventory reconciled to spend and to system access, percent of tier 1 vendors under continuous monitoring, SOC 2 or equivalent with scope and exceptions read rather than filed, evidence of vendor patching timelines.
+- **PA4.** Critical process to vendor map from the Critical Processes tab, list of single points of failure with no alternative, documented fallback or exit plan per item, last exit or failover test date, contractual data portability terms.
 
 ## Questions to ask your IT team or vendor
 
@@ -51,6 +52,7 @@ Third-party access management and least privilege.
 - Which vendors lack strong sign-in on their cloud accounts?
 - How fast must each critical vendor tell us about a breach?
 - Which vendor apps hold company-wide access to our email, files, or directory, and who reviews the list?
+- Which vendors would stop a critical process if they went down, and has anyone tested the backup plan?
 
 ## 30, 60, and 90 day plan
 
@@ -71,7 +73,7 @@ Third-party access management and least privilege.
 
 - [ ] Remove vendor access on the day work ends.
 - [ ] Start the quarterly vendor access review.
-- [ ] Name each vendor without a tested fallback and set an exit plan.
+- [ ] Write and test a backup plan for each vendor whose failure would stop a critical process.
 
 ## Done when
 
@@ -145,4 +147,4 @@ Reference profile: 500 employees, 600 endpoints, 700 scanned assets, 100 monitor
 
 ---
 
-[Previous: Watch for attacks around the clock](06-watch-around-the-clock.md) | [All eight projects](README.md) | [Next: Rehearse your response before you need one](08-rehearse-your-response.md)
+[Previous: Watch for attacks around the clock](06-watch-around-the-clock.md) | [All ten projects](README.md) | [Next: Rehearse your response before you need one](08-rehearse-your-response.md)

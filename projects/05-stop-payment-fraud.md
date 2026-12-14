@@ -18,7 +18,7 @@ last_reviewed: 2026-12-14
 
 ## What you do
 
-Before anyone changes vendor bank details or sends a wire, confirm by phone using a number from your own records, never a number from the request. Require two approvers above a set dollar amount. Train finance and executive staff to spot fake voice and video calls posing as leaders or vendors. Configure company email to stop criminals from sending messages posing as your business.
+Before anyone changes vendor bank details or sends a wire, confirm by phone using a number from your own records, never a number from the request. Require two approvers above a set dollar amount. Train finance and executive staff to spot fake voice and video calls posing as leaders or vendors. Configure company email to stop criminals from sending messages posing as your business, and screen links and files arriving by email, chat, and other messaging tools.
 
 ## Why
 
@@ -51,6 +51,7 @@ Out-of-band payment verification, dual authorization, and DMARC enforcement, an 
 - What dollar amount triggers two approvers?
 - Is DMARC at none, quarantine, or reject?
 - What limit does our policy carry for funds transfer fraud and social engineering?
+- Do chat and messaging tools get the same link and file screening as email?
 
 ## 30, 60, and 90 day plan
 
@@ -65,6 +66,7 @@ Out-of-band payment verification, dual authorization, and DMARC enforcement, an 
 - [ ] Set the dollar threshold for two approvers.
 - [ ] Move DMARC from monitor to quarantine to reject.
 - [ ] Train finance, assistants, and executives on voice and video impersonation.
+- [ ] Turn on link and file screening for chat and other messaging tools, not only email.
 
 **Days 61 to 90**
 
@@ -143,4 +145,4 @@ Reference profile: 500 employees, 600 endpoints, 700 scanned assets, 100 monitor
 
 ---
 
-[Previous: Know what the internet sees of your business](04-know-what-the-internet-sees.md) | [All eight projects](README.md) | [Next: Watch for attacks around the clock](06-watch-around-the-clock.md)
+[Previous: Know what you own and what the internet sees](04-know-what-the-internet-sees.md) | [All ten projects](README.md) | [Next: Watch for attacks around the clock](06-watch-around-the-clock.md)

@@ -140,7 +140,7 @@ Mapping notes: CIS Controls v8.1 does not address manual or degraded-mode operat
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 7 | Tier 2 | 25K to 100K | S3 | [Project 2](../../projects/02-recover-from-ransomware.md) (supporting) |
+| 7 | Tier 2 | 25K to 100K | S3 | [Project 2](../../projects/02-recover-from-ransomware.md) (primary) |
 
 **Business risk if absent.** Without a dependency map, recovery sequencing is improvised during the worst hours of the year, and restoration order determines total downtime. Drives operational and financial risk.
 

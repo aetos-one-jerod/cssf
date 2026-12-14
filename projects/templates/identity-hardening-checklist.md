@@ -18,9 +18,7 @@
 
 ## Access review
 
-- [ ] Review user, privileged, service, and machine accounts each quarter
-- [ ] Review vendor accounts and AI agent permissions
-- [ ] Rotate and expire API keys and OAuth tokens
+The quarterly access review, service accounts, and app keys sit in Project 10. Use the [data and access review checklist](./data-and-access-review-checklist.md). Customer, partner, and broker logins sit in Project 9.
 
 ## Help desk
 

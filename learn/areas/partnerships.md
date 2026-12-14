@@ -146,7 +146,7 @@ Mapping notes: CIS Controls v8.1 gives limited coverage of physical security. Ma
 
 | Weight | Tier | Default cost band | Loss scenarios | Critical projects |
 | --- | --- | --- | --- | --- |
-| 8 | Tier 2 | Process only (under 25K) | S3 | [Project 7](../../projects/07-control-what-vendors-reach.md) (supporting) |
+| 8 | Tier 2 | Process only (under 25K) | S3 | [Project 7](../../projects/07-control-what-vendors-reach.md) (primary) |
 
 **Business risk if absent.** Concentration converts one vendor's incident into your outage, and no security control you own will shorten the outage. This is the disruption exposure most often missing from a vendor program. Drives operational, financial, and market risk.
 

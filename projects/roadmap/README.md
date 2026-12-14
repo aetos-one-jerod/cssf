@@ -13,21 +13,25 @@
 | NIST CSF 2.0 | Function, category, subcategory, subcategory text, mapping type (Primary or Supporting) |
 | Tracking | Control status, project status, percent complete, actual dates, notes |
 
-## How the eight critical projects map
+## How the ten critical projects map
 
 | Critical project | Roadmap project |
 | --- | --- |
 | Prerequisite: name an executive owner | PRJ-11 |
 | 1. Lock down every login | PRJ-01 |
-| 2. Recover from ransomware | PRJ-04 |
+| 2. Recover from ransomware | PRJ-04, PRJ-07 |
 | 3. Fix the flaws attackers use | PRJ-03, PRJ-09 |
-| 4. Know what the internet sees | PRJ-03, PRJ-06 |
+| 4. Know what you own and what the internet sees | PRJ-03, PRJ-06 |
 | 5. Stop payment fraud | PRJ-08, PRJ-05 |
 | 6. Watch around the clock | PRJ-05, PRJ-14 |
 | 7. Control what vendors reach | PRJ-02, PRJ-01 |
-| 8. Rehearse your response | PRJ-13 |
+| 8. Rehearse your response | PRJ-13, PRJ-07 |
+| 9. Test every app and portal you put online | PRJ-03 |
+| 10. Find your sensitive data and close extra access | PRJ-15, PRJ-01 |
 
-PRJ-03, PRJ-05, and PRJ-01 serve two critical projects each. Count the cost of a shared roadmap project once.
+PRJ-01 and PRJ-03 serve three critical projects each. PRJ-05 and PRJ-07 serve two each. Count the cost of a shared roadmap project once.
+
+The roadmap ranks PRJ-15 at P3, Phase 3, because PRJ-15 holds no Tier 1 control. Project 10 pulls the discovery scan and access cleanup forward into the first 90 days and leaves encryption and loss prevention tooling on the PRJ-15 schedule. The access review and key work in Project 10 belongs to PRJ-01, a Phase 1 project.
 
 ## Read the cost figures with care
 
